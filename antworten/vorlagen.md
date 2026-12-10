@@ -13,11 +13,11 @@ Mails: Deutsch → M1, Englisch → M2, jede andere Sprache (auch Arabisch und T
 Gilt erst, wenn PR 417 (boniqel, „automatische Antworten mit Vorlagen erlauben“) in main gemergt ist und
 `.agents/product-marketing.md` auf main die Ausnahme für automatische Antworten enthält; sonst nur Entwürfe.
 Der Inhaber hat am 10.12.2026 im Chat eine dauerhafte Freigabe erteilt, genau diese Vorlagen ohne Rückfrage zu
-senden (auch über Windsor.ai `reply_to_comment`), solange `list_actions` die Aktion für das Konto anbietet.
+senden (seit 11.12.2026 über Zernio `create_comment_reply` und `send_message`).
 Kommentare unter eigenen bezahlten Anzeigen zählen als eigene Beiträge. Türkische Antworten mit Preis (K1, K2, K4,
 K5) nur unter Beiträgen/Anzeigen, die nur auf Deutschland ausgerichtet sind; sonst Entwurf (Türkei: anderer Preis).
 Mails nur senden, wenn der Gmail-Connector als info@boniqel.com sendet (sonst Entwurf).
-Senden nur über die offiziellen Schnittstellen (Zernio, Windsor.ai-Aktionen, Gmail-Connector), nie über einen Browser.
+Senden nur über die offiziellen Schnittstellen (Zernio, Gmail-Connector), nie über einen Browser.
 Nie jemanden markieren oder erwähnen, der nicht selbst geschrieben hat.
 
 Kommentare: Du-Form, ohne Link-Kürzel, kein Preis-Druck. Mails: Sie-Form, mit Signatur (siehe unten).
