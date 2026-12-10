@@ -110,8 +110,8 @@ The BONIQEL team
 
 ## D – Direktnachrichten (Instagram, Facebook)
 
-Status: Prüfer-KI Durchgang 2 FREIGEGEBEN (11.12.2026) · Freigabe Inhaber: AUSSTEHEND · gilt erst nach Merge des
-PR „automatische Direktnachrichten“ (boniqel). Solange „AUSSTEHEND“ hier steht: keine DM automatisch senden.
+Status: Prüfer-KI Durchgang 2 FREIGEGEBEN (11.12.2026) · Freigabe Inhaber: 11.12.2026 (Chat, dauerhafte Freigabe wie
+bei K/M) · PR 418 gemergt am 11.12.2026.
 
 ### Regeln
 
@@ -132,6 +132,8 @@ PR „automatische Direktnachrichten“ (boniqel). Solange „AUSSTEHEND“ hier
 - **Antwort auf eine eingehende DM:** nur innerhalb von 24 Stunden nach der letzten Nachricht der Person, sonst
   Entwurf für den Inhaber. Gleiche Regeln und Texte wie bei Kommentaren (K1–K6, wörtlich, Sprache der Nachricht,
   höchstens eine Antwort pro Thema und zwei insgesamt). Alles aus „NIE automatisch“ → Entwurf.
+- Hinweis auf Automatik (Inhaber 11.12.2026): Jede automatische DM endet mit einer eigenen Zeile „(automatische
+  Antwort)“ / „(رد تلقائي)“ / „(otomatik yanıt)“ in der Sprache der DM; das gilt auch für K1–K6 als DM-Antwort.
 - Keine Platzhalter in den Texten (auch kein {{first_name}}); die Anrede bleibt „Hallo“ bzw. „أهلاً“ / „Merhaba“.
 - Keine Nachfass-Nachricht, keine DM an jemanden, der nicht zuerst geschrieben hat, keine Werbung in Antworten
   auf Support-Fragen. Wer „stopp“, „keine Nachrichten“ o. Ä. schreibt, bekommt nichts mehr; Bericht an den Inhaber.
@@ -146,12 +148,15 @@ PR „automatische Direktnachrichten“ (boniqel). Solange „AUSSTEHEND“ hier
 
 **DE:** Hallo 👋 Hier ist dein Link zum Start: boniqel.com/de
 Registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
+(automatische Antwort)
 
 **AR:** أهلاً 👋 هاد الرابط لتبلش: boniqel.com/ar
 بتسجل، بتعمل البرنامج، وبتحط كود QR عند الكاونتر. أول 7 أيام مجاناً بدون بيانات دفع، وبعدها 9,99 € بالشهر وفيك تلغي شهرياً. زبائنك ما بيحتاجوا تطبيق.
+(رد تلقائي)
 
 **TR:** Merhaba 👋 Başlamak için link: boniqel.com/tr
 Kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 7 gün ücretsiz, ödeme bilgisi gerekmez. Sonra aylık 9,99 €, her ay iptal edilebilir. Müşterilerinin uygulama indirmesine gerek yok.
+(otomatik yanıt)
 
 ---
 
