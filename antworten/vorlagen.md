@@ -17,7 +17,7 @@ senden (auch über Windsor.ai `reply_to_comment`), solange `list_actions` die Ak
 Kommentare unter eigenen bezahlten Anzeigen zählen als eigene Beiträge. Türkische Antworten mit Preis (K1, K2, K4,
 K5) nur unter Beiträgen/Anzeigen, die nur auf Deutschland ausgerichtet sind; sonst Entwurf (Türkei: anderer Preis).
 Mails nur senden, wenn der Gmail-Connector als info@boniqel.com sendet (sonst Entwurf).
-Senden nur über die offiziellen Schnittstellen (Windsor.ai-Aktionen, Gmail-Connector), nie über einen Browser.
+Senden nur über die offiziellen Schnittstellen (Zernio, Windsor.ai-Aktionen, Gmail-Connector), nie über einen Browser.
 Nie jemanden markieren oder erwähnen, der nicht selbst geschrieben hat.
 
 Kommentare: Du-Form, ohne Link-Kürzel, kein Preis-Druck. Mails: Sie-Form, mit Signatur (siehe unten).
@@ -105,6 +105,53 @@ thank you for your message. With BONIQEL, your shop's stamp card lives on your c
 Best regards
 The BONIQEL team
 <Signatur>
+
+---
+
+## D – Direktnachrichten (Instagram, Facebook)
+
+Status: Prüfer-KI Durchgang 2 FREIGEGEBEN (11.12.2026) · Freigabe Inhaber: AUSSTEHEND · gilt erst nach Merge des
+PR „automatische Direktnachrichten“ (boniqel). Solange „AUSSTEHEND“ hier steht: keine DM automatisch senden.
+
+### Regeln
+
+- Kanäle: Instagram und Facebook (Zernio). TikTok kann keine DMs über Zernio, dort nur Kommentar-Antworten (K1–K7).
+- **Stichwort-DM (D1):** nur unter eigenen Beiträgen oder Anzeigen, die das Stichwort und den Inhalt der DM
+  ausdrücklich ankündigen (z. B. „Kommentiere TEST, dann schicke ich dir den Link zum kostenlosen Test“). D1 enthält
+  nicht mehr als angekündigt. Ein Beitrag hat genau eine Sprache, die DM ist in dieser Sprache.
+  Stichwörter: DE „TEST“; AR „تجربة“, „تجربه“ oder „TEST“; TR „DENE“ oder „TEST“.
+  Zernio-Kommentar-Automation pro Beitrag/Anzeige mit: matchMode „exact“ (Kommentar besteht nur aus dem Stichwort), Tippfehler-Toleranz aus, repeatPolicy „once“ (jede Person
+  höchstens eine Stichwort-DM pro Beitrag), publicReplyPolicy „after_dm“ (D0 nur nach erfolgreicher DM),
+  likeComment und hideComment aus, keine Buttons, keine Karten, dmMessage = D1 wörtlich, commentReply = D0 wörtlich.
+  Nur für neue Kommentare ab Einrichtung, höchstens 7 Tage nach dem Kommentar; nie nachträglich für ältere.
+  Enthält der Kommentar mehr als das Stichwort: keine DM, Behandlung wie ein normaler Kommentar (K-Vorlage oder Entwurf).
+- **D1 TR** nur unter Beiträgen/Anzeigen, die ausschließlich auf Deutschland ausgerichtet sind; sonst keine
+  türkische Stichwort-Automation (Türkei: anderer Preis).
+- **Zählung:** D0 und D1 zusammen gelten als eine automatische Antwort (Thema „Stichwort“). Danach höchstens eine
+  weitere automatische Antwort (K1–K6) auf eine DM derselben Person.
+- **Antwort auf eine eingehende DM:** nur innerhalb von 24 Stunden nach der letzten Nachricht der Person, sonst
+  Entwurf für den Inhaber. Gleiche Regeln und Texte wie bei Kommentaren (K1–K6, wörtlich, Sprache der Nachricht,
+  höchstens eine Antwort pro Thema und zwei insgesamt). Alles aus „NIE automatisch“ → Entwurf.
+- Keine Platzhalter in den Texten (auch kein {{first_name}}); die Anrede bleibt „Hallo“ bzw. „أهلاً“ / „Merhaba“.
+- Keine Nachfass-Nachricht, keine DM an jemanden, der nicht zuerst geschrieben hat, keine Werbung in Antworten
+  auf Support-Fragen. Wer „stopp“, „keine Nachrichten“ o. Ä. schreibt, bekommt nichts mehr; Bericht an den Inhaber.
+
+### D0 Öffentliche Antwort unter dem Kommentar (nach erfolgreicher DM)
+
+**DE:** Schau in deine Nachrichten 📩
+**AR:** شوف رسائلك 📩
+**TR:** Mesajlarına bak 📩
+
+### D1 Stichwort-DM
+
+**DE:** Hallo 👋 Hier ist dein Link zum Start: boniqel.com/de
+Registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
+
+**AR:** أهلاً 👋 هاد الرابط لتبلش: boniqel.com/ar
+بتسجل، بتعمل البرنامج، وبتحط كود QR عند الكاونتر. أول 7 أيام مجاناً بدون بيانات دفع، وبعدها 9,99 € بالشهر وفيك تلغي شهرياً. زبائنك ما بيحتاجوا تطبيق.
+
+**TR:** Merhaba 👋 Başlamak için link: boniqel.com/tr
+Kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 7 gün ücretsiz, ödeme bilgisi gerekmez. Sonra aylık 9,99 €, her ay iptal edilebilir. Müşterilerinin uygulama indirmesine gerek yok.
 
 ---
 
