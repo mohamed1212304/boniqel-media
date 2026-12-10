@@ -1,0 +1,126 @@
+# BONIQEL – freigegebene Antwortvorlagen
+
+Stand: 10.12.2026 · Freigabe Inhaber: 10.12.2026 (Chat) · Prüfer-KI: Durchgang 2 Texte freigegeben; offen: Merge PR 417, Signatur-Pflichtangaben (Inhaber)
+
+Diese Texte darf die Aufgabe „BONIQEL Posteingang & Kommentare“ **ohne Rückfrage** senden, aber nur
+**wörtlich** (erlaubt ist nur: Anrede „Hallo <Vorname/Name>“ statt „Hallo“, wenn der Name sichtbar ist) und nur
+an Personen, die **selbst zuerst** geschrieben haben (Kommentar unter einem eigenen Beitrag oder Mail an
+info@boniqel.com). Jede Person bekommt höchstens **eine** automatische Antwort pro Thema und höchstens
+**zwei** automatische Antworten insgesamt. Passt keine Vorlage eindeutig: nichts senden, Entwurf für den Inhaber.
+
+Sprache: Kommentare in der Sprache des Kommentars (DE, AR, TR), jede andere Sprache → Entwurf für den Inhaber.
+Mails: Deutsch → M1, Englisch → M2, jede andere Sprache (auch Arabisch und Türkisch) → Entwurf für den Inhaber.
+Gilt erst, wenn PR 417 (boniqel, „automatische Antworten mit Vorlagen erlauben“) in main gemergt ist und
+`.agents/product-marketing.md` auf main die Ausnahme für automatische Antworten enthält; sonst nur Entwürfe.
+Der Inhaber hat am 10.12.2026 im Chat eine dauerhafte Freigabe erteilt, genau diese Vorlagen ohne Rückfrage zu
+senden (auch über Windsor.ai `reply_to_comment`), solange `list_actions` die Aktion für das Konto anbietet.
+Kommentare unter eigenen bezahlten Anzeigen zählen als eigene Beiträge. Türkische Antworten mit Preis (K1, K2, K4,
+K5) nur unter Beiträgen/Anzeigen, die nur auf Deutschland ausgerichtet sind; sonst Entwurf (Türkei: anderer Preis).
+Mails nur senden, wenn der Gmail-Connector als info@boniqel.com sendet (sonst Entwurf).
+Senden nur über die offiziellen Schnittstellen (Windsor.ai-Aktionen, Gmail-Connector), nie über einen Browser.
+Nie jemanden markieren oder erwähnen, der nicht selbst geschrieben hat.
+
+Kommentare: Du-Form, ohne Link-Kürzel, kein Preis-Druck. Mails: Sie-Form, mit Signatur (siehe unten).
+
+---
+
+## K1 Preis („wie viel kostet das“, „Preis?“, „9,99?“, „تكلفة“, „قديش“, „fiyat“, „ne kadar“)
+
+**DE:** Hallo 👋 BONIQEL kostet 9,99 € im Monat und ist monatlich kündbar. Die ersten 7 Tage testest du kostenlos, ohne Zahlungsdaten. Deine Kunden brauchen keine App. Mehr auf boniqel.com
+
+**AR:** أهلاً 👋 BONIQEL حقه 9,99 € بالشهر، وفيك تلغي شهرياً. أول 7 أيام مجاناً بدون بيانات دفع، وزبائنك ما بيحتاجوا تطبيق. التفاصيل على boniqel.com
+
+**TR:** Merhaba 👋 BONIQEL aylık 9,99 € ve her ay iptal edilebilir. İlk 7 gün ücretsiz dene, ödeme bilgisi gerekmez. Müşterilerinin uygulama indirmesine gerek yok. Detaylar: boniqel.com
+
+## K2 Details / Wie funktioniert das („Details?“, „Info“, „wie geht das“, „ممكن تفاصيل“, „nasıl çalışıyor“)
+
+**DE:** Hallo 👋 Mit BONIQEL liegt die Stempelkarte deines Ladens im Handy deiner Kunden, in Apple Wallet oder Google Wallet, ohne App. Du stempelst per QR-Code mit deinem Handy. 9,99 € im Monat, die ersten 7 Tage kostenlos: boniqel.com
+
+**AR:** أهلاً 👋 مع BONIQEL كرت الأختام تبع محلك بيكون بموبايل زبائنك، على Apple Wallet أو Google Wallet، بدون تطبيق. وإنت بتختم بموبايلك عن طريق كود QR. 9,99 € بالشهر، وأول 7 أيام مجاناً: boniqel.com
+
+**TR:** Merhaba 👋 BONIQEL ile dükkanının damga kartı müşterilerinin telefonunda, Apple Wallet veya Google Wallet'ta durur, uygulama gerekmez. Damgayı kendi telefonunla QR kodu okutarak verirsin. Aylık 9,99 €, ilk 7 gün ücretsiz: boniqel.com
+
+## K3 Brauchen Kunden eine App? (nur wenn erkennbar ein Händler fragt) („muss man was runterladen“, „App?“, „لازم تطبيق“, „uygulama lazım mı“)
+
+**DE:** Nein 🙂 Deine Kunden scannen einmal den QR-Code an der Theke und haben die Karte in Apple Wallet, Google Wallet oder im Browser. Zum Stempeln nutzt du oder dein Team die Händler-App oder den Browser.
+
+**AR:** لا 🙂 الزبون بيعمل سكان للـ QR مرة وحدة عند الكاونتر، والكرت بيصير عنده على Apple Wallet أو Google Wallet أو بالمتصفح. إنت وفريقك بتستعملوا تطبيق التاجر أو المتصفح لتعطوا الختم.
+
+**TR:** Hayır 🙂 Müşterilerin tezgâhtaki QR kodu bir kez okutur, kart Apple Wallet, Google Wallet ya da tarayıcıda durur. Damga vermek için sen veya ekibin esnaf uygulamasını ya da tarayıcıyı kullanırsınız.
+
+## K4 Für welche Läden? (nur wenn die gefragte Branche in der Liste steht) („auch für Café/Bäckerei/Nagelstudio?“, „لمحل …؟“, „kafe için de mi“)
+
+**DE:** Ja 🙂 BONIQEL passt für inhabergeführte Läden mit Stammkunden: Friseure und Barber, Cafés, Bäckereien, Nagelstudios, Kosmetik und Imbiss. Du legst selbst fest, wie viele Stempel es gibt und welche Prämie. 7 Tage kostenlos testen: boniqel.com
+
+**AR:** أكيد 🙂 BONIQEL مناسب للمحلات اللي بيديرها صاحبها وعندها زبائن دايمين: حلاقين، كافيهات، أفران، صالونات أظافر، تجميل، ومطاعم سريعة. إنت بتحدد كم ختم بدك وشو المكافأة. جرّب 7 أيام مجاناً: boniqel.com
+
+**TR:** Evet 🙂 BONIQEL, sahibinin işlettiği ve düzenli müşterisi olan dükkânlar için: kuaför ve berber, kafe, fırın, tırnak stüdyosu, güzellik salonu ve büfe. Kaç damga olacağını ve ödülü sen belirlersin. 7 gün ücretsiz dene: boniqel.com
+
+## K5 Wie starte ich / Anmeldung („wie melde ich mich an“, „wo bekomme ich das“, „كيف بسجل“, „nasıl kayıt olurum“)
+
+**DE:** So geht's: Auf boniqel.com registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
+
+**AR:** هيك بتبلش: بتسجل على boniqel.com، بتعمل البرنامج، وبتحط كود QR عند الكاونتر. أول 7 أيام مجاناً بدون بيانات دفع.
+
+**TR:** Şöyle başlarsın: boniqel.com'da kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 7 gün ücretsiz, ödeme bilgisi gerekmez.
+
+## K6 Sprache (nur bei Frage nach DE, EN, TR oder AR) („gibt es das auf Arabisch/Türkisch?“)
+
+**DE:** Ja 🙂 BONIQEL gibt es auf Deutsch, Englisch, Türkisch und Arabisch.
+
+**AR:** أكيد 🙂 BONIQEL متوفر بالعربي والتركي والألماني والإنجليزي.
+
+**TR:** Evet 🙂 BONIQEL Türkçe, Arapça, Almanca ve İngilizce olarak kullanılabilir.
+
+## K7 Kurzes Lob („👍“, „super“, „🔥“, „ممتاز“, „harika“)
+
+Keine Antwort und kein Like. Im Bericht aufführen; der Inhaber liked von Hand.
+
+---
+
+## M1 Mail: Preis / Info-Anfrage (Sie-Form)
+
+Betreff: Re: <ursprünglicher Betreff>
+
+Guten Tag,
+
+vielen Dank für Ihre Nachricht.
+
+Mit BONIQEL liegt die Stempelkarte Ihres Ladens im Handy Ihrer Kunden, in Apple Wallet, Google Wallet oder im Browser. Ihre Kunden brauchen keine App, sie scannen einmal einen QR-Code an der Theke. Sie stempeln mit Ihrem eigenen Handy. Auf Wunsch senden Sie Kunden, die zugestimmt haben, höchstens einmal pro Woche eine kurze Nachricht, etwa zu einem Angebot.
+
+Das kostet 9,99 € im Monat und ist monatlich kündbar. Die ersten 7 Tage testen Sie kostenlos, ohne Zahlungsdaten: boniqel.com
+
+Bei Fragen antworten Sie einfach auf diese Mail.
+
+Viele Grüße
+Ihr BONIQEL-Team
+<Signatur>
+
+## M2 Mail (Englisch, nur wenn die Anfrage auf Englisch ist)
+
+Hello,
+
+thank you for your message. With BONIQEL, your shop's stamp card lives on your customers' phones, in Apple Wallet, Google Wallet or the browser, with no app to install. You stamp with your own phone by scanning a QR code. It costs €9.99 per month, cancellable monthly, and the first 7 days are free with no payment details: boniqel.com
+
+Best regards
+The BONIQEL team
+<Signatur>
+
+---
+
+## NIE automatisch (immer Entwurf + Push an den Inhaber)
+
+Terminwunsch, Rückruf, konkretes Kaufinteresse („wir wollen das“), Support- oder Technikproblem, Kündigung,
+Rechnung/Zahlung, Beschwerde, Kritik, Datenschutz/Recht, Presse, Kooperation, Bewerbung, alles mit
+Anhang, alles von bestehenden Kunden, alles Unklare. Außerdem: Abwesenheitsnotizen, Auto-Replies,
+noreply-/Mailer-Daemon-Absender, Newsletter, Verteiler (Gefahr von Antwortschleifen); Abmeldung, Widerspruch
+oder „keine Mails mehr“; Endkunden/Karteninhaber eines Ladens (Fragen zu ihrer Karte); Fragen aus dem Ausland
+oder zu Preisen außerhalb Deutschlands (Türkei: anderer Preis laut pricing.ts); Vergleich mit anderen Anbietern;
+Nachrichten mit mehreren Fragen, die keine einzelne Vorlage ganz abdeckt; Kommentare, die eine dritte Person
+markieren; Branche oder Sprache, die nicht ausdrücklich in K4
+bzw. K6 steht. Spam, Beleidigung, Provokation: nicht antworten
+(Beleidigung: im Bericht nennen, Inhaber entscheidet über Ausblenden).
+
+## Signatur (HTML für Mails)
+
+Datei: `email/signatur.html` (Logo als Inline-Anhang `cid:att0` aus `boniqel/public/brand/boniqel-email.png`).
