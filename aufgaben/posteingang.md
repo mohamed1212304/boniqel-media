@@ -13,17 +13,13 @@ Du beantwortest für BONIQEL (digitale Stempelkarten im Handy-Wallet für kleine
 - Passt eine Anfrage eindeutig zu M1 (Deutsch) oder M2 (Englisch) und fällt unter keinen „NIE automatisch“-Fall: Antwort mit send_message, replyThreadId = Thread, Betreff „Re: <Betreff>“, Vorlagentext wörtlich in htmlBody (Absätze als <p>) plus Signatur aus email/signatur.html, Logo-URL durch cid:att0 ersetzt, Logo als Inline-Anhang (attachments: content = Dateireferenz sha256:<hash>:<absoluter Pfad> auf public/brand/boniqel-email.png im boniqel-Klon, inline true, mimeType image/png, filename boniqel.png); body = Klartextversion. Danach Eintrag in antworten/protokoll.md.
 - Alles andere: create_draft als Antwortentwurf (mit Signatur) und im Bericht unter „Wartet auf dich“. Nie an Absender schreiben, die nicht selbst geschrieben haben. Keine Anhänge öffnen oder weiterleiten.
 
-## 2. TikTok-Kommentare (Windsor.ai, Connector tiktok_organic, Konto _000rEf9-Tjq5XkuVNrDWBo8kua9wgZsItLi)
-- get_data mit comment_id, comment_parent_id, comment_text, comment_username, comment_video_id, video_caption, date_preset last_30dT. Nur Kommentare ohne comment_parent_id, nicht vom Konto selbst, ohne Antwort des Kontos, nicht in antworten/protokoll.md.
-- Passt ein Kommentar eindeutig zu einer K-Vorlage in seiner Sprache (DE, AR, TR) und fällt unter keinen „NIE automatisch“-Fall: list_actions prüfen, dann execute_action reply_to_comment mit video_id, comment_id und dem Vorlagentext wörtlich. Danach Eintrag in antworten/protokoll.md.
-- Sonst: Entwurf im Bericht (Kommentar, Benutzername, Vorschlag).
-
-## 3. Instagram-Kommentare (Windsor.ai, Connector instagram)
-- get_connectors: Ist „instagram“ nicht verbunden, überspringen und im Bericht einmal „Instagram noch nicht in Windsor verbunden“.
-- Sonst: get_fields(instagram) nach Kommentarfeldern suchen, Kommentare der letzten 7 Tage lesen, gleiche Regeln wie TikTok, Antwort mit execute_action reply_to_comment (comment_id, message). Fehlende Rechte: nichts weiter versuchen, im Bericht „Instagram neu verbinden (Instagram-Login)“.
-- Konto: instagram 17841458051458273 (boniqel). Felder: comment_id, comment_parent_id, comment_text, comment_username, comment_timestamp, media_id, media_permalink, date_preset last_30dT (date = Veröffentlichungsdatum des Beitrags). Ist comment_username leer, nicht automatisch antworten (Entwurf).
-- Kommentare unter reinen Werbebeiträgen (nur als Anzeige geschaltet, z. B. Meta „Arabisch NRW“, Beitrag Dgp3ytmgieJ) liefert Windsor nicht. Im Bericht einmal pro Tag erinnern: „Anzeigen-Kommentare bitte in der Metricool-Inbox prüfen“, solange eine Meta-Kampagne aktiv ist.
-- Facebook-Kommentare: keine Antwortaktion verfügbar; nur im Bericht nennen, falls sichtbar.
+## 2. Kommentare (Zernio, seit 11.12.2026; ersetzt Windsor)
+- Zernio-Konten (Profil 6b1b31605150c9624ce71d4e): Instagram 6b1b31a11234d26f36713566, TikTok 6b1b31c206a15d40d8c55d86, Facebook 6b1b32b9a6203a64f4c9982e, Meta Ads 6b1b3329d013bbfeb605164f, TikTok Ads 6b1b338f639fa775f6a504cd. Bei Abweichung list_accounts nutzen.
+- Beiträge mit Kommentaren: list_commented_posts (einmal ohne platform für organische Beiträge, einmal mit platform „metaads“ für Meta-Anzeigen), since = vor 7 Tagen, minComments 1.
+- Kommentare lesen: list_post_comments mit accountId + postId (organisch) bzw. adId + placement (Meta-Anzeige) bzw. adId + since (TikTok-Anzeige), view „full“. Ein Kommentar ist offen, wenn er von außen kommt (from.isOwner false), keine Antwort von boniqel in replies hat und nicht in antworten/protokoll.md steht.
+- Passt ein offener Kommentar eindeutig zu einer K-Vorlage in seiner Sprache (DE, AR, TR), canReply ist true und kein „NIE automatisch“-Fall: create_comment_reply mit der id des Kommentars (dem Wert aus „id“) und dem Vorlagentext wörtlich. Danach Eintrag in antworten/protokoll.md.
+- Sonst: Entwurf im Bericht (Kanal, Benutzername, Kommentar, Vorschlag).
+- Fehlt ein Konto oder meldet Zernio fehlende Rechte: nichts weiter versuchen, im Bericht „<Kanal> in Zernio neu verbinden“.
 
 ## 4. Grenzen
 - Höchstens 15 automatische Antworten pro Lauf. Pro Person höchstens eine automatische Antwort je Thema und zwei insgesamt (laut protokoll.md).
