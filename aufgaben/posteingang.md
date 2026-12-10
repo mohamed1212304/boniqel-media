@@ -21,6 +21,8 @@ Du beantwortest für BONIQEL (digitale Stempelkarten im Handy-Wallet für kleine
 ## 3. Instagram-Kommentare (Windsor.ai, Connector instagram)
 - get_connectors: Ist „instagram“ nicht verbunden, überspringen und im Bericht einmal „Instagram noch nicht in Windsor verbunden“.
 - Sonst: get_fields(instagram) nach Kommentarfeldern suchen, Kommentare der letzten 7 Tage lesen, gleiche Regeln wie TikTok, Antwort mit execute_action reply_to_comment (comment_id, message). Fehlende Rechte: nichts weiter versuchen, im Bericht „Instagram neu verbinden (Instagram-Login)“.
+- Konto: instagram 17841458051458273 (boniqel). Felder: comment_id, comment_parent_id, comment_text, comment_username, comment_timestamp, media_id, media_permalink, date_preset last_30dT (date = Veröffentlichungsdatum des Beitrags). Ist comment_username leer, nicht automatisch antworten (Entwurf).
+- Kommentare unter reinen Werbebeiträgen (nur als Anzeige geschaltet, z. B. Meta „Arabisch NRW“, Beitrag Dgp3ytmgieJ) liefert Windsor nicht. Im Bericht einmal pro Tag erinnern: „Anzeigen-Kommentare bitte in der Metricool-Inbox prüfen“, solange eine Meta-Kampagne aktiv ist.
 - Facebook-Kommentare: keine Antwortaktion verfügbar; nur im Bericht nennen, falls sichtbar.
 
 ## 4. Grenzen
