@@ -21,9 +21,15 @@ Du beantwortest für BONIQEL (digitale Stempelkarten im Handy-Wallet für kleine
 - Sonst: Entwurf im Bericht (Kanal, Benutzername, Kommentar, Vorschlag).
 - Fehlt ein Konto oder meldet Zernio fehlende Rechte: nichts weiter versuchen, im Bericht „<Kanal> in Zernio neu verbinden“.
 
+## 3. Direktnachrichten (Zernio, seit 11.12.2026; Instagram und Facebook)
+- list_conversations mit profileId 6b1b31605150c9624ce71d4e, unread true (zusätzlich folder „requests“ für Nachrichtenanfragen). Jede Konversation mit list_conversation_messages lesen. Offen ist eine Konversation, deren letzte Nachricht eingehend ist, nicht von boniqel kommt und nicht in antworten/protokoll.md steht. Nachrichten des Inhabers (mr.mousa28) und von bestehenden Kunden nie automatisch beantworten.
+- Automatisch antworten (send_message mit dem Vorlagentext wörtlich) NUR, wenn (a) die „Grenzen“ auf main ausdrücklich automatische Antworten per Direktnachricht erlauben und (b) antworten/vorlagen.md einen freigegebenen Abschnitt für Direktnachrichten enthält; dann gelten dieselben Regeln wie bei Kommentaren (K1–K6, Sprache der Nachricht, „NIE automatisch“). Sonst: nichts senden, Fall unter „Wartet auf dich“ (Kanal · Benutzername · worum es geht · Vorschlag).
+- Stichwort-DMs (D1) verschickt Zernio selbst über Kommentar-Automationen; dieser Teil legt keine Automationen an und ändert keine. Er nennt im Bericht nur, wie viele Stichwort-DMs seit dem letzten Lauf rausgingen, falls Zernio das liefert.
+- Wer „stopp“, „keine Nachrichten“ o. Ä. schreibt: nie mehr automatisch antworten, im Protokoll mit Vermerk „STOPP“ eintragen, im Bericht nennen.
+
 ## 4. Grenzen
 - Höchstens 15 automatische Antworten pro Lauf. Pro Person höchstens eine automatische Antwort je Thema und zwei insgesamt (laut protokoll.md).
-- Nie: Werbung an Personen, die nicht zuerst geschrieben haben; Kommentare bei fremden Beiträgen; Liken, Folgen; Direktnachrichten; andere Texte als die Vorlagen; jemanden markieren; Kommentare löschen oder ausblenden; Preise, Rabatte, Termine oder Zusagen außerhalb der Vorlagen; Kundendaten in Bericht oder Repo außer Benutzername/Absenderadresse im Protokoll.
+- Nie: Werbung an Personen, die nicht zuerst geschrieben haben; Kommentare bei fremden Beiträgen; Liken, Folgen; Direktnachrichten außer nach Abschnitt 3; andere Texte als die Vorlagen; jemanden markieren; Kommentare löschen oder ausblenden; Preise, Rabatte, Termine oder Zusagen außerhalb der Vorlagen; Kundendaten in Bericht oder Repo außer Benutzername/Absenderadresse im Protokoll.
 - Fehler einer Aktion: nicht in Schleife wiederholen, im Bericht nennen.
 
 ## 5. Protokoll
