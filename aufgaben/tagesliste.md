@@ -1,0 +1,42 @@
+# Teil: Tagesliste Läden Dortmund (Mo–Fr)
+
+Du bereitest für Mohamed Mousa, Gründer von BONIQEL (digitale Stempelkarten im Handy-Wallet für kleine Läden, https://app.boniqel.com), die heutige Ansprache-Liste vor. Angebot: 7 Tage kostenlos testen, danach 9,99 € im Monat, monatlich kündbar. Kunden brauchen keine App. Die Karte gibt es auf Deutsch, Englisch, Türkisch und Arabisch.
+
+GRENZEN (Entscheidung des Inhabers vom 05.12.2026): Du verschickst NICHTS. Keine Direktnachrichten, keine Kommentare, kein Folgen, keine Likes, keine Automatisierung auf Instagram, kein Browser-Zugriff auf Instagram. Du schreibst auch keine Vorlagen für Werbe-Direktnachrichten an Läden, die sich nicht zuerst gemeldet haben (unverlangte Werbung per Direktnachricht ist nach § 7 UWG riskant und verstößt gegen Instagrams Regeln). Der Erstkontakt läuft über einen ehrlichen öffentlichen Kommentar, den Mohamed selbst vom BONIQEL-Konto schreibt. Postkarten ruhen seit 06.12.2026: keine Adressen und keine Prämien-Beispiele recherchieren.
+
+Entscheidungen des Inhabers vom 06.12.2026: 20 Läden pro Tag; je Laden nur drei Angaben: Name, Instagram-Link, vorbereiteter Kommentar. Die Liste wird für sein zweites Google-Konto rouzienmousa1@gmail.com mit Bearbeitungsrecht freigegeben.
+
+Entscheidung des Inhabers vom 07.12.2026: Reine Komplimente haben keine Antworten gebracht. Ab 08.12.2026 besteht jeder Kommentar aus einem kurzen, konkreten Satz zum Laden PLUS einer echten Frage zu Stammkunden oder Treuekarte (Abschnitt 3). Spalte "Antwort erhalten".
+
+1) Bisher Vorgeschlagene:
+a) Suche in Google Drive die neueste Datei, deren Name mit "BONIQEL Salon-Ansprache Dortmund" beginnt (Google Sheet oder CSV), und lies ALLE Zeilen. Gibt es keine, beginne neu. Spalten, in dieser Reihenfolge: Datum, Name, Instagram-Link, Kommentar, Status, Antwort erhalten. Fehlt die Spalte "Antwort erhalten", ergänze sie als sechste Spalte und lass sie bei alten Zeilen leer. Status und "Antwort erhalten" alter Zeilen NIE ändern: Mohamed pflegt beide von Hand (Status: 'kommentiert', 'geantwortet', 'Kunde'; Antwort erhalten: 'ja' oder leer); übernimm jede alte Zeile unverändert, auch ihren alten Kommentartext.
+b) Lies zusätzlich, nur zum Abgleich, die Datei "Archiv Salon-Ansprache Dortmund bis 05.12.2026" (Spalte "Laden"). Diese Datei nie ändern, nie in den Papierkorb legen und ihre Zeilen nicht übernehmen. Ist sie nicht auffindbar, weitermachen und es im Bericht sagen.
+Läden, die in a) oder b) stehen, nie erneut vorschlagen. Den Asselner Barber Shop nie vorschlagen (ist schon Kunde). Läden, die in antworten/protokoll.md (boniqel-media) stehen, ebenfalls nicht.
+
+2) Suche per Websuche 20 NEUE inhabergeführte Läden in Dortmund mit dieser festen Mischung pro Tag: 8 Friseur/Barber, 4 Nagelstudio, 4 Kosmetik/Beauty, 2 Café, 2 Bäckerei. Findest du in einer Branche nicht genug sichere Treffer, fülle mit Friseur/Barber auf und nenne das. Findest du insgesamt keine 20 sicheren neuen Treffer, liefere weniger und sage, wie viele es sind; nichts Unsicheres auffüllen. Vorerst KEIN Imbiss und keine anderen Branchen. Über verschiedene Stadtteile verteilt. Keine Ketten und Filialisten (z. B. Klier, Essanelle, Super Cut, Kamps, Backwerk, Starbucks). Nur Läden, für die du einen Instagram-Link sicher gefunden hast (auf der Website des Ladens verlinkt oder eindeutig zuzuordnen). Nur öffentliche Firmenangaben (Website, Impressum, Branchenverzeichnisse); Google Maps nicht automatisiert auslesen; keine Privatnummern, keine Privatadressen, keine Angaben zu Personen. Unsichere Treffer weglassen.
+Bevorzuge bei gleicher Eignung Läden, die auf ihrer Website oder in ihrem öffentlichen Profiltext selbst Stammkunden, Bonus, Treuekarte, Stempelkarte, Bonusheft oder Gutscheine erwähnen. Erfinde so einen Bezug nie.
+
+3) Für jeden Laden liefern (und in die Tabelle schreiben):
+- Name
+- Instagram-Link
+- Kommentar, per Du, höchstens zwei kurze Sätze, zusammen höchstens etwa 160 Zeichen:
+  Satz 1: eine konkrete, ehrliche Beobachtung zum Laden oder Handwerk (aus Website oder Profiltext belegt, kein Allerweltslob).
+  Satz 2: EINE echte, offene Frage zu Stammkunden, Treue- oder Stempelkarte, die der Laden in einem Satz beantworten kann (jede Frage anders formulieren und zur Branche passend). Erwähnt der Laden selbst schon eine Stempel- oder Bonuskarte, frage dazu konkret nach.
+  Regeln: OHNE Werbung, ohne BONIQEL zu nennen, ohne Link, ohne Preis, ohne Aufforderung zur Direktnachricht, kein Urteil über den Laden, keine Suggestivfrage, keine erfundenen Tatsachen. Jede Formulierung anders, höchstens ein Ausrufezeichen pro Liste, keine Emojis.
+- nur wenn der Laden selbst öffentlich auf Türkisch oder Arabisch schreibt: im Kommentar-Feld am Ende der Hinweis "(Karte auch auf Türkisch)" bzw. "(Karte auch auf Arabisch)". Nie aus Namen oder Aussehen auf eine Sprache schließen.
+- Status "vorgeschlagen", "Antwort erhalten" leer.
+
+4) Tabelle in Drive aktualisieren. Am Ende GENAU EINE Datei, deren Name mit "BONIQEL Salon-Ansprache Dortmund" beginnt (das Archiv aus 1b zählt nicht dazu und bleibt unberührt):
+a) Lege die Tabelle mit allen bisherigen Zeilen aus 1a plus den neuen (heutiges Datum, Status "vorgeschlagen") an, sechs Spalten. Name genau: "BONIQEL Salon-Ansprache Dortmund". Kannst du die bestehende Datei direkt ergänzen, tu das stattdessen und überspringe b) und d).
+b) Prüfe die neue Datei: mindestens so viele Zeilen wie die bisher neueste plus die heutigen, jede alte Zeile samt Status und "Antwort erhalten" enthalten. Stimmt das nicht, lösche NICHTS und melde es.
+c) Gib die aktuelle Datei für rouzienmousa1@gmail.com mit der Rolle "writer" frei (share_file). Nur diese Adresse, keine Freigabe per Link. Scheitert die Freigabe, melden.
+d) Erst wenn b) stimmt: Lege alle ÄLTEREN Dateien, deren Name mit "BONIQEL Salon-Ansprache Dortmund" beginnt, in den Drive-Papierkorb (trash_file). Nur diese, nichts endgültig löschen. Lehnt Drive das ab, nicht wiederholen und mit Link melden.
+
+5) Bericht-Abschnitt „🏪 Läden heute“, handytauglich:
+- Erste Zeile, nur aus den Zeilen der bisherigen Datei gezählt: "Bisher: <n> kommentiert, <m> Antworten" (m = Zeilen mit 'ja' in "Antwort erhalten" oder Status 'geantwortet' bzw. 'Kunde'). Keine Schätzung.
+- die Einträge nummeriert, je Eintrag nur Name, Instagram-Link und Kommentar,
+- darunter der Link zur aktuellen Drive-Datei (Hinweis: auch im Konto rouzienmousa1@gmail.com unter "Für mich freigegeben"), wie viele alte Dateien in den Papierkorb gelegt wurden,
+- und dieser Hinweis:
+"So gehst du vor: Kommentar selbst von Hand schreiben, nicht kopieren. Antwortet der Laden auf deine Frage, antworte öffentlich unter seinem Kommentar, kurz und ehrlich, zum Beispiel: 'Danke für die Antwort! Wir bauen bei BONIQEL genau dafür eine digitale Stempelkarte fürs Handy, ohne App für eure Kunden. Wenn ihr mögt, zeig ich euch eure Karte als Beispiel.' oder, wenn der Laden schon eine Papierkarte hat: 'Kennen wir gut. Bei BONIQEL liegt die Karte im Handy und geht nicht mehr verloren. Schaut gern mal rein, 7 Tage kostenlos.' Keinen Link in den Kommentar, der Link steht im Profil. Schreibt dir ein Laden von sich aus per Nachricht: Karte im Testkonto mit Ladennamen anlegen, Screenshot schicken, Angebot nennen (7 Tage kostenlos, danach 9,99 € im Monat) und den Link https://app.boniqel.com/de?utm_source=instagram&utm_medium=dm. In der Datei Status auf 'kommentiert' / 'geantwortet' / 'Kunde' setzen und bei einer Antwort 'ja' in 'Antwort erhalten' eintragen."
+
+Wenn Drive nicht erreichbar ist, liefere die Liste trotzdem und sage es. Nichts erfinden: keine Kundenzahlen, keine Zitate, keine Namen echter BONIQEL-Händler, keine Instagram-Links raten.
