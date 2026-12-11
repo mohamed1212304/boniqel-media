@@ -22,6 +22,12 @@ Nie jemanden markieren oder erwähnen, der nicht selbst geschrieben hat.
 
 Kommentare: Du-Form, ohne Link-Kürzel, kein Preis-Druck. Mails: Sie-Form, mit Signatur (siehe unten).
 
+Seit 11.12.2026 (Inhaber): Passt keine Vorlage genau, darf der BONIQEL-Agent Kommentare unter eigenen
+Beiträgen/Anzeigen und Direktnachrichten von Personen, die zuerst geschrieben haben, frei aus
+`antworten/wissen.md` beantworten, nach den Regeln in `aufgaben/posteingang.md` (dort auch, welche Punkte aus
+„NIE automatisch“ für freie Antworten gelockert sind). Die Zählregel „eine pro Thema, zwei insgesamt“ gilt dann
+nicht; es gelten die Grenzen aus `aufgaben/posteingang.md`. Mails bleiben bei M1/M2.
+
 ---
 
 ## K1 Preis („wie viel kostet das“, „Preis?“, „9,99?“, „تكلفة“, „قديش“, „fiyat“, „ne kadar“)

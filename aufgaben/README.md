@@ -6,7 +6,7 @@ Aufgaben, die diese Anleitungen in fester Reihenfolge ausführen:
 | Geplante Aufgabe | Zeit (Europe/Berlin) | Führt aus |
 | --- | --- | --- |
 | BONIQEL Morgenlauf | täglich 08:23 | `posteingang.md`, `gesamtbericht.md`; Mo–Fr zusätzlich `tagesliste.md`; donnerstags zusätzlich `geld-check.md` |
-| BONIQEL Posteingang | täglich 13:13 und 18:13 | `posteingang.md` |
+| BONIQEL Posteingang | stündlich von 9 bis 22 Uhr (seit 11.12.2026; Einrichtung der Zeiten durch den Inhaber) | `posteingang.md` (BONIQEL-Agent) |
 | BONIQEL Wochenlauf | sonntags 18:34 | `social-wochenplan.md`, danach `wachstums-check.md` |
 
 Regeln für alle Teile:
@@ -16,5 +16,12 @@ Regeln für alle Teile:
 - Scheitert ein Teil, die anderen trotzdem ausführen und den Fehler im Bericht nennen.
 - Kein Teil legt weitere geplante Aufgaben an.
 - Ein Bericht pro Lauf (eine Push-Nachricht): Abschnitte in der Reihenfolge der Teile, jeder Abschnitt in der
-  Form, die seine Datei verlangt.
+  Form, die seine Datei verlangt. Ausnahme: Die stündlichen Läufe „BONIQEL Posteingang“ senden nur dann eine
+  Push-Nachricht, wenn etwas auf den Inhaber wartet (Entwürfe, STOPP, Beleidigung) oder ein Fehler auftrat;
+  sonst keine. Der Morgenlauf berichtet immer (siehe `posteingang.md`, Abschnitt 8).
+
+BONIQEL-Agent (Inhaber 11.12.2026): `posteingang.md` beantwortet Kommentare unter eigenen Beiträgen/Anzeigen
+(Instagram, Facebook, TikTok) und Direktnachrichten von Personen, die zuerst geschrieben haben (Instagram,
+Facebook), mit Vorlagen oder frei aus `antworten/wissen.md`, nach einem Prüfer-Durchgang vor jedem Senden;
+alles andere wird Entwurf für den Inhaber. Mails bleiben bei den Vorlagen M1/M2.
 - Diese Dateien ändert nur der Inhaber oder eine Sitzung in seinem Auftrag, nie ein geplanter Lauf.

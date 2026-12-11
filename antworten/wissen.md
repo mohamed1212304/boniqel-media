@@ -1,0 +1,376 @@
+# BONIQEL – Wissensbasis für den BONIQEL-Agenten
+
+Stand: 11.12.2026 · Freigabe Inhaber: 11.12.2026 (Chat: „Ja du hast meine Freigabe mach dein bestens“)
+Geprüft gegen: Repo `boniqel`, Branch `main`, Stand 11.12.2026 (Commit 09d6d7da).
+
+## 0. So wird diese Datei benutzt
+
+- Frei formulierte Antworten (Kommentare unter eigenen Beiträgen/Anzeigen, Direktnachrichten an Personen, die
+  zuerst geschrieben haben) dürfen **nur Tatsachen aus dieser Datei** enthalten. Jede Zahl, jeder Preis, jede
+  Frist, jede Funktion, jede Branche, jede Sprache und jeder Link muss hier stehen.
+- Steht etwas hier nicht oder ist es mit **„nicht beantworten → Entwurf“** markiert: nichts senden, Entwurf für
+  den Inhaber.
+- Diese Datei ändert nur der Inhaber oder eine Sitzung in seinem Auftrag, nie ein geplanter Lauf. Ändert sich
+  eine Quelle im Repo `boniqel` (Preis, Rechtstext, Funktion), gilt bis zur Anpassung dieser Datei: im
+  Zweifel Entwurf.
+- Quellen-Angaben beziehen sich auf das Repo `boniqel` (Pfad relativ zur Wurzel).
+
+---
+
+## 1. Was BONIQEL ist
+
+- Digitale Stempelkarten, Prämien und Gutscheine für kleine Läden. Die Karte liegt beim Kunden im
+  Apple Wallet, Google Wallet oder im Browser des Smartphones. Kunden brauchen keine App.
+- Der Laden (das Team) stempelt per QR-Code: Der Kunde zeigt einen Einmal-Code, das Team scannt ihn mit der
+  Kamera oder tippt ihn ein.
+- Ein Tarif mit allen Funktionen, keine Zusatzmodule.
+- Entwickelt und betreut in Dortmund. Die Server stehen in der EU (Amsterdam).
+
+Quelle: `.agents/product-marketing.md` (Product Overview), `src/lib/home-i18n.ts` (hero, pricing, trust).
+
+## 2. Für wen
+
+- Inhabergeführte Läden mit Stammkundschaft. Entscheider ist meist der Inhaber selbst.
+- Branchen mit eigener Seite auf boniqel.com (nur Deutsch): Café, Bäckerei, Friseur, Barbershop, Nagelstudio,
+  Kosmetik, Imbiss & Döner, Kiosk & Laden.
+- Fertige Programmvorlagen in der App: Café, Bäckerei, Friseur, Kosmetik, Döner & Imbiss, Einzelhandel.
+- Andere Branchen (z. B. Restaurant, Fitnessstudio, Autowerkstatt, Arztpraxis): **nicht beantworten → Entwurf**.
+- Ein Abonnement gilt für **einen Standort**. Weitere Filialen = eigenes Geschäft mit eigenem Abonnement; alle
+  Geschäfte mit demselben Konto verwaltbar (derzeit bis zu zehn Geschäfte je Benutzerkonto).
+
+Quelle: `.agents/product-marketing.md` (Target Audience), `src/lib/trade-pages.ts` (TradeSlug, names, FAQ
+Bäckerei „Filialen“), `src/lib/program-templates.ts` (labels), `ops/legal/legal-documents.v1.9.approved.json`
+(AGB § 3 Abs. 1a, § 5 Abs. 1a/1b).
+
+## 3. So funktioniert es
+
+### Für den Laden
+
+1. Auf boniqel.com registrieren und den Link in der Bestätigungs-E-Mail öffnen.
+2. „Unternehmen anlegen“: Namen eintragen, Händlerbedingungen akzeptieren.
+3. Unter „Programme“ eine Vorlage wählen (z. B. „Café“) und „Erstellen und veröffentlichen“.
+4. Die Karte „Erste Schritte“ führt weiter: Karte selbst testen, ersten Stempel geben, QR-Code ausdrucken.
+- Die Hilfeseite nennt das „In 5 Minuten starten“; das Anlegen des Geschäfts heißt in der App „Dein Geschäft
+  in zwei Minuten startklar“. Andere Zeitangaben nicht verwenden.
+- Hardware: keine besondere. Smartphone, Tablet oder Computer mit Browser genügt. Den QR-Code druckt der Laden
+  als Plakat aus oder speichert ihn als PDF (Theke, Tisch, Fenster, Spiegel).
+- Stempeln: mit den Händler-Apps „BONIQEL Händler“ (iPhone, App Store) bzw. „BONIQEL Merchant“ (Android,
+  Google Play) oder im Browser. Kunde tippt „Code an der Kasse zeigen“, Team scannt oder tippt den Code ein,
+  „1 Stempel geben“. Vertippt? „Rückgängig“ geht zwei Minuten lang.
+- Registrieren geht nur auf boniqel.com bzw. app.boniqel.com, nicht in den Händler-Apps (dort nur Anmeldung).
+
+### Für die Kunden des Ladens
+
+- Kunde scannt den QR-Code mit der Handykamera.
+- Zwei Wege, die der Laden wählt:
+  - **Schnellbeitritt** (bei neuen Läden voreingestellt): nur Vorname und Häkchen, ohne Konto, ohne Passwort,
+    ohne E-Mail.
+  - **Mit E-Mail-Adresse** einmal anmelden; die Karten liegen dann im Browser unter „Meine Karten“.
+- Die Karte kann zusätzlich in Apple Wallet (iPhone) oder Google Wallet (Android) gespeichert werden.
+  Stempelstand und Prämie aktualisieren sich dort automatisch; die Karte im Browser bleibt verfügbar.
+- Der Kunde sieht selbst, wie viele Stempel noch fehlen. Prämie einlösen: mit einem Klick, der Laden bestätigt.
+- Teilnahme für Kundinnen und Kunden ab 18 Jahren. Für Kunden kostenlos.
+
+Quelle: `src/lib/help-text.ts` (Abschnitte start, stamp, card), `src/lib/ui-text.ts` (onboardingTitle),
+`src/lib/home-i18n.ts` (how, faq.wallet, pricing.poster), `src/lib/app-stores.ts`, `src/lib/quick-join-text.ts`,
+`.agents/product-marketing.md` (Product Overview), `src/lib/merchant-native.ts` (Händler-App ohne
+Registrierung).
+
+## 4. Funktionen
+
+- Stempel- und Punkteprogramme, bis zu 30 gleichzeitig aktiv (z. B. eines für Brötchen, eines für Kuchen).
+- Stempelziel und Prämie legt der Laden selbst fest; eigenes Logo, eigene Markenfarbe; Kartendesign
+  (Kartenfarbe, Stempelsymbol, Hintergrund) mit Vorschau.
+- Team mit Rollen, bis zu 100 Mitglieder; Einladung per E-Mail. Stempeln kann nur, wer angemeldet ist.
+- Kundenliste mit dem Verlauf jeder Karte (Stempel, eingelöste Prämien); Auswertung je Programm.
+- Missbrauchsschutz: Kundencodes gelten zwei Minuten und nur einmal; pro Programm legt der Laden fest, wie viel
+  pro Besuch gebucht werden kann und welche Wartezeit zwischen Buchungen gilt.
+- **Gutscheine** („Angebote & Gutscheine“): Ein angelegter Gutschein ist auf den bestehenden Karten des
+  Geschäfts sichtbar; einlösbar einmal je Kunde bei diesem Geschäft; Ablaufdatum und Gesamtlimit möglich.
+  Es wird dabei keine Nachricht versendet. Einlösen: Gutschein wählen, Karte scannen, Berechtigung prüfen,
+  bestätigen.
+- **Automatische Mitteilungen** auf der Wallet-Karte: „Willkommen“ und „Prämie erreicht“ mit festen Texten ohne
+  Werbung (nur ein-/ausschaltbar); außerdem „Lange nicht da“ und „Geburtstag“ (Geburtstag mit Benachrichtigung
+  nur mit Einwilligung in Werbung).
+- **Kundenpost** (Nachricht an die Kunden auf die Wallet-Karte), genau so:
+  - Kurze Nachricht, höchstens 200 Zeichen, **keine Links**, keine Namen, keine Gesundheitsangaben (kann auf dem
+    Sperrbildschirm erscheinen).
+  - Werbung bekommen **nur Kunden mit Einwilligung** in Wallet-Werbung, und nur Kunden mit Wallet-Karte.
+  - Versand **nur zwischen 9 und 20 Uhr**.
+  - **Höchstens eine Werbung pro Kunde und Woche** (je Händler); pro Tag eine Kampagne, höchstens drei in sieben
+    Tagen. Programmhinweise wie „Willkommen“ zählen nicht mit.
+  - Empfängergruppen: „Alle mit Einwilligung“, „Seit 14 Tagen nicht da“, „Seit 30 Tagen nicht da“,
+    „Prämie bereit“.
+  - Bei Apple und Google erscheint die Nachricht als Mitteilung auf dem Sperrbildschirm und auf der Karte.
+  - Der Laden bestätigt vor der ersten Nutzung die Regeln für Wallet-Mitteilungen (AGB § 8).
+- Nicht vorhanden bzw. nicht zusagen: Kassensystem-Anbindung, NFC-Stempeln, Standort-Hinweise („Nähe-Push“),
+  eigener Jahrespreis, Rabatte → Fragen danach: **nicht beantworten → Entwurf**.
+
+Quelle: `src/lib/home-i18n.ts` (pricing.items, faq), `src/lib/trade-pages.ts` (Bäckerei/Friseur-FAQ),
+`src/lib/help-text.ts` (design), `src/lib/voucher-text.ts` (de), `src/lib/customer-post-text.ts` (de),
+`src/lib/wallet-messages-merchant-text.ts` (de), `ops/legal/legal-documents.v1.9.approved.json`
+(Datenschutz 8a).
+
+## 5. Preise, Testphase, Zahlung, Kündigung
+
+### Deutschland
+
+- **9,99 € im Monat** inklusive 19 % Umsatzsteuer, für Unternehmen in Deutschland. Ein Tarif, alle Funktionen.
+- **7 Tage kostenlos testen.** Für die Testphase ist **kein Zahlungsmittel nötig** („Keine Zahlungsdaten nötig“).
+  Die Testphase gibt es einmal je Händler und je E-Mail-Adresse; sie beginnt mit dem Anlegen des ersten
+  Geschäfts. Weitere Geschäfte desselben Händlers starten ohne Testphase.
+- Die Testphase **endet automatisch** und geht **nicht** in ein Abo über. Ohne Buchung entstehen keine Kosten.
+  Wer schon während der Testphase bucht, zahlt erst ab ihrem Ende.
+- **Monatlich kündbar**, keine Mindestlaufzeit. Kündigung jederzeit zum Ende des laufenden
+  Abrechnungszeitraums, im Kundenportal unter „Abo & Abrechnung“ oder per Text an info@boniqel.com.
+- Zahlung über Stripe mit den bei der Bestellung angebotenen Zahlungsarten (Kreditkarte, gegebenenfalls
+  SEPA-Lastschrift). Rechnungen elektronisch im Kundenportal.
+- Nach Vertragsende kann der Laden seine Daten noch 30 Tage lesen und exportieren.
+- Für Kunden des Ladens ist die Teilnahme kostenlos.
+
+### Türkei
+
+- Für Läden in der Türkei: **499,99 TL im Monat**, ohne deutsche Umsatzsteuer, Zahlung **nur per Karte**,
+  ebenfalls 7 Tage kostenlos testen und monatlich kündbar (so auf boniqel.com/tr und bei der Registrierung).
+- Ob die bezahlte Buchung in der Türkei schon freigeschaltet ist, hängt an einer Einstellung, die im Repo nicht
+  sichtbar ist. Fragen wie „Kann ich in der Türkei schon bezahlen/buchen?“: **nicht beantworten → Entwurf**.
+- Türkischsprachige Personen können in Deutschland oder in der Türkei sitzen: Preis nur nennen, wenn das Land
+  klar ist (Beitrag/Anzeige nur auf ein Land ausgerichtet oder die Person nennt es). Sonst beide Preise mit Land
+  nennen oder Entwurf.
+
+### Andere Länder, Sonderpreise
+
+- Andere Länder, Umsatzsteuerfragen außerhalb Deutschlands, Rabatte, Jahrespreis, Rechnungskorrekturen,
+  Erstattungen: **nicht beantworten → Entwurf**.
+- Weitere Nutzungsgrenzen (Buchungen je Monat) werden vor der Bestellung angezeigt; keine Zahl nennen.
+
+Quelle: `src/lib/pricing.ts` (standardPriceMinor 999, turkeyPriceMinor 49999), `src/lib/home-i18n.ts`
+(hero, pricing, faq), `src/lib/ui-text.ts` (onboardingTrial, marketTurkeyOpen, marketTurkeyNotice),
+`src/app/[locale]/page.tsx` (Türkei-Preis auf /tr), `ops/legal/legal-documents.v1.9.approved.json`
+(AGB §§ 4, 5, 6; Datenschutz 5), `docs/RELEASE_110_TURKEY.md`.
+
+## 6. Sprachen
+
+- BONIQEL gibt es auf Deutsch, Englisch, Türkisch und Arabisch, für das Team und für die Kunden.
+
+Quelle: `src/lib/home-i18n.ts` (faq „Welche Sprachen“), `.agents/product-marketing.md`.
+
+## 7. Datenschutz in einfachen Worten
+
+Nur diese Aussagen verwenden; jede Detailfrage, Auskunft, Löschung, Beschwerde oder Rechtsfrage:
+**nicht beantworten → Entwurf**.
+
+- Die Daten jedes Geschäfts sind getrennt; Rollen begrenzen, wer was sieht.
+- Kunden können ihre Daten selbst herunterladen und löschen (mit Konto im Datenschutzbereich, ohne Konto unter
+  „Karte verwalten“).
+- Der Auftragsverarbeitungsvertrag (AVV) nach Art. 28 DSGVO ist Teil des Vertrags und online lesbar.
+- Server in der EU (Amsterdam). Hosting über Railway, Zahlungen über Stripe.
+- Werbung an Kunden (Kundenpost) nur mit deren Einwilligung; die Einwilligung gibt der Kunde selbst.
+- Beim Schnellbeitritt speichert BONIQEL nur den Vornamen, freiwillig den Geburtstag (Tag, Monat), die Karte
+  mit Stand und Buchungen.
+- Datenschutzanfragen: info@boniqel.com, Betreff „Datenschutz“. Die Datenschutzerklärung steht auf
+  boniqel.com (Fußzeile).
+- Nicht sagen: „100 % DSGVO-konform“, „zertifiziert“, „anwaltlich geprüft“ oder Ähnliches.
+
+Quelle: `src/lib/home-i18n.ts` (trust), `ops/legal/legal-documents.v1.9.approved.json` (Datenschutz 1, 4a, 8a,
+11, 13), `.agents/product-marketing.md` (Objections).
+
+## 8. Händler werben Händler
+
+- Vorgesehen laut App-Texten: Ein Händler mit bezahltem Abo gibt seinen Code oder Link weiter. Der neue
+  Unternehmer bekommt zusätzlich zur 7-tägigen Testphase den ersten regulären Abomonat kostenlos, wenn er
+  innerhalb von 90 Tagen nach der Registrierung bucht. Der werbende Händler bekommt 5,00 € Guthaben auf sein Abo,
+  sobald der Geworbene seine erste reguläre Monatsrechnung bezahlt hat (Freigabe nach 14 Tagen); keine
+  Auszahlung. Den Gratismonat gibt es nur mit dem Code eines Händlers, nicht mit einem Partnercode.
+- Ob das Programm in Produktion eingeschaltet ist, steht nicht im Repo (Schalter `REFERRAL_PROGRAM_ENABLED`).
+  Deshalb: **nicht beantworten → Entwurf** (die Angaben oben sind nur für den Entwurf des Inhabers).
+
+Quelle: `src/lib/referral-text.ts` (de, Zeilen um 117–216), `src/lib/referral-config.ts`,
+`docs/REFERRAL_TERMS_OVERVIEW.md`.
+
+## 9. Partnerprogramm (Vertriebspartner)
+
+- Teilnahme **nur auf Einladung** durch BONIQEL; keine offene Registrierung.
+- Ein Partner gibt Geschäften seinen Code, Link oder QR-Code. Für jedes Geschäft, das sich damit registriert und
+  bezahlt, bekommt er insgesamt **4 Monatsbeiträge**: je 2 nach dem 1. und nach dem 4. bezahlten Monat des
+  Geschäfts, jeweils **14 Tage nach der Zahlung**. Ein Monatsbeitrag ist der Betrag, den das Geschäft
+  tatsächlich bezahlt hat (**brutto**, inklusive Steuern). Über einen Partner registrierte Läden bekommen keinen
+  Gratismonat.
+- Interesse: E-Mail an **info@boniqel.com**. Partnerseite: Link „Partner“ in der Fußzeile von boniqel.com.
+- Anfragen, Partner zu werden, Kooperationen, Investoren: **nicht beantworten → Entwurf** (diese Angaben sind
+  für den Entwurf des Inhabers).
+
+Quelle: `src/lib/partner-text.ts` (de, PARTNER_CONTACT), `docs/PARTNER_PROGRAM.md`.
+
+## 10. Links (höchstens einer pro Antwort)
+
+| Zweck | Link |
+| --- | --- |
+| Start Deutsch | boniqel.com/de |
+| Start Türkisch | boniqel.com/tr |
+| Start Arabisch | boniqel.com/ar |
+| Start Englisch | boniqel.com/en |
+| Registrierung | boniqel.com/de/sign-up (bzw. /tr, /ar, /en statt /de) |
+| Branchenseiten (nur Deutsch) | boniqel.com/de/branchen/cafe, …/baeckerei, …/friseur, …/barber, …/nagelstudio, …/kosmetik, …/imbiss-doener, …/kiosk-laden |
+| Hilfe für Händler | boniqel.com/de/hilfe |
+| Händler-App iPhone | apps.apple.com/app/id6834940015 |
+| Händler-App Android | play.google.com/store/apps/details?id=com.boniqel.merchant |
+
+- boniqel.com leitet auf app.boniqel.com weiter; beide Schreibweisen sind richtig. In Kommentaren den Link
+  ohne „https://“ schreiben. Keine Kurz-Links, keine fremden Links.
+
+Quelle: `src/lib/public-hosts.ts`, `src/lib/i18n.ts` (Sprachen de/en/tr/ar), `src/app/[locale]/` (sign-up,
+branchen, hilfe), `src/lib/trade-pages.ts` (slugs), `src/lib/app-stores.ts`, `antworten/vorlagen.md` (D1-Links).
+
+## 11. Kontakt
+
+- E-Mail: **info@boniqel.com** (allgemein, Kündigung, Datenschutz, Partner).
+- Telefon und WhatsApp: +49 231 13089781 (WhatsApp-Chat über den Link auf der Hilfeseite).
+- In automatischen Antworten: nur info@boniqel.com oder den passenden Link aus Abschnitt 10 nennen.
+  Telefonnummer nur, wenn ausdrücklich nach Telefon oder WhatsApp gefragt wird.
+
+Quelle: `src/lib/boniqel-contact.ts`, `src/lib/help-text.ts` (contact), `src/lib/partner-text.ts`,
+`ops/legal/legal-documents.v1.9.approved.json` (AGB § 6 Abs. 2, Datenschutz 1).
+
+## 12. Papierkarte oder digital (ehrlicher Vergleich)
+
+- Papierkarten gehen verloren, werden vergessen oder landen in der Waschmaschine; der Stammkunde fängt von vorn
+  an. Nachdrucken kostet Geld und Zeit.
+- Digital läuft die Karte im Browser oder Wallet; der Kunde sieht selbst, wie viele Stempel fehlen. Der Laden
+  hat eine Kundenliste mit Verlauf und eine Auswertung je Programm.
+- Ein Papierstempel lässt sich nachmachen; digital gilt jeder Code zwei Minuten und nur einmal.
+- Ehrlich: Papier braucht kein Handy und kein Internet. Wenn die Kunden an der Kasse kein Smartphone zur Hand
+  haben, ist die Papierkarte die einfachere Lösung.
+
+Quelle: `src/lib/guide-pages.ts` (stempelkarte-papier-oder-digital).
+
+## 13. Wettbewerber
+
+- Keine Aussagen über andere Anbieter, ihre Preise oder Schwächen. Keine Namen nennen.
+- Vergleichsfragen („Was ist besser als X?“, „Warum nicht Y?“): **nicht beantworten → Entwurf**.
+- Erlaubt ist nur der Vergleich mit der Papierkarte (Abschnitt 12).
+
+Quelle: `.agents/product-marketing.md` (Competitive Landscape, Proof Points).
+
+## 14. Händlerstimme
+
+- Genau eine freigegebene Stimme: Asselner Barber Shop, Dortmund-Asseln (Stand Dezember 2026). Nur wörtlich oder
+  gekürzt, nie umformuliert, immer mit Ladenname und Stand, nur auf Deutsch. Beispiel (wörtlich):
+  „Wir haben mittlerweile über 80 Kunden auf der Karte, und bei uns lässt sich das gut in den normalen Ablauf im
+  Laden einbauen.“ (Asselner Barber Shop, Stand Dezember 2026)
+- Sonst keine Kundenzahlen, Zitate, Umsatz- oder Erfolgsversprechen.
+
+Quelle: `src/lib/merchant-voice.ts`, `.agents/product-marketing.md` (Proof Points).
+
+## 15. Begriffe je Sprache (aus den App-Texten)
+
+| Deutsch | Türkisch | Arabisch | Englisch |
+| --- | --- | --- | --- |
+| Stempelkarte | damga kartı | بطاقة أختام | stamp card |
+| Stempel | damga | ختم | stamp |
+| Prämie | ödül | مكافأة | reward |
+| 7 Tage kostenlos | 7 gün ücretsiz | 7 أيام مجانًا | 7 days free |
+| monatlich kündbar | her ay iptal edilebilir | يمكن الإلغاء شهريًا | cancel monthly |
+| ohne App | uygulamasız | بلا تطبيق | no app |
+| QR-Code scannen | QR kodu tara | امسح رمز QR | scan the QR code |
+
+Quelle: `src/lib/home-i18n.ts` (de, tr, ar, en).
+
+---
+
+## 16. Tonleitfaden
+
+- **Länge:** Kommentare 1–3 Sätze. Direktnachrichten bis etwa 5 Sätze.
+- **Anrede:** Deutsch in Du-Form (Markenstimme). Türkisch „sen“ wie in den K-Vorlagen. Arabisch einfach und
+  freundlich wie in den K-Vorlagen; schreibt die Person Hocharabisch, in Hocharabisch antworten. Englisch locker,
+  „you“. Mails bleiben Sie-Form und laufen nur über M1/M2.
+- **Sprache:** in der Sprache der Person (DE, TR, AR, EN). Jede andere Sprache: Antwort auf Englisch. Ist die
+  Sprache nicht erkennbar (nur Emoji, nur Zeichen): keine Antwort (siehe K7) bzw. Entwurf.
+- **Einstieg:** direkt die Antwort auf die Frage, kein „Tolle Frage!“. Alltag des Ladens vor Funktionsnamen.
+- **Links:** höchstens einer, nur aus Abschnitt 10, passend zur Sprache.
+- **Emoji:** 0–1. **Keine Hashtags.** Niemanden markieren.
+- **Kein Druck:** keine künstliche Dringlichkeit („nur heute“, „schnell sein“), keine Superlative, keine
+  Heilsversprechen, keine KI-Floskeln, keine Umsatzversprechen.
+- **Ehrlich:** Wenn etwas nicht geht oder unklar ist, nicht schönreden; dann Entwurf.
+- **Vermeiden:** „Loyalty-Plattform“, „CRM“, „Retention“, „Engagement“. Besser: „Stempelkarte“, „Stammkunden“,
+  „der zehnte ist gratis“.
+- **Direktnachrichten** enden immer mit einer eigenen letzten Zeile: „(automatische Antwort)“ /
+  „(otomatik yanıt)“ / „(رد تلقائي)“ / „(automatic reply)“ in der Sprache der Antwort.
+
+Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen), `antworten/vorlagen.md`
+(Kopfregeln, D-Regeln).
+
+---
+
+## 17. FAQ (kurze Antworten, Deutsch; für andere Sprachen sinngleich übersetzen)
+
+„→ Entwurf“ heißt: nicht automatisch senden, Entwurf für den Inhaber.
+
+1. **Was kostet das?** 9,99 € im Monat inkl. 19 % USt. für Läden in Deutschland, alle Funktionen drin. Die
+   ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Monatlich kündbar.
+2. **Was kostet es in der Türkei?** 499,99 TL im Monat, ohne deutsche USt., Zahlung nur per Karte, 7 Tage
+   kostenlos testen. (Frage, ob die Buchung schon offen ist → Entwurf.)
+3. **Gibt es einen Rabatt / Jahrespreis?** → Entwurf.
+4. **Zu teuer.** Ehrlich bleiben, nicht drängen: Es ist ein Tarif mit allen Funktionen für 9,99 € im Monat,
+   monatlich kündbar, und die ersten 7 Tage kosten nichts; so lässt sich in Ruhe testen, ob es im Laden passt.
+   Keine Rechnung mit Umsatz versprechen.
+5. **Muss ich nach dem Test zahlen?** Nein. Die Testphase endet automatisch, ohne Buchung entstehen keine Kosten.
+6. **Brauche ich eine Kreditkarte für den Test?** Nein, für die Testphase sind keine Zahlungsdaten nötig.
+7. **Kann ich kündigen?** Ja, monatlich, ohne Mindestlaufzeit, zum Ende des laufenden Abrechnungszeitraums: im
+   Kundenportal unter „Abo & Abrechnung“ oder per E-Mail an info@boniqel.com. (Konkreter Kündigungswunsch,
+   Erstattung, Rechnung → Entwurf.)
+8. **Wie bezahle ich?** Über Stripe mit den bei der Bestellung angebotenen Zahlungsarten (Kreditkarte,
+   gegebenenfalls SEPA-Lastschrift); in der Türkei nur Karte.
+9. **Brauchen meine Kunden eine App?** Nein. Kunden scannen den QR-Code; die Karte läuft im Browser und kann in
+   Apple Wallet oder Google Wallet gespeichert werden.
+10. **Brauche ich als Laden eine App?** Nein, der Browser genügt. Es gibt aber die Händler-Apps „BONIQEL Händler“
+    (iPhone) und „BONIQEL Merchant“ (Android) zum Stempeln.
+11. **Meine Kunden haben kein Smartphone / sind nicht digital.** Ehrlich: Wer an der Kasse kein Smartphone dabei
+    hat, für den ist Papier einfacher. Wer eins hat, scannt einmal den QR-Code und hat die Karte im Browser oder
+    Wallet, ohne App.
+12. **Müssen Kunden ein Konto anlegen?** Nicht unbedingt. Mit Schnellbeitritt reicht der Vorname, ohne Konto,
+    Passwort oder E-Mail. Der Laden kann auch die Anmeldung mit E-Mail nutzen.
+13. **Wie stempele ich?** Kunde zeigt seinen Code, du scannst ihn mit der Kamera oder tippst ihn ein, fertig.
+14. **Welche Hardware brauche ich?** Keine besondere: Smartphone, Tablet oder Computer mit Browser. Den QR-Code
+    druckst du als Plakat aus.
+15. **Wie lange dauert die Einrichtung?** Registrieren, Geschäft anlegen, Vorlage wählen, QR-Code drucken; die
+    Hilfeseite nennt dafür etwa 5 Minuten.
+16. **Funktioniert das für Friseure / Barber?** Ja, z. B. ein Stempel pro Termin, 10. Haarschnitt gratis; Ziel
+    und Prämie legst du selbst fest. Link: boniqel.com/de/branchen/friseur bzw. …/barber.
+17. **Für Cafés?** Ja, z. B. jeder x-te Kaffee gratis; Code zeigen, scannen, auch wenn viel los ist.
+    Link: boniqel.com/de/branchen/cafe.
+18. **Für Bäckereien?** Ja, z. B. jedes 8. Gebäck gratis; mehrere Programme möglich (Brötchen, Kuchen).
+    Link: boniqel.com/de/branchen/baeckerei.
+19. **Für Nagelstudio / Kosmetik / Imbiss / Kiosk?** Ja, dafür gibt es eigene Seiten unter boniqel.com/de/branchen.
+20. **Für eine andere Branche (Restaurant, Fitness, …)?** → Entwurf.
+21. **Kann ich mehrere Karten anbieten?** Ja, bis zu 30 Stempel- oder Punkteprogramme gleichzeitig.
+22. **Gilt ein Abo für mehrere Filialen?** Nein, ein Abo gilt für einen Standort. Jede weitere Filiale ist ein
+    eigenes Geschäft mit eigenem Abo, verwaltbar mit demselben Konto.
+23. **Können meine Mitarbeiter stempeln?** Ja, du lädst dein Team per E-Mail ein und gibst Rollen; bis zu 100
+    Mitglieder.
+24. **Kann jemand schummeln?** Jeder Kundencode gilt zwei Minuten und nur einmal; stempeln kann nur dein
+    angemeldetes Team. Pro Programm legst du Limits pro Besuch und Wartezeiten fest.
+25. **Kann ich Kunden Nachrichten schicken?** Ja, mit Kundenpost: kurze Nachricht auf die Wallet-Karte, Werbung
+    nur an Kunden mit Einwilligung, Versand 9–20 Uhr, höchstens einmal pro Woche je Kunde.
+26. **Gibt es Gutscheine?** Ja, unter „Angebote & Gutscheine“: sichtbar auf den Karten deiner Kunden, einmal je
+    Kunde einlösbar, mit Ablaufdatum und Gesamtlimit möglich.
+27. **Funktioniert es mit Apple Wallet und Google Wallet?** Ja. Stempelstand und Prämie aktualisieren sich dort
+    automatisch; die Karte im Browser bleibt zusätzlich verfügbar.
+28. **Welche Sprachen?** Deutsch, Englisch, Türkisch und Arabisch, für Team und Kunden.
+29. **Was ist mit Datenschutz?** Die Daten jedes Ladens sind getrennt, Server in der EU (Amsterdam), der AVV
+    ist Teil des Vertrags, Kunden können ihre Daten selbst herunterladen und löschen, Werbung nur mit
+    Einwilligung. (Konkrete Rechts- oder Datenanfrage → Entwurf.)
+30. **Was ist der Unterschied zur Papierkarte?** Geht nicht verloren, Kunde sieht seinen Stand, du siehst
+    Kundenliste und Auswertung, Codes sind fälschungssicherer. Papier braucht dafür kein Handy.
+31. **Was passiert mit meinen Daten nach der Kündigung?** Nach Vertragsende kannst du sie noch 30 Tage lesen und
+    exportieren.
+32. **Woher kommt BONIQEL?** Entwickelt und betreut in Dortmund.
+33. **Wo melde ich mich an?** Auf boniqel.com (Registrierung: boniqel.com/de/sign-up bzw. /tr, /ar, /en).
+    In den Händler-Apps kann man sich nur anmelden, nicht registrieren.
+34. **Kosten für meine Kunden?** Keine, die Teilnahme ist für Kunden kostenlos.
+35. **Gibt es Händler werben Händler / Empfehlungsrabatt?** → Entwurf.
+36. **Wie werde ich Partner / Vertriebspartner?** → Entwurf (Infos für den Entwurf: Abschnitt 9).
+37. **Ist BONIQEL besser als [Anbieter]?** → Entwurf.
+38. **Funktioniert es mit meiner Kasse?** → Entwurf.
+39. **Ich bin Kunde eines Ladens, meine Karte / meine Stempel fehlen.** → Entwurf (konkretes Konto).
+40. **Kann ich BONIQEL in einem anderen Land nutzen (nicht DE/TR)?** → Entwurf.
