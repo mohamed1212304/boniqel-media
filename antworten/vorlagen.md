@@ -81,6 +81,19 @@ zusätzlich EN (freie Antworten) → Entwurf.
 
 **TR:** Evet 🙂 BONIQEL Türkçe, Arapça, Almanca ve İngilizce olarak kullanılabilir.
 
+## K8 Anderes Land („gibt es das auch in Syrien/Österreich/…?“, „هل متاح في سوريا؟“, „Almanya dışında da var mı?“)
+
+Freigabe Inhaber: 12.12.2026 (Chat, nach seiner eigenen Antwort auf TikTok). Nur für die einfache Frage, ob
+BONIQEL in einem Land außer Deutschland und der Türkei nutzbar ist. Alles darüber hinaus → Entwurf.
+
+**DE:** Danke für deine Frage 🙏 BONIQEL gibt es im Moment nur in Deutschland und der Türkei, weil die Zahlung per Karte läuft und in anderen Ländern noch nicht möglich ist. Wir haben dein Interesse notiert und melden uns, sobald es geht.
+
+**AR:** أهلاً وشكراً على سؤالك! 🙏 حالياً BONIQEL متاح فقط في ألمانيا وتركيا، لأن الدفع يتم بالبطاقة وغير متاح بعد في بلدك. سجّلنا اهتمامك، وإن شاء الله نخبرك أول ما يصير متاح.
+
+**TR:** Sorduğun için teşekkürler 🙏 BONIQEL şu anda yalnızca Almanya ve Türkiye'de kullanılabiliyor, çünkü ödeme kartla yapılıyor ve diğer ülkelerde henüz mümkün değil. İlgini not ettik, mümkün olduğunda haber vereceğiz.
+
+**EN (nur freie Antworten):** Thanks for asking 🙏 BONIQEL is currently only available in Germany and Turkey, because payment is by card and not yet possible in other countries. We've noted your interest and will let you know once it is.
+
 ## K7 Kurzes Lob („👍“, „super“, „🔥“, „ممتاز“, „harika“)
 
 Keine Antwort und kein Like. Im Bericht aufführen; der Inhaber liked von Hand.
@@ -124,7 +137,7 @@ bei K/M) · PR 418 gemergt am 11.12.2026.
 
 ### Regeln
 
-- Kanäle: Instagram und Facebook (Zernio). TikTok kann keine DMs über Zernio, dort nur Kommentar-Antworten (K1–K7).
+- Kanäle: Instagram und Facebook (Zernio). TikTok kann keine DMs über Zernio, dort nur Kommentar-Antworten (K1–K8).
 - **Stichwort-DM (D1):** nur unter eigenen Beiträgen oder Anzeigen, die das Stichwort und den Inhalt der DM
   ausdrücklich ankündigen (z. B. „Kommentiere TEST, dann schicke ich dir den Link zum kostenlosen Test“). D1 enthält
   nicht mehr als angekündigt. Ein Beitrag hat genau eine Sprache, die DM ist in dieser Sprache.
@@ -137,7 +150,7 @@ bei K/M) · PR 418 gemergt am 11.12.2026.
 - **D1 TR** nur unter Beiträgen/Anzeigen, die ausschließlich auf Deutschland ausgerichtet sind; sonst keine
   türkische Stichwort-Automation (Türkei: anderer Preis).
 - **Zählung:** D0 und D1 zusammen gelten als eine automatische Antwort (Thema „Stichwort“). Danach höchstens eine
-  weitere automatische Antwort (K1–K6) auf eine DM derselben Person.
+  weitere automatische Antwort (K1–K6, K8) auf eine DM derselben Person.
 - **Antwort auf eine eingehende DM:** nur innerhalb von 24 Stunden nach der letzten Nachricht der Person, sonst
   Entwurf für den Inhaber. Gleiche Regeln und Texte wie bei Kommentaren (K1–K6, wörtlich, Sprache der Nachricht,
   höchstens eine Antwort pro Thema und zwei insgesamt). Alles aus „NIE automatisch“ → Entwurf.
@@ -176,7 +189,8 @@ Rechnung/Zahlung, Beschwerde, Kritik, Datenschutz/Recht, Presse, Kooperation, Be
 Anhang, alles von bestehenden Kunden, alles Unklare. Außerdem: Abwesenheitsnotizen, Auto-Replies,
 noreply-/Mailer-Daemon-Absender, Newsletter, Verteiler (Gefahr von Antwortschleifen); Abmeldung, Widerspruch
 oder „keine Mails mehr“; Endkunden/Karteninhaber eines Ladens (Fragen zu ihrer Karte); Fragen aus dem Ausland
-oder zu Preisen außerhalb Deutschlands (Türkei: anderer Preis laut pricing.ts); Vergleich mit anderen Anbietern;
+oder zu Preisen außerhalb Deutschlands (Türkei: anderer Preis laut pricing.ts), außer der einfachen Frage
+„gibt es das auch in <Land>?“ (→ K8, seit 12.12.2026); Vergleich mit anderen Anbietern;
 Nachrichten mit mehreren Fragen, die keine einzelne Vorlage ganz abdeckt; Kommentare, die eine dritte Person
 markieren; Branche oder Sprache, die nicht ausdrücklich in K4
 bzw. K6 steht. Spam, Beleidigung, Provokation: nicht antworten

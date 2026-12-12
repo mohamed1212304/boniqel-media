@@ -155,8 +155,15 @@ Quelle: `src/lib/home-i18n.ts` (pricing.items, faq), `src/lib/trade-pages.ts` (B
 
 ### Andere Länder, Sonderpreise
 
-- Andere Länder, Umsatzsteuerfragen außerhalb Deutschlands, Rabatte, Jahrespreis, Rechnungskorrekturen,
-  Erstattungen: **nicht beantworten → Entwurf**.
+- **In welchen Ländern gibt es BONIQEL?** (Inhaber 12.12.2026) Im Moment nur für Läden in **Deutschland** und in
+  der **Türkei**. Die Zahlung läuft per Karte; in anderen Ländern ist sie noch nicht möglich. Die einfache Frage
+  „Gibt es BONIQEL auch in <Land>?“ / „Kann ich das in <Land> nutzen?“ darf beantwortet werden: mit Vorlage K8
+  (wörtlich) oder frei mit genau diesen Aussagen. Nie einen Zeitpunkt versprechen, nie etwas zu Sanktionen,
+  Gesetzen, Steuern oder Zahlungswegen des anderen Landes sagen, keine Umwege anbieten (z. B. Laden in
+  Deutschland anmelden, fremde Karte).
+- Alles darüber hinaus zu anderen Ländern (Preis in anderer Währung, Steuer, „wann kommt es“, Vertrieb oder
+  Partnerschaft im Ausland), Umsatzsteuerfragen außerhalb Deutschlands, Rabatte, Jahrespreis,
+  Rechnungskorrekturen, Erstattungen: **nicht beantworten → Entwurf**.
 - Weitere Nutzungsgrenzen (Buchungen je Monat) werden vor der Bestellung angezeigt; keine Zahl nennen.
 
 Quelle: `src/lib/pricing.ts` (standardPriceMinor 999, turkeyPriceMinor 49999), `src/lib/home-i18n.ts`
