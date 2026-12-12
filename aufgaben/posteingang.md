@@ -182,8 +182,9 @@ hätte sie jemand anderes geschrieben. Gesendet wird nur, was **jede** Frage mit
   DM-Konversation und Lauf**; höchstens **5 automatische Antworten pro Person in 24 Stunden** über alle Kanäle
   (danach Entwurf).
 - Nie: Werbung an Personen, die nicht zuerst geschrieben haben; Erstkontakt; Kommentare bei fremden Beiträgen;
-  Liken, Folgen; Scraping; jemanden markieren; Kommentare löschen oder ausblenden; Kundendaten in Bericht oder
-  Repo außer Benutzername/Absenderadresse im Protokoll.
+  Liken, Folgen; Scraping; jemanden markieren; Kommentare löschen oder ausblenden; Kundendaten im Bericht außer
+  dem Benutzernamen. Dieses Repo ist **öffentlich**: dort nie Benutzernamen, Namen, Mail-Adressen oder
+  Telefonnummern, nur die IDs aus Abschnitt 7.
 - Senden nur über die offiziellen Schnittstellen (Zernio, Gmail-Connector), nie über einen Browser.
 - Fehler einer Aktion: nicht in Schleife wiederholen, im Bericht nennen.
 
@@ -191,16 +192,21 @@ hätte sie jemand anderes geschrieben. Gesendet wird nur, was **jede** Frage mit
 
 - antworten/protokoll.md: je gesendeter Antwort **und je Entwurf oder bewusster Nicht-Antwort** eine Zeile (damit
   spätere Läufe denselben Kommentar bzw. dieselbe Nachricht nicht erneut bearbeiten und nicht erneut pushen)
-  „<Datum Uhrzeit> | <Kanal> | <Benutzername oder Absender> | <Sprache> | <Vorlage, z. B. K1-AR, oder „frei“> |
-  <Kurzinhalt ohne persönliche Daten, z. B. „Preis + Test erklärt“> | <ID bzw. Link>“.
+  „<Datum Uhrzeit> | <Kanal> | <Konto-ID der Person, wie Zernio sie liefert (z. B. from.id), sonst „–“; bei Mails
+  „–“> | <Sprache> | <Vorlage, z. B. K1-AR, oder „frei“> | <Kurzinhalt ohne persönliche Daten, z. B. „Preis + Test
+  erklärt“> | <ID bzw. Link>“. Nie den Benutzernamen oder die Mail-Adresse.
   Im Feld Vorlage: Vorlage, „frei“, „Entwurf“ oder „keine Antwort (<Grund in 1–2 Wörtern>)“. Nur gesendete
   Zeilen zählen für die Grenzen. Bei DMs als ID „<Konversations-ID>/<ID der beantworteten eingehenden
-  Nachricht>“, bei Kommentaren die Kommentar-ID. Neue Zeilen direkt über der Überschrift „## STOPP-Liste“
-  einfügen.
-- Nie Nachrichtentext, Telefonnummern, Mail-Adressen (außer Absender von Mails), Fotos oder Angaben über Dritte
-  ins Protokoll oder ins Repo.
-- STOPP-Fälle unter „STOPP-Liste“: „<Datum> | <Kanal> | <Benutzername> | <Konto-ID der Person, falls
-  geliefert> | STOPP“. Die STOPP-Liste gilt über alle Kanäle für dieselbe Person.
+  Nachricht>“, bei Kommentaren die Kommentar-ID, bei Mails die Gmail-Thread-ID. Neue Zeilen direkt über der
+  Überschrift „## STOPP-Liste“ einfügen. Die Grenze „5 pro Person in 24 Stunden“ zählt über die Konto-ID; fehlt
+  sie, über die Konversation.
+- Aufbewahrung (Inhaber 11.12.2026): Jeder Lauf löscht vor dem Schreiben alle Zeilen über „## STOPP-Liste“, die
+  älter als **90 Tage** sind. STOPP-Einträge bleiben, damit die Person nie wieder angeschrieben wird.
+- Nie Nachrichtentext, Benutzernamen, Namen, Telefonnummern, Mail-Adressen, Fotos oder Angaben über Dritte ins
+  Protokoll oder ins Repo.
+- STOPP-Fälle unter „STOPP-Liste“: „<Datum> | <Kanal> | <Konto-ID der Person> | STOPP“. Liefert Zernio keine
+  Konto-ID: Konversations- bzw. Kommentar-ID und im Bericht den Benutzernamen nennen, damit der Inhaber die Person
+  von Hand sperrt. Die STOPP-Liste gilt über alle Kanäle für dieselbe Person.
 - Danach commit + push auf main von boniqel-media. Commit-Nachricht endet mit:
   Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 - Entwürfe für Kommentare und DMs stehen nur im Bericht (nicht im Repo); Mail-Entwürfe als Gmail-Entwurf.
@@ -217,6 +223,7 @@ hätte sie jemand anderes geschrieben. Gesendet wird nur, was **jede** Frage mit
 
 Abschnitt (höchstens 8 Zeilen; ohne Neues: „📬 Posteingang: nichts Neues“):
 „📬 Posteingang“
-Automatisch beantwortet: <Anzahl> (je Zeile Kanal · Benutzername · Vorlage oder „frei“ · Kurzinhalt).
+Automatisch beantwortet: <Anzahl> (je Zeile Kanal · Benutzername aus diesem Lauf, im Morgenlauf aus dem
+Protokoll nur Kanal · Vorlage oder „frei“ · Kurzinhalt).
 Wartet auf dich: je Fall eine Zeile (Kanal · Wer · worum es geht · Vorschlag bzw. wo der Entwurf liegt).
 Hinweise: STOPP, Sperren, Fehler, fehlende Verbindungen, Rest für den nächsten Lauf.
