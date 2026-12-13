@@ -76,7 +76,8 @@ Mails bleiben bei den Vorlagen (keine freien Antworten per Mail).
   create_comment_reply (id des Kommentars = Wert aus „id“), canReply muss true sein. **Höchstens eine Antwort
   pro Kommentar**, nie eine zweite Antwort unter denselben Kommentar.
 - Stichwort-Kommentare (nur das angekündigte Stichwort, siehe D-Regeln in vorlagen.md) bedient Zernio selbst
-  (D0/D1); dieser Teil antwortet darauf nicht zusätzlich.
+  (D0/D1) auf Instagram und Facebook; dieser Teil antwortet dort nicht zusätzlich. Auf TikTok gibt es keine
+  Automation: „KARTE“-Kommentare beantwortet dieser Teil mit D2-KARTE (vorlagen.md).
 - Fehlt ein Konto oder meldet Zernio fehlende Rechte: nichts weiter versuchen, im Bericht „<Kanal> in Zernio neu
   verbinden“.
 

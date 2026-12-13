@@ -142,6 +142,9 @@ bei K/M) · PR 418 gemergt am 11.12.2026.
   ausdrücklich ankündigen (z. B. „Kommentiere TEST, dann schicke ich dir den Link zum kostenlosen Test“). D1 enthält
   nicht mehr als angekündigt. Ein Beitrag hat genau eine Sprache, die DM ist in dieser Sprache.
   Stichwörter: DE „TEST“; AR „تجربة“, „تجربه“ oder „TEST“; TR „DENE“ oder „TEST“.
+  Zusätzlich seit 13.12.2026 (Inhaber, Chat): DE „KARTE“ für die Reels „Barbershop – der zweite Besuch“ und
+  „Salon – drei Dinge“ samt Barbershop-Anzeige (Texte D1-KARTE). Unter dem Barbershop-Reel und der Anzeige
+  matchMode „word“, weil dort „KARTE und deine Branche“ angekündigt ist; unter dem Salon-Reel „exact“.
   Zernio-Kommentar-Automation pro Beitrag/Anzeige mit: matchMode „exact“ (Kommentar besteht nur aus dem Stichwort), Tippfehler-Toleranz aus, repeatPolicy „once“ (jede Person
   höchstens eine Stichwort-DM pro Beitrag), publicReplyPolicy „after_dm“ (D0 nur nach erfolgreicher DM),
   likeComment und hideComment aus, keine Buttons, keine Karten, dmMessage = D1 wörtlich, commentReply = D0 wörtlich.
@@ -179,6 +182,32 @@ Registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 7 Tage sind kos
 **TR:** Merhaba 👋 Başlamak için link: boniqel.com/tr
 Kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 7 gün ücretsiz, ödeme bilgisi gerekmez. Sonra aylık 9,99 €, her ay iptal edilebilir. Müşterilerinin uygulama indirmesine gerek yok.
 (otomatik yanıt)
+
+### D1-KARTE Stichwort-DM „KARTE“ (nur Deutsch)
+
+**Barbershop (Reel + Anzeige):** Hallo 👋 Hier ist deine Beispielkarte für Barbershops: boniqel.com/de/branchen/barber
+Dort siehst du, wie die Karte aussieht, und kannst sie direkt für deinen Laden anlegen. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
+(automatische Antwort)
+
+**Salon:** Hallo 👋 Hier ist dein Link: boniqel.com/de/branchen/friseur
+Dort siehst du eine Beispielkarte für Salons und kannst deine eigene direkt anlegen. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
+(automatische Antwort)
+
+Zernio-Automationen (13.12.2026, alle aktiv, repeat „once“, D0 nach erfolgreicher DM): Instagram Barbershop-Reel
+6b1f0018cd1626bfc0f0c87d, Instagram Salon-Reel 6b1f00304e1dd3937093293f, Instagram Barbershop-Anzeige
+6b1f0031bac79c66fbe61356, Facebook Barbershop-Anzeige 6b1f004acd1626bfc0f0c89a, Facebook Barbershop-Reel
+6b1f004a4e1dd39370932952, Facebook Salon-Reel 6b1f004b9d57ce666b782627.
+
+### D2-KARTE TikTok (Kommentar-Antwort, keine DM möglich)
+
+Kommentiert jemand unter dem Barbershop- oder Salon-Reel auf TikTok „KARTE“ (allein oder mit Branche), antwortet
+der Posteingang-Agent öffentlich, einmal pro Person, wörtlich:
+
+**Barbershop:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/barber 👋 Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
+**Salon:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/friseur 👋 Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
+
+Nennt der Kommentar eine andere Branche als Barber/Friseur, die in wissen.md Abschnitt 10 eine Branchenseite hat,
+gilt derselbe Satz mit dieser Branchenseite.
 
 ---
 
