@@ -1,6 +1,6 @@
 # Warme Läden
 
-Geschäftskonten, die öffentlich unter Reels deutscher Anbieter digitaler Stempelkarten kommentiert haben (Auftrag des Inhabers vom 14.12.2026). Die Tagesliste (aufgaben/tagesliste.md, Abschnitt 2a) übernimmt bis zu 5 pro Tag mit Signal "W".
+Geschäftskonten, die öffentlich unter Reels deutscher Anbieter digitaler Stempelkarten kommentiert haben (Auftrag des Inhabers vom 14.12.2026). Die Tagesliste (aufgaben/tagesliste.md, Abschnitt 2a) übernimmt sie mit Signal "W" (seit 15.12.2026 alle offenen, höchstens 30 pro Tag). Neue Einträge trägt Mo–Fr um 07:41 der Lauf „BONIQEL Warme Läden“ ein (aufgaben/warme-laeden.md), Profile der Wettbewerber stehen in akquise/wettbewerber.md.
 
 Regeln:
 - Nur Geschäftskonten (Laden, Salon, selbstständiger Friseur). Konten von Privatpersonen werden beim Abruf verworfen und hier nie eingetragen.
@@ -8,6 +8,8 @@ Regeln:
 - Gastronomie und Imbiss vorerst nicht eintragen (Entscheidung des Inhabers zur Tagesliste).
 
 Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die 15 neuesten Kommentare lesbar. Nur Läden in Deutschland eintragen (BONIQEL gibt es vorerst nur in Deutschland und der Türkei); Läden aus Österreich oder der Schweiz weglassen.
+
+## Warme Läden
 
 | Name | Instagram-Link | Ort | Branche | Hinweis |
 | --- | --- | --- | --- | --- |
@@ -18,3 +20,24 @@ Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclu
 | feinschnitt hairstudio | https://www.instagram.com/feinschnitt_hairstudio/ | Münster (NRW) | Friseur | Friseurmeisterbetrieb, Damen und Herren |
 | Eiscafé Baldini | https://www.instagram.com/eiscafebaldini/ | Düsseldorf-Benrath (NRW) | Café | Eiscafé, Frozen Yogurt |
 | 22_cutzzz | https://www.instagram.com/22_cutzzz/ | Villingen-Schwenningen | Barber | Geschäftskonto „Barber“, Online-Termine |
+
+## Geprüft, nicht passend
+
+Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werden. Privatpersonen stehen hier nie.
+
+| Name | Instagram-Link | Grund |
+| --- | --- | --- |
+| Amici Barbershop | https://www.instagram.com/amici.barbershop/ | Österreich |
+| Schadzi Cafe | https://www.instagram.com/schadzicafe/ | Österreich |
+| white_cafe_arbon | https://www.instagram.com/white_cafe_arbon/ | Schweiz (laut Name, nicht geprüft) |
+| Hafenstudio Wismar | https://www.instagram.com/hafenstudiowismarofficial/ | Eventlocation, keine Zielbranche |
+| celor.official | https://www.instagram.com/celor.official/ | Modemarke, keine Zielbranche |
+| premiumcarsgmbh | https://www.instagram.com/premiumcarsgmbh/ | keine Zielbranche (laut Name) |
+| chogolf_official | https://www.instagram.com/chogolf_official/ | keine Zielbranche (laut Name) |
+| hahnchengrill_samanci | https://www.instagram.com/hahnchengrill_samanci/ | Gastro/Imbiss (laut Name) |
+| pastabochum | https://www.instagram.com/pastabochum/ | Gastro (laut Name) |
+| pizzaevinobynagim | https://www.instagram.com/pizzaevinobynagim/ | Gastro (laut Name) |
+| restaurantmichelangeloeisenach | https://www.instagram.com/restaurantmichelangeloeisenach/ | Gastro (laut Name) |
+| ristorante.waldblick | https://www.instagram.com/ristorante.waldblick/ | Gastro (laut Name) |
+| ganeshafellbach | https://www.instagram.com/ganeshafellbach/ | Gastro (laut Name) |
+| sama77grill | https://www.instagram.com/sama77grill/ | Gastro/Imbiss (laut Name) |

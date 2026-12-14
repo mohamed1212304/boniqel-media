@@ -8,6 +8,7 @@ Aufgaben, die diese Anleitungen in fester Reihenfolge ausführen:
 | BONIQEL Morgenlauf | täglich 08:23 | `posteingang.md`, `gesamtbericht.md`; Mo–Fr zusätzlich `tagesliste.md`; donnerstags zusätzlich `geld-check.md` |
 | BONIQEL Posteingang | stündlich von 9 bis 22 Uhr (seit 11.12.2026; Einrichtung der Zeiten durch den Inhaber) | `posteingang.md` (BONIQEL-Agent) |
 | BONIQEL Wochenlauf | sonntags 18:34 | `social-wochenplan.md`, danach `wachstums-check.md` |
+| BONIQEL Warme Läden | Mo–Fr 07:41 (seit 15.12.2026, Auftrag des Inhabers) | `warme-laeden.md` (vor der Tagesliste des Morgenlaufs) |
 
 Regeln für alle Teile:
 - Jede Datei ist ein eigener Teil mit eigenen Grenzen. Grenzen eines Teils gelten nur für diesen Teil, aber die
