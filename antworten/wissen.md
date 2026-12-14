@@ -219,8 +219,8 @@ Quelle: `src/lib/referral-text.ts` (de, Zeilen um 117–216), `src/lib/referral-
   Partner anmelden. BONIQEL prüft jede Anmeldung einzeln und schaltet frei; erst danach gibt es den Partnercode.
 - Ein Partner gibt Geschäften seinen Code, Link oder QR-Code und bekommt für jedes Geschäft, das sich damit
   registriert und bezahlt, eine Provision. **Die Höhe der Provision ist intern** (Inhaber, 14.12.2026): öffentlich
-  keine Beträge, Raten oder Monatszahlen nennen. Angemeldete Konten sehen sie auf der Partnerseite. Über einen
-  Partner registrierte Läden bekommen keinen Gratismonat.
+  keine Beträge, Raten oder Monatszahlen nennen, auch nicht im Entwurf. Partner sehen sie erst nach der Freigabe in
+  ihrem Partnerbereich. Über einen Partner registrierte Läden bekommen keinen Gratismonat.
 - Interesse: E-Mail an **info@boniqel.com**. Partnerseite: Link „Partner“ in der Fußzeile von boniqel.com.
 - Anfragen, Partner zu werden, Kooperationen, Investoren: **nicht beantworten → Entwurf** (der Inhaber entscheidet,
   was er schreibt).
