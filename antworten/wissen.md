@@ -215,15 +215,15 @@ Quelle: `src/lib/referral-text.ts` (de, Zeilen um 117–216), `src/lib/referral-
 
 ## 9. Partnerprogramm (Vertriebspartner)
 
-- Teilnahme **nur auf Einladung** durch BONIQEL; keine offene Registrierung.
-- Ein Partner gibt Geschäften seinen Code, Link oder QR-Code. Für jedes Geschäft, das sich damit registriert und
-  bezahlt, bekommt er insgesamt **4 Monatsbeiträge**: je 2 nach dem 1. und nach dem 4. bezahlten Monat des
-  Geschäfts, jeweils **14 Tage nach der Zahlung**. Ein Monatsbeitrag ist der Betrag, den das Geschäft
-  tatsächlich bezahlt hat (**brutto**, inklusive Steuern). Über einen Partner registrierte Läden bekommen keinen
-  Gratismonat.
+- Anmeldung offen: Konto auf boniqel.com anlegen und auf der Partnerseite (Link „Partner“ in der Fußzeile) als
+  Partner anmelden. BONIQEL prüft jede Anmeldung einzeln und schaltet frei; erst danach gibt es den Partnercode.
+- Ein Partner gibt Geschäften seinen Code, Link oder QR-Code und bekommt für jedes Geschäft, das sich damit
+  registriert und bezahlt, eine Provision. **Die Höhe der Provision ist intern** (Inhaber, 14.12.2026): öffentlich
+  keine Beträge, Raten oder Monatszahlen nennen. Angemeldete Konten sehen sie auf der Partnerseite. Über einen
+  Partner registrierte Läden bekommen keinen Gratismonat.
 - Interesse: E-Mail an **info@boniqel.com**. Partnerseite: Link „Partner“ in der Fußzeile von boniqel.com.
-- Anfragen, Partner zu werden, Kooperationen, Investoren: **nicht beantworten → Entwurf** (diese Angaben sind
-  für den Entwurf des Inhabers).
+- Anfragen, Partner zu werden, Kooperationen, Investoren: **nicht beantworten → Entwurf** (der Inhaber entscheidet,
+  was er schreibt).
 
 Quelle: `src/lib/partner-text.ts` (de, PARTNER_CONTACT), `docs/PARTNER_PROGRAM.md`.
 
