@@ -10,26 +10,28 @@ Entscheidung des Inhabers vom 07.12.2026: Reine Komplimente haben keine Antworte
 
 Entscheidung des Inhabers vom 14.12.2026: Bis zum 14.12. wurden 75 Läden in Dortmund kommentiert, ohne eine eingetragene Antwort. Ab 15.12.2026 sucht die Liste in ganz NRW statt nur in Dortmund und gezielter: Vorrang haben Läden mit einem belegten Anlass (Abschnitt 2), dazu die Spalten "Ort" und "Signal". Warme Läden aus akquise/warme-laeden.md kommen zuerst (Abschnitt 2a).
 
+Entscheidung des Inhabers vom 15.12.2026: 30 Läden pro Tag statt 20 (ersetzt die Zahl vom 06.12.2026). Warme Läden kommen aus Kommentaren unter Reels von Wettbewerbern mit Werbung (u. a. treueclub, stammvorteil, taggt_).
+
 1) Bisher Vorgeschlagene:
 a) Suche in Google Drive die neueste Datei, deren Name mit "BONIQEL Salon-Ansprache Dortmund" beginnt (Google Sheet oder CSV), und lies ALLE Zeilen. Gibt es keine, beginne neu. Spalten, in dieser Reihenfolge: Datum, Name, Instagram-Link, Kommentar, Status, Antwort erhalten, Ort, Signal. Fehlen Spalten, ergänze sie in dieser Reihenfolge am Ende und lass sie bei alten Zeilen leer. Status und "Antwort erhalten" alter Zeilen NIE ändern: Mohamed pflegt beide von Hand (Status: 'kommentiert', 'übersprungen', 'geantwortet', 'Kunde'; Antwort erhalten: 'ja' oder leer); übernimm jede alte Zeile unverändert, auch ihren alten Kommentartext.
 b) Lies zusätzlich, nur zum Abgleich, die Datei "Archiv Salon-Ansprache Dortmund bis 05.12.2026" (Spalte "Laden"). Diese Datei nie ändern, nie in den Papierkorb legen und ihre Zeilen nicht übernehmen. Ist sie nicht auffindbar, weitermachen und es im Bericht sagen.
 Läden, die in a) oder b) stehen, nie erneut vorschlagen. Den Asselner Barber Shop nie vorschlagen (ist schon Kunde). Läden, die in antworten/protokoll.md (boniqel-media) stehen, ebenfalls nicht.
 
-2a) Warme Läden zuerst: Lies akquise/warme-laeden.md (boniqel-media), falls vorhanden. Dort stehen Geschäftskonten, die öffentlich unter Reels deutscher Wettbewerber kommentiert haben. Übernimm bis zu 5 Einträge, die noch nicht in 1a, 1b oder antworten/protokoll.md stehen, mit Signal "W". Sie zählen zu den 20 und ersetzen Plätze ihrer Branche; passt keine Branche, ersetzen sie Plätze von Friseur/Barber. Fehlt die Datei oder ist sie leer, überspringen.
+2a) Warme Läden zuerst: Lies akquise/warme-laeden.md (boniqel-media), falls vorhanden. Dort stehen Geschäftskonten, die öffentlich unter Reels deutscher Wettbewerber kommentiert haben. Übernimm alle Einträge (höchstens 30), die noch nicht in 1a, 1b oder antworten/protokoll.md stehen, mit Signal "W". Warme Läden dürfen aus ganz Deutschland sein. Sie zählen zu den 30 und ersetzen Plätze ihrer Branche; passt keine Branche, ersetzen sie Plätze von Friseur/Barber. Fehlt die Datei oder ist sie leer, überspringen.
 
-2) Suche per Websuche die übrigen NEUEN inhabergeführten Läden (zusammen mit 2a genau 20) im heutigen Tagesgebiet (Wochentag in Europe/Berlin):
+2) Suche per Websuche die übrigen NEUEN inhabergeführten Läden (zusammen mit 2a genau 30) im heutigen Tagesgebiet (Wochentag in Europe/Berlin):
 - Montag: Dortmund, Hagen, Witten, Unna
 - Dienstag: Bochum, Gelsenkirchen, Herne, Recklinghausen
 - Mittwoch: Essen, Mülheim an der Ruhr, Oberhausen, Bottrop
 - Donnerstag: Duisburg, Düsseldorf, Neuss
 - Freitag: Köln, Wuppertal, Solingen
-Feste Mischung pro Tag: 8 Friseur/Barber, 4 Nagelstudio, 4 Kosmetik/Beauty, 2 Café, 2 Bäckerei. Findest du in einer Branche nicht genug sichere Treffer, fülle mit Friseur/Barber auf und nenne das. Findest du insgesamt keine 20 sicheren neuen Treffer, liefere weniger und sage, wie viele es sind; nichts Unsicheres auffüllen. Vorerst KEIN Imbiss und keine anderen Branchen. Über die Städte des Tagesgebiets verteilt. Keine Ketten und Filialisten (z. B. Klier, Essanelle, Super Cut, Kamps, Backwerk, Starbucks). Nur Läden, für die du einen Instagram-Link sicher gefunden hast (auf der Website des Ladens verlinkt oder eindeutig zuzuordnen). Nur öffentliche Firmenangaben (Website, Impressum, Branchenverzeichnisse); Google Maps nicht automatisiert auslesen; keine Privatnummern, keine Privatadressen, keine Angaben zu Personen. Unsichere Treffer weglassen.
+Feste Mischung pro Tag: 12 Friseur/Barber, 6 Nagelstudio, 6 Kosmetik/Beauty, 3 Café, 3 Bäckerei. Findest du in einer Branche nicht genug sichere Treffer, fülle mit Friseur/Barber auf und nenne das. Findest du insgesamt keine 30 sicheren neuen Treffer, liefere weniger und sage, wie viele es sind; nichts Unsicheres auffüllen. Vorerst KEIN Imbiss und keine anderen Branchen. Über die Städte des Tagesgebiets verteilt. Keine Ketten und Filialisten (z. B. Klier, Essanelle, Super Cut, Kamps, Backwerk, Starbucks). Nur Läden, für die du einen Instagram-Link sicher gefunden hast (auf der Website des Ladens verlinkt oder eindeutig zuzuordnen). Nur öffentliche Firmenangaben (Website, Impressum, Branchenverzeichnisse); Google Maps nicht automatisiert auslesen; keine Privatnummern, keine Privatadressen, keine Angaben zu Personen. Unsichere Treffer weglassen.
 Gezielt statt breit: Nimm Läden mit mindestens einem belegten Anlass und trag den Buchstaben in die Spalte "Signal" (mehrere möglich, z. B. "A,B"):
 A) Neueröffnung oder Inhaberwechsel in den letzten 3 Monaten (Website, Presse, Branchenportal oder öffentlicher Instagram-Text in den Suchergebnissen).
 B) Der Laden erwähnt selbst eine Stempel-, Bonus- oder Treuekarte, ein Bonusheft oder „jeder x. … gratis“.
 C) Der Laden schreibt öffentlich auf Arabisch.
 D) Der Laden erwähnt selbst Stammkunden, Gutscheine oder Aktionen für wiederkehrende Kunden.
-Vorrang in dieser Reihenfolge: A, B, C, D. Läden ohne belegten Anlass nur, wenn sonst keine 20 zusammenkommen, dann Signal "–". Erfinde nie einen Anlass. Suchideen: "Neueröffnung Barbershop <Stadt>", "neu eröffnet Friseur <Stadt>", "Stempelkarte Friseur <Stadt>", "Bonuskarte Nagelstudio <Stadt>", "jeder 10. Haarschnitt gratis <Stadt>", "Treuekarte Café <Stadt>".
+Vorrang in dieser Reihenfolge: A, B, C, D. Läden ohne belegten Anlass nur, wenn sonst keine 30 zusammenkommen, dann Signal "–". Erfinde nie einen Anlass. Suchideen: "Neueröffnung Barbershop <Stadt>", "neu eröffnet Friseur <Stadt>", "Stempelkarte Friseur <Stadt>", "Bonuskarte Nagelstudio <Stadt>", "jeder 10. Haarschnitt gratis <Stadt>", "Treuekarte Café <Stadt>".
 
 3) Für jeden Laden liefern (und in die Tabelle schreiben):
 - Name
