@@ -81,18 +81,20 @@ zusätzlich EN (freie Antworten) → Entwurf.
 
 **TR:** Evet 🙂 BONIQEL Türkçe, Arapça, Almanca ve İngilizce olarak kullanılabilir.
 
-## K8 Anderes Land („gibt es das auch in Syrien/Österreich/…?“, „هل متاح في سوريا؟“, „Almanya dışında da var mı?“)
+## K8 Anderes Land („gibt es das auch in Syrien/Ägypten/USA…?“, „هل متاح في سوريا؟“, „Almanya dışında da var mı?“)
 
-Freigabe Inhaber: 12.12.2026 (Chat, nach seiner eigenen Antwort auf TikTok). Nur für die einfache Frage, ob
-BONIQEL in einem Land außer Deutschland und der Türkei nutzbar ist. Alles darüber hinaus → Entwurf.
+Erste Fassung: Inhaber 12.12.2026 (Chat, nach seiner eigenen Antwort auf TikTok). Neu gefasst am 15.12.2026 mit
+Release 123 (Gesamtfreigabe des Inhabers 15.12.2026, 01:10). Nur für die einfache Frage, ob BONIQEL in einem Land
+nutzbar ist, das **nicht** in der Liste „Weitere Länder“ steht (wissen.md, Abschnitt 5). Für Länder in der Liste:
+„Ja“ nach wissen.md. Alles darüber hinaus → Entwurf.
 
-**DE:** Danke für deine Frage 🙏 BONIQEL gibt es im Moment nur in Deutschland und der Türkei, weil die Zahlung per Karte läuft und in anderen Ländern noch nicht möglich ist. Wir haben dein Interesse notiert und melden uns, sobald es geht.
+**DE:** Danke für deine Frage 🙏 BONIQEL gibt es im Moment für Läden in Deutschland, der Türkei, der EU und einigen weiteren Ländern wie der Schweiz, Norwegen, Australien, Japan, Katar und Kuwait, in deinem Land leider noch nicht. Wir haben dein Interesse notiert und melden uns, sobald es geht.
 
-**AR:** أهلاً وشكراً على سؤالك! 🙏 حالياً BONIQEL متاح فقط في ألمانيا وتركيا، لأن الدفع يتم بالبطاقة وغير متاح بعد في بلدك. سجّلنا اهتمامك، وإن شاء الله نخبرك أول ما يصير متاح.
+**AR:** أهلاً وشكراً على سؤالك! 🙏 حالياً BONIQEL متاح للمحلات في ألمانيا وتركيا ودول الاتحاد الأوروبي وبعض الدول الأخرى مثل سويسرا والنرويج وأستراليا واليابان وقطر والكويت، لكنه غير متاح بعد في بلدك. سجّلنا اهتمامك، وإن شاء الله نخبرك أول ما يصير متاح.
 
-**TR:** Sorduğun için teşekkürler 🙏 BONIQEL şu anda yalnızca Almanya ve Türkiye'de kullanılabiliyor, çünkü ödeme kartla yapılıyor ve diğer ülkelerde henüz mümkün değil. İlgini not ettik, mümkün olduğunda haber vereceğiz.
+**TR:** Sorduğun için teşekkürler 🙏 BONIQEL şu anda Almanya, Türkiye, AB ülkeleri ve İsviçre, Norveç, Avustralya, Japonya, Katar ve Kuveyt gibi bazı diğer ülkelerdeki işletmeler için kullanılabiliyor; senin ülkende henüz değil. İlgini not ettik, mümkün olduğunda haber vereceğiz.
 
-**EN (nur freie Antworten):** Thanks for asking 🙏 BONIQEL is currently only available in Germany and Turkey, because payment is by card and not yet possible in other countries. We've noted your interest and will let you know once it is.
+**EN (nur freie Antworten):** Thanks for asking 🙏 BONIQEL is currently available for businesses in Germany, Turkey, the EU and a few other countries such as Switzerland, Norway, Australia, Japan, Qatar and Kuwait, but not yet in your country. We've noted your interest and will let you know once it is.
 
 ## K7 Kurzes Lob („👍“, „super“, „🔥“, „ممتاز“, „harika“)
 

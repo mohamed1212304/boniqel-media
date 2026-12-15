@@ -153,23 +153,38 @@ Quelle: `src/lib/home-i18n.ts` (pricing.items, faq), `src/lib/trade-pages.ts` (B
   klar ist (Beitrag/Anzeige nur auf ein Land ausgerichtet oder die Person nennt es). Sonst beide Preise mit Land
   nennen oder Entwurf.
 
-### Andere Länder, Sonderpreise
+### Weitere Länder (seit Release 123, 15.12.2026)
 
-- **In welchen Ländern gibt es BONIQEL?** (Inhaber 12.12.2026) Im Moment nur für Läden in **Deutschland** und in
-  der **Türkei**. Die Zahlung läuft per Karte; in anderen Ländern ist sie noch nicht möglich. Die einfache Frage
-  „Gibt es BONIQEL auch in <Land>?“ / „Kann ich das in <Land> nutzen?“ darf beantwortet werden: mit Vorlage K8
-  (wörtlich) oder frei mit genau diesen Aussagen. Nie einen Zeitpunkt versprechen, nie etwas zu Sanktionen,
-  Gesetzen, Steuern oder Zahlungswegen des anderen Landes sagen, keine Umwege anbieten (z. B. Laden in
-  Deutschland anmelden, fremde Karte).
-- Alles darüber hinaus zu anderen Ländern (Preis in anderer Währung, Steuer, „wann kommt es“, Vertrieb oder
-  Partnerschaft im Ausland), Umsatzsteuerfragen außerhalb Deutschlands, Rabatte, Jahrespreis,
-  Rechnungskorrekturen, Erstattungen: **nicht beantworten → Entwurf**.
+- **In welchen Ländern gibt es BONIQEL?** Für Läden in **Deutschland**, der **Türkei**, allen anderen
+  **EU-Ländern** (Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien,
+  Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden,
+  Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Zypern), der **Schweiz**, **Liechtenstein**, **Norwegen**,
+  **Island**, **Australien**, **Neuseeland**, **Japan**, **Singapur**, **Hongkong**, **Taiwan**, **Katar** und
+  **Kuwait**. Das Land wählt der Laden bei der Registrierung („Weitere Länder“); die Rechnungsadresse muss in
+  diesem Land liegen. Auch dort 7 Tage kostenlos testen und monatlich kündbar.
+- **Preis in der EU (außer Deutschland):** wie in Deutschland 9,99 € im Monat inkl. 19 % deutscher USt; mit
+  gültiger USt-IdNr. des eigenen Landes 8,39 € netto (Reverse Charge).
+- **Preis außerhalb der EU** (Schweiz, Liechtenstein, Norwegen, Island, Australien, Neuseeland, Japan, Singapur,
+  Hongkong, Taiwan, Katar, Kuwait): 9,99 € im Monat ohne deutsche USt, Abrechnung in Euro. Die Buchung ist seit
+  15.12.2026 offen.
+- Die einfache Frage „Gibt es BONIQEL auch in <Land>?“ darf beantwortet werden: Land in der Liste oben → „Ja“,
+  mit Preis nach den zwei Punkten oben, wenn danach gefragt ist. Land nicht in der Liste (z. B. Großbritannien,
+  USA, Kanada, VAE, Saudi-Arabien, Ägypten, Marokko, Syrien) → Vorlage K8 (wörtlich) oder frei mit genau diesen
+  Aussagen. Nie einen Zeitpunkt versprechen, nie etwas zu Sanktionen, Gesetzen, Steuern oder Zahlungswegen des
+  anderen Landes sagen, keine Umwege anbieten (z. B. Laden in Deutschland anmelden, fremde Karte).
+
+### Sonderpreise und alles andere
+
+- Alles darüber hinaus zu anderen Ländern (Preis in anderer Währung, Steuer im eigenen Land, OSS, Schwellen,
+  „wann kommt mein Land“, Vertrieb oder Partnerschaft im Ausland), Umsatzsteuerfragen über die Sätze oben hinaus,
+  Rabatte, Jahrespreis, Rechnungskorrekturen, Erstattungen: **nicht beantworten → Entwurf**.
 - Weitere Nutzungsgrenzen (Buchungen je Monat) werden vor der Bestellung angezeigt; keine Zahl nennen.
 
 Quelle: `src/lib/pricing.ts` (standardPriceMinor 999, turkeyPriceMinor 49999), `src/lib/home-i18n.ts`
-(hero, pricing, faq), `src/lib/ui-text.ts` (onboardingTrial, marketTurkeyOpen, marketTurkeyNotice),
-`src/app/[locale]/page.tsx` (Türkei-Preis auf /tr), `ops/legal/legal-documents.v1.9.approved.json`
-(AGB §§ 4, 5, 6; Datenschutz 5), `docs/RELEASE_110_TURKEY.md`.
+(hero, pricing, faq), `src/lib/ui-text.ts` (onboardingTrial, marketTurkeyOpen, marketTurkeyNotice,
+marketWorldOpen), `src/app/[locale]/page.tsx` (Türkei-Preis auf /tr), `src/lib/markets.ts` (Länderliste),
+`ops/legal/legal-documents.v1.11.approved.json` (AGB §§ 4, 5, 6; Datenschutz 5), `docs/RELEASE_110_TURKEY.md`,
+`docs/RELEASE_123_INTERNATIONAL.md`, `docs/INTERNATIONAL_LAENDER.md`.
 
 ## 6. Sprachen
 
@@ -335,7 +350,7 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
 „→ Entwurf“ heißt: nicht automatisch senden, Entwurf für den Inhaber.
 
 1. **Was kostet das?** 9,99 € im Monat inkl. 19 % USt. für Läden in Deutschland, alle Funktionen drin. Die
-   ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Monatlich kündbar.
+   ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Monatlich kündbar. (Andere Länder: Abschnitt 5.)
 2. **Was kostet es in der Türkei?** 499,99 TL im Monat, ohne deutsche USt., Zahlung nur per Karte, 7 Tage
    kostenlos testen. (Frage, ob die Buchung schon offen ist → Entwurf.)
 3. **Gibt es einen Rabatt / Jahrespreis?** → Entwurf.
@@ -403,7 +418,9 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
 37. **Ist BONIQEL besser als [Anbieter]?** → Entwurf.
 38. **Funktioniert es mit meiner Kasse?** → Entwurf.
 39. **Ich bin Kunde eines Ladens, meine Karte / meine Stempel fehlen.** → Entwurf (konkretes Konto).
-40. **Kann ich BONIQEL in einem anderen Land nutzen (nicht DE/TR)?** → Entwurf.
+40. **Kann ich BONIQEL in einem anderen Land nutzen (nicht DE/TR)?** Land in der Liste aus Abschnitt 5 („Weitere
+    Länder“): Ja, Land bei der Registrierung wählen; Preis wie dort. Anderes Land: Vorlage K8. Alles darüber
+    hinaus (Steuern, „wann kommt mein Land“) → Entwurf.
 41. **Rabatt, Gratismonat, Gutscheincode, „Angebot für mich?“, Gewinnspiel, Verhandeln über den Preis?** → Entwurf.
 42. **Ich bin Privatperson / Kunde und will BONIQEL für mich nutzen.** → Entwurf (Händlerverträge nur mit
     Unternehmern; Kundenkarten gibt es nur über einen teilnehmenden Laden).
