@@ -19,8 +19,8 @@ GRENZEN:
 4) Prüfen (Apify-Aufruf 2, nur wenn es Kandidaten gibt): call-actor mit actor "apify/instagram-scraper", input {"directUrls": [die Profil-Links der Kandidaten], "resultsType": "details"}, callOptions {"maxTotalChargeUsd": 0.1}. Aufnehmen nur, wenn alles zutrifft:
 - Geschäftskonto, oder der Profiltext zeigt klar einen Laden (Name, Leistungen, Adresse oder Terminbuchung).
 - Branche: Friseur/Barber, Nagelstudio, Kosmetik/Beauty, Café (auch Eiscafé) oder Bäckerei/Konditorei.
-- Deutschland: deutsche Adresse, Stadt, Telefonnummer oder Domain. Bei Hinweisen auf Österreich oder die Schweiz (+43, +41, .at, .ch, Landesflagge, Städte) nicht aufnehmen. Ist das Land nicht erkennbar, der Profiltext aber deutsch: aufnehmen mit Ort „offen“.
-Passt ein Geschäftskonto nicht (andere Branche, Gastro oder Imbiss, Österreich, Schweiz), trag es in „Geprüft, nicht passend“ ein (Name, Link, Grund), damit es nicht erneut geprüft wird. Privatpersonen nirgends eintragen.
+- Land: Deutschland, Österreich oder die Schweiz (Entscheidung des Inhabers vom 15.12.2026, BONIQEL gibt es dort seit Release 123), erkennbar an Adresse, Stadt, Telefonnummer (+49, +43, +41), Domain (.de, .at, .ch) oder Landesflagge. Bei Österreich und der Schweiz das Land in die Spalte Ort schreiben, z. B. „Graz (Österreich)“. Andere Länder nicht aufnehmen. Ist das Land nicht erkennbar, der Profiltext aber deutsch: aufnehmen mit Ort „offen“.
+Passt ein Geschäftskonto nicht (andere Branche, Gastro oder Imbiss, anderes Land), trag es in „Geprüft, nicht passend“ ein (Name, Link, Grund), damit es nicht erneut geprüft wird. Privatpersonen nirgends eintragen.
 
 5) Neue Zeilen in der Tabelle „Warme Läden“ anhängen: Name | Instagram-Link | Ort | Branche | Hinweis (kurz, z. B. Leistungen, dazu „gefunden TT.MM.JJJJ“). Den Wettbewerber nie in eine Zeile schreiben. Die Zeile „Stand:“ auf das heutige Datum setzen.
 

@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie und Imbiss vorerst nicht eintragen (Entscheidung des Inhabers zur Tagesliste).
 
-Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die 15 neuesten Kommentare lesbar. Nur Läden in Deutschland eintragen (BONIQEL gibt es vorerst nur in Deutschland und der Türkei); Läden aus Österreich oder der Schweiz weglassen.
+Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die 15 neuesten Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 ## Warme Läden
 
@@ -20,6 +20,8 @@ Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclu
 | feinschnitt hairstudio | https://www.instagram.com/feinschnitt_hairstudio/ | Münster (NRW) | Friseur | Friseurmeisterbetrieb, Damen und Herren |
 | Eiscafé Baldini | https://www.instagram.com/eiscafebaldini/ | Düsseldorf-Benrath (NRW) | Café | Eiscafé, Frozen Yogurt |
 | 22_cutzzz | https://www.instagram.com/22_cutzzz/ | Villingen-Schwenningen | Barber | Geschäftskonto „Barber“, Online-Termine |
+| Amici Barbershop | https://www.instagram.com/amici.barbershop/ | Österreich (Stadt offen) | Barber | Geschäftskonto „Barber Shop“, traditioneller Barbershop, Website .at, geprüft 15.12.2026 |
+| White Café Arbon | https://www.instagram.com/white_cafe_arbon/ | Arbon (Schweiz) | Café | Geschäftskonto ohne Profiltext, Ort laut Name, geprüft 15.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -27,9 +29,7 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 
 | Name | Instagram-Link | Grund |
 | --- | --- | --- |
-| Amici Barbershop | https://www.instagram.com/amici.barbershop/ | Österreich |
-| Schadzi Cafe | https://www.instagram.com/schadzicafe/ | Österreich |
-| white_cafe_arbon | https://www.instagram.com/white_cafe_arbon/ | Schweiz (laut Name, nicht geprüft) |
+| Schadzi Cafe | https://www.instagram.com/schadzicafe/ | Gastro (Kategorie „Restaurant“, Frühstück und Mittagessen), Österreich (geprüft 15.12.2026) |
 | Hafenstudio Wismar | https://www.instagram.com/hafenstudiowismarofficial/ | Eventlocation, keine Zielbranche |
 | celor.official | https://www.instagram.com/celor.official/ | Modemarke, keine Zielbranche |
 | premiumcarsgmbh | https://www.instagram.com/premiumcarsgmbh/ | keine Zielbranche (laut Name) |
