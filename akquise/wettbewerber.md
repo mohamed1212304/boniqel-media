@@ -34,6 +34,18 @@ Auftrag des Inhabers vom 16.12.2026. Der Lauf prüft die neuesten Videos dieser 
 | --- | --- | --- |
 | stammvorteil | https://www.tiktok.com/@stammvorteil | wenige Kommentare je Video (Test 16.12.: 4 Kommentare in 3 Videos), Stichwort „Karte“ |
 
+## Aktive TikTok-Videos
+
+Auftrag des Inhabers vom 16.12.2026: die meistgesehenen Videos der TikTok-Profile fest prüfen, weil dort die meisten Kommentare liegen. Der Lauf liest sie vollständig, wenn „Erfasst“ leer ist, und danach jeden Montag (aufgaben/warme-laeden.md, Schritt 2b). Neue Zeilen fügt nur der Inhaber oder eine Sitzung in seinem Auftrag hinzu; der Lauf trägt nur das Datum in „Erfasst“ ein.
+
+| Video | Profil | Aufrufe / Kommentare (16.12.2026) | Erfasst |
+| --- | --- | --- | --- |
+| https://www.tiktok.com/@stammvorteil/video/7716998308664839457 | stammvorteil | 204.700 / 34 (Friseurin) | |
+| https://www.tiktok.com/@stammvorteil/video/7713599884258987303 | stammvorteil | 71.000 / 102 (Barber) | |
+| https://www.tiktok.com/@stammvorteil/video/7718483221222051105 | stammvorteil | 49.200 / 125 (Wimpern) | |
+| https://www.tiktok.com/@stammvorteil/video/7716145137121889575 | stammvorteil | 31.300 / 135 (Lash-Studio) | |
+| https://www.tiktok.com/@stammvorteil/video/7712178986473868577 | stammvorteil | 21.500 / 27 (Nagelstudio) | |
+
 ## Geprüft, nicht täglich
 
 | Profil | Link | Grund (Stand 15.12.2026) |
