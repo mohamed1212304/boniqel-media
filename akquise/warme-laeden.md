@@ -41,3 +41,5 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | ristorante.waldblick | https://www.instagram.com/ristorante.waldblick/ | Gastro (laut Name) |
 | ganeshafellbach | https://www.instagram.com/ganeshafellbach/ | Gastro (laut Name) |
 | sama77grill | https://www.instagram.com/sama77grill/ | Gastro/Imbiss (laut Name) |
+| Cuts by Amore | https://www.instagram.com/amoreecuts/ | Land nicht erkennbar, Profiltext englisch (geprüft 15.12.2026) |
+| springhundesalon | https://www.instagram.com/springhundesalon/ | Hundesalon, keine Zielbranche (laut Name, nicht geprüft) |
