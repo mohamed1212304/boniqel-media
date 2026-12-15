@@ -7,7 +7,9 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die 15 neuesten Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+
+Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil als eigenes nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
 ## Warme Läden
 
@@ -30,6 +32,33 @@ Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclu
 | Ristorante Waldblick | https://www.instagram.com/ristorante.waldblick/ | Cleebronn (Baden-Württemberg) | Gastronomie | Holzofenpizza, Pasta, Steaks, geprüft 15.12.2026 |
 | Ganesha Fellbach | https://www.instagram.com/ganeshafellbach/ | Fellbach (Baden-Württemberg) | Gastronomie | indische und ceylonesische Küche, geprüft 15.12.2026 |
 | Sama Grill | https://www.instagram.com/sama77grill/ | offen | Imbiss | Döner, Dürüm, Burger; kein Geschäftskonto, Profiltext zeigt den Laden, geprüft 15.12.2026 |
+| Kerem Kirali Friseurmeister | https://www.instagram.com/keremxkirali/ | Kassel (Hessen) | Friseur | Friseurmeister, Friedrich-Ebert-Straße, Online-Termine, gefunden 15.12.2026 |
+| Mr. Dauerwelle (Your Place Hairstudio) | https://www.instagram.com/yourbarberyf/ | Berlin-Kreuzberg | Friseur | Dauerwellen und Locken, Salon am Mehringdamm, gefunden 15.12.2026 |
+| Donatello Pizzeria | https://www.instagram.com/donatello4651/ | Unterhaching (Bayern) | Gastronomie | Pizzeria mit Gelateria, Profiltext italienisch, erst 2 Beiträge, gefunden 15.12.2026 |
+| Fresh Food Station | https://www.instagram.com/freshfood.station/ | Lalden, Visp und Brig (Schweiz) | Gastronomie | Bowls, Pinsa, Bagels, Pasta, Thai-Currys; Selbstbedienung rund um die Uhr, Take-away und Drive-in, gefunden 15.12.2026 |
+| Friseursalon Nash | https://www.instagram.com/salon_nash_/ | Celle (Niedersachsen) | Friseur | zwei Salons in Altenhagen und Altencelle, gefunden 15.12.2026 |
+| Barber & Beauty by Neco | https://www.instagram.com/barberbeauty_byneco/ | Wermelskirchen (NRW) | Friseur/Barber | Friseurmeisterbetrieb, Kölner Straße, gefunden 15.12.2026 |
+| Eiscafé Da Tony | https://www.instagram.com/eiscafe_datony/ | offen (Website .de) | Café | handgemachtes Eis und Sorbets, gefunden 15.12.2026 |
+| ScheinBar Feines Zeug | https://www.instagram.com/scheinbarfeineszeug/ | offen (Kirchstrasse 48, Annaplatz) | Gastronomie | Bar mit Mittagstisch: mittwochs und freitags Momos, donnerstags Ramen, gefunden 15.12.2026 |
+| Dimen Soreni Hairdesign | https://www.instagram.com/dimensoreni/ | Hamburg (Große Theaterstraße) | Friseur | Balayage-Spezialistin, Online-Buchung über Salonkee, gefunden 15.12.2026 |
+| Motorworld Inn Zeche Ewald | https://www.instagram.com/motorworld_inn_zeche_ewald/ | Herten (NRW) | Gastronomie | Pizza, Pasta, Burger, täglich ab 9 Uhr; Restaurant in der Motorworld Zeche Ewald, gefunden 15.12.2026 |
+| Snoodls | https://www.instagram.com/snoodls_magdeburg/ | Magdeburg | Gastronomie | Restaurant mit Vorbestellung und Abholung, ab Januar Lieferdienst, gefunden 15.12.2026 |
+| Riverside Mühlheim | https://www.instagram.com/riverside.muehlheim/ | Mühlheim am Main (Hessen) | Gastronomie | griechische Taverne und Cocktailbar, gefunden 15.12.2026 |
+| Aroma hoch 3 Kaffeerösterei | https://www.instagram.com/aromahoch3/ | Fränkisches Seenland (Bayern) | Café | Specialty Coffee aus eigener Rösterei, samstags Schaurösterei, gefunden 15.12.2026 |
+| Eiscafe Lijano | https://www.instagram.com/eiscafe_lijano/ | Harsewinkel (NRW) | Café | hausgemachtes Eis, Kuchen und Waffeln, Fr–So geöffnet, gefunden 15.12.2026 |
+| Tokki Korean BBQ | https://www.instagram.com/tokki_korean_bbq/ | Wien (Österreich) | Gastronomie | koreanisches BBQ, All you can eat, Naschmarkt und Mariahilfer Straße, gefunden 15.12.2026 |
+| Casa dell'Arte Coiffeur | https://www.instagram.com/casadell_arte/ | offen | Friseur/Barber | Fades, Inhaber in Mailand ausgebildet, Mo–Fr 9–18, Sa 9–15 Uhr, gefunden 15.12.2026 |
+| Canan Blond & Extensions | https://www.instagram.com/cananhaar/ | Marl (NRW) | Friseur | kühles Blond und Extensions, Online-Termine, gefunden 15.12.2026 |
+| Icon Hairstudio | https://www.instagram.com/icon.hairstudio_/ | Hameln (Niedersachsen) | Friseur/Barber | Schnitt, Farbe, Styling und Barber, Mo–Sa 9–18 Uhr, gefunden 15.12.2026 |
+| Neue Greves Kebab | https://www.instagram.com/neuegreveskebab/ | Grevesmühlen (Mecklenburg-Vorpommern) | Imbiss | frische Kebabs und Spezialitäten, gefunden 15.12.2026 |
+| Piccolino | https://www.instagram.com/piccolinodeutschland/ | offen (Website .de) | Gastronomie | Pizzeria, Geschäftskonto ohne Profiltext, gefunden 15.12.2026 |
+| Krämers Eck | https://www.instagram.com/kramerseck/ | Köln (NRW) | Gastronomie | kölsche Sportkneipe seit 1926, Fußball live und Spieleabende, gefunden 15.12.2026 |
+| Martha Pizzarei | https://www.instagram.com/martha_pizzarei/ | offen (vermutlich Fürstenfeldbruck, Bayern) | Gastronomie | Frühstück, Mittagsbuffet, Pizza, Pasta und Bar; gleiche Gastro-Familie wie Bottles'n'Burgers, gefunden 15.12.2026 |
+| Raw Energy Austria | https://www.instagram.com/raw_energy_austria/ | Österreich (Stadt offen) | Gastronomie | Foodtruck mit Bowls, Smoothies, Kaffee und Bagels; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 15.12.2026 |
+| M.A.N.D.U Wien | https://www.instagram.com/biljana_mandu13.u.19/ | Wien (Österreich) | Kosmetik/Beauty | Gesundheit und Schönheit, Standorte im 13. und 19. Bezirk, gefunden 15.12.2026 |
+| Hamid Foodtruck | https://www.instagram.com/foodtruck_currywurst/ | Hamburg | Imbiss | Foodtruck mit Currywurst, Bratwurst, Pommes und Pulled Pork, gefunden 15.12.2026 |
+| The Kitchen Düsseldorf | https://www.instagram.com/thekitchen_duesseldorf/ | Düsseldorf-Pempelfort (NRW) | Gastronomie | modernes europäisches Restaurant, Reservierung über OpenTable, gefunden 15.12.2026 |
+| Gloww Lashes & Liftings | https://www.instagram.com/glowwacademy/ | Hannover | Kosmetik | Wimpern und Liftings, staatlich geprüfte Kosmetikerin, Online-Termine, gefunden 15.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -43,3 +72,24 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | chogolf_official | https://www.instagram.com/chogolf_official/ | keine Zielbranche (laut Name) |
 | Cuts by Amore | https://www.instagram.com/amoreecuts/ | Land nicht erkennbar, Profiltext englisch (geprüft 15.12.2026) |
 | springhundesalon | https://www.instagram.com/springhundesalon/ | Hundesalon, keine Zielbranche (laut Name, nicht geprüft) |
+| Golden Touch Barber Shop | https://www.instagram.com/barber9854/ | Land nicht erkennbar, kein deutscher Profiltext (geprüft 15.12.2026) |
+| Mr. Gentleman Barber | https://www.instagram.com/mr.gentleman_barber/ | Land nicht erkennbar, Profiltext englisch (geprüft 15.12.2026) |
+| Shinecut | https://www.instagram.com/shinecut_287/ | Land nicht erkennbar, kein Profiltext (geprüft 15.12.2026) |
+| NailBox Miami | https://www.instagram.com/nailboxmiami/ | USA, anderes Land (geprüft 15.12.2026) |
+| Kingdom Touch Barbershop | https://www.instagram.com/kingdomtouch_barbershop/ | USA, anderes Land (geprüft 15.12.2026) |
+| Grilled Delights | https://www.instagram.com/grilleddelights/ | Barbados, anderes Land (geprüft 15.12.2026) |
+| Doner Pizza | https://www.instagram.com/donerpizzaksa/ | Saudi-Arabien, anderes Land (geprüft 15.12.2026) |
+| Bi Lashes Extension | https://www.instagram.com/bi.lashes.extension/ | Wimpern-Großhandel in Finnland, keine Zielbranche (geprüft 15.12.2026) |
+| Vintak | https://www.instagram.com/_vintak/ | Möbel-Aufbereitung, keine Zielbranche (geprüft 15.12.2026) |
+| AImpact studio | https://www.instagram.com/aimpactstudio.de/ | KI-Agentur, keine Zielbranche (geprüft 15.12.2026) |
+| Parkport | https://www.instagram.com/parkport.fra/ | Parkplatz am Flughafen Frankfurt, keine Zielbranche (geprüft 15.12.2026) |
+| SEBA Autowäsche | https://www.instagram.com/seba.carwash/ | Autowäsche, keine Zielbranche (geprüft 15.12.2026) |
+| Waschpark Haßloch | https://www.instagram.com/waschpark_hassloch/ | Autowäsche, keine Zielbranche (geprüft 15.12.2026) |
+| EMS Autoaufbereitung | https://www.instagram.com/ems.autoaufbereitung/ | Autoaufbereitung (Österreich), keine Zielbranche (geprüft 15.12.2026) |
+| HACKETT Ku'Damm | https://www.instagram.com/hackett.kudamm/ | Modegeschäft, keine Zielbranche (geprüft 15.12.2026) |
+| Sport Egger | https://www.instagram.com/sportegger/ | Sportgeschäft (Österreich), keine Zielbranche (geprüft 15.12.2026) |
+| vivento events | https://www.instagram.com/vivento_events_hd/ | Eventlocation, keine Zielbranche (geprüft 15.12.2026) |
+| VITALEGY | https://www.instagram.com/vitalegy_fitness/ | Fitnessstudio, keine Zielbranche (geprüft 15.12.2026) |
+| Kühl & Edel | https://www.instagram.com/kuehlundedel/ | Vermietung mobiler Bars, keine Zielbranche (geprüft 15.12.2026) |
+| Parkcafé | https://www.instagram.com/parkcafe_ffb/ | geschlossen, das Frühstück gibt es jetzt in der Martha Pizzarei (geprüft 15.12.2026) |
+| Bottles'n'Burgers | https://www.instagram.com/bottlesandburgers/ | gleiche Gastro-Familie wie Martha Pizzarei, dort wird kommentiert (geprüft 15.12.2026) |

@@ -1,9 +1,33 @@
 # Wettbewerber mit Werbung
 
-Auftrag des Inhabers vom 15.12.2026: Diese Profile prüft der Lauf „BONIQEL Warme Läden“ (aufgaben/warme-laeden.md) an jedem Werktag. Es sind deutsche Anbieter digitaler Stempelkarten, die auf Instagram Werbung schalten und viele Kommentare bekommen. Profile ändert nur der Inhaber oder eine Sitzung in seinem Auftrag.
+Auftrag des Inhabers vom 15.12.2026: Diese Profile und Beiträge prüft der Lauf „BONIQEL Warme Läden“ (aufgaben/warme-laeden.md) an jedem Werktag. Es sind Anbieter digitaler Stempelkarten, die auf Instagram Werbung schalten und viele Kommentare bekommen. Profile ändert nur der Inhaber oder eine Sitzung in seinem Auftrag; die Tabelle „Aktive Beiträge“ pflegt der Lauf selbst (Inhaber 15.12.2026: auf die Wettbewerber konzentrieren, möglichst viele Leads).
+
+## Profile
 
 | Profil | Link | Hinweis (Stand 15.12.2026) |
 | --- | --- | --- |
 | treueclub | https://www.instagram.com/treueclub/ | Reels bis 272.000 Aufrufe, Stichwort „Treue“ |
 | taggt_ | https://www.instagram.com/taggt_/ | viele Reels mit 10.000–82.000 Aufrufen, Stichwort „Karte“ |
 | stammvorteil | https://www.instagram.com/stammvorteil/ | Reels mit 1.500–10.000 Aufrufen, Stichwort „Karte“ |
+
+## Aktive Beiträge
+
+Beiträge, unter denen in den letzten Tagen kommentiert wurde (meist laufende Werbung). Der Lauf prüft sie jeden Werktag direkt, auch wenn sie älter sind. Auf dem Gratis-Tarif von Apify sind je Beitrag nur die neuesten Kommentare lesbar (etwa 12 bis 15), deshalb täglich.
+
+Stand: 15.12.2026. Nur Beiträge der Profile oben.
+
+| Beitrag | Profil | Kommentare |
+| --- | --- | --- |
+| https://www.instagram.com/p/Dg5u6pgNh32/ | taggt_ | 137 |
+| https://www.instagram.com/p/DgxPRcqRAWC/ | treueclub | 131 |
+| https://www.instagram.com/p/DgnfPA-NCnn/ | taggt_ | 87 |
+| https://www.instagram.com/p/DgsyGKYzbvH/ | taggt_ | 63 |
+| https://www.instagram.com/p/Dg2X2M6xmuP/ | treueclub | 39 |
+| https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 36 |
+| https://www.instagram.com/p/Dg2K7asoVee/ | stammvorteil | 31 |
+
+## Geprüft, nicht täglich
+
+| Profil | Link | Grund (Stand 15.12.2026) |
+| --- | --- | --- |
+| trytappi | https://www.instagram.com/trytappi/ | TAPPI, britischer Anbieter (Texte auf Englisch, Preise in Pfund). Werbe-Beiträge mit bis zu 2.383 Kommentaren („Card“), die 16 geprüften Konten von dort kamen aber aus den USA, Kanada, Barbados, Saudi-Arabien und Finnland oder ohne erkennbares Land, kein einziges aus Deutschland, Österreich oder der Schweiz. |
