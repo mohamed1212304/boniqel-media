@@ -36,7 +36,7 @@ nicht da?
 
 10
 00:00:13,049 --> 00:00:14,468
-automatisch eine Nachricht,
+Automatisch eine Nachricht,
 
 11
 00:00:14,468 --> 00:00:16,490

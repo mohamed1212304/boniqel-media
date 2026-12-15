@@ -10,7 +10,7 @@ Diese Datei ist die Anleitung für den geplanten Lauf „BONIQEL KARTE-Serie“ 
 
 | Nr | Branche | Laden (Beispiel) | Kulisse | Symbol | Stand | Termin |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Barbershop | Barber Beispiel | barber (vorhanden) | scissors | fertig, siehe reels/ | Do 17.12.2026 18:30 (falls Prüfer frei gibt) |
+| 1 | Barbershop | Barber Beispiel | barber (vorhanden) | scissors | fertig (reels/entwurf/2026-12-15-karte-01-barber), 2× Prüfer-Ablehnung, alles behoben, Entscheidung beim Inhaber | – |
 | 4 | Wimpern/Kosmetik | Studio Beispiel | kosmetik (neu) | lipstick | offen | |
 | 5 | Café | Café Beispiel | cafe (neu) | cup | offen | |
 | 2 | Nagelstudio | Nagelstudio Beispiel | nagelstudio (neu) | blossom | offen | |
@@ -35,6 +35,12 @@ Reihenfolge = Tabellenreihenfolge. Je Lauf höchstens 3 Filme. Ein Lauf trägt h
   diese Stimme bekannt und kein Abbruchgrund; Abbruch nur bei Text-Abweichung oder hörbarem Fehler),
   Sprechertext höchstens 60 Wörter (Werkzeug prüft das), kein Hook-Test, genau ein Take.
 - Keine Kreise oder Ringe als Deko (02.12.2026). Stempelfelder wie die echte Karte (rund) sind erlaubt.
+  Aus der Prüfung von Film 1 (15.12.2026): Hinweis-Pillen ohne Punkt, Lampen ohne Lichtkranz, nichts fällt
+  durch die Untertitelzeile (Schilder erscheinen an ihrem Platz), die „Beispiel“-Pille wird während der echten
+  Händlerstimme ausgeblendet und erst mit der nächsten Szene wieder gezeigt. Schilder nie über Gesichtern. Kundenpost-Ansicht
+  immer „Wann: Jetzt senden“, Knopf „Senden“, Status „Gesendet“ („Planen“ steht nicht in der Faktenliste); das Häkchen
+  „Ich habe Text und Empfänger geprüft.“ erst nach dem Tippen. Beginnt eine Untertitelseite einen Satz, groß schreiben.
+  Senden-Knopf im Kommentarfeld mit neutralem Pfeil. Die Vorlage `karte-01-barber` enthält diese Korrekturen schon.
 - Wallet-Mitteilungen zeigen als Symbol den Anfangsbuchstaben des Ladens, nicht das BONIQEL-Logo (08.12.2026).
 - Kein „KI-generiert“-Schild im Video; beim Posten als KI-generiert kennzeichnen (06.12.2026).
 - Eine Aufforderung: „Kommentiere KARTE!“ im Film, „Kommentiere KARTE, dann bekommst du eine Beispielkarte für …“
