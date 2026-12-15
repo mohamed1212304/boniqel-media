@@ -1,0 +1,16 @@
+{
+  "titel": "KARTE 01 · Wenn ich einen Barbershop hätte (Barber)",
+  "serie": "KARTE-Serie, Film 1 von 10 (Skript 1 in reels/skripte/2026-12-15-zehn-videos-karte.md)",
+  "auftrag": "Inhaber 15.12.2026: „Übernimm du was ich machen soll“ – Claude produziert statt Aufnahme mit eigenem Gesicht; die anderen 9 ab 27.12.2026",
+  "kulisse": "barber",
+  "laden": "Barber Beispiel",
+  "hook": "Wenn ich einen Barbershop hätte, hätte ich nie einen leeren Stuhl.",
+  "stimme": "Alexandro (JuAR5aASfomx0YTiNRiF), eleven_multilingual_v2, ein Take, atempo 1,08 (Stimmprüfung: Tempo 133 W/min, rot nach Markus-Maßstab; Inhaber wählte Alexandro am 12.12.2026)",
+  "laenge_s": 31.5,
+  "erstellt": "2026-12-15",
+  "stichwort": "KARTE",
+  "branchenseite": "boniqel.com/de/branchen/barber",
+  "haendlerstimme": "Asselner Barber Shop, Dortmund-Asseln, Stand Dezember 2026 (src/lib/merchant-voice.ts, gekürzt, wörtlich)",
+  "quelle": "boniqel Branch claude/video-karte-serie, marketing/social/karte-01-barber",
+  "pruefer": "offen"
+}
