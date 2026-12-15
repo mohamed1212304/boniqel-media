@@ -14,7 +14,7 @@ Wenn ich einen Barbershop hätte, hätte ich nie einen leeren Stuhl. 💈 Kommen
 
 Wenn ich einen Barbershop hätte, hätte ich nie einen leeren Stuhl. Und das ohne Rabatte.
 
-Die Stempelkarte liegt im Handy deiner Kunden, ganz ohne App. Wer 30 Tage nicht da war, bekommt automatisch eine kurze Nachricht, wenn er zugestimmt hat. Und an einem ruhigen Tag schickst du allen, die zugestimmt haben, eine kurze Nachricht aufs Handy.
+Die Stempelkarte liegt im Handy deiner Kunden, ganz ohne App. Wer 30 Tage nicht da war, bekommt automatisch eine kurze Nachricht auf seine Wallet-Karte, wenn er zugestimmt hat. Und an einem ruhigen Tag schickst du allen mit Wallet-Karte, die zugestimmt haben, eine kurze Nachricht aufs Handy.
 
 Kommentiere KARTE, dann bekommst du eine Beispielkarte für deinen Barbershop.
 
