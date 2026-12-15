@@ -26,6 +26,14 @@ Stand: 15.12.2026. Nur Beiträge der Profile oben.
 | https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 36 |
 | https://www.instagram.com/p/Dg2K7asoVee/ | stammvorteil | 31 |
 
+## TikTok-Profile
+
+Auftrag des Inhabers vom 16.12.2026. Der Lauf prüft die neuesten Videos dieser Profile an jedem Werktag (aufgaben/warme-laeden.md, Schritt 2b).
+
+| Profil | Link | Hinweis (Stand 16.12.2026) |
+| --- | --- | --- |
+| stammvorteil | https://www.tiktok.com/@stammvorteil | wenige Kommentare je Video (Test 16.12.: 4 Kommentare in 3 Videos), Stichwort „Karte“ |
+
 ## Geprüft, nicht täglich
 
 | Profil | Link | Grund (Stand 15.12.2026) |
