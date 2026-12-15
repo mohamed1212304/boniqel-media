@@ -13,5 +13,8 @@
   "haendlerstimme": "Asselner Barber Shop, Dortmund-Asseln, Stand Dezember 2026 (src/lib/merchant-voice.ts, gekürzt, wörtlich)",
   "quelle": "boniqel Branch claude/video-karte-serie, marketing/social/karte-01-barber",
   "pruefer": "15.12.2026: zwei unabhängige Prüfungen, beide ABLEHNUNG wegen behebbarer Bildfehler (1: Rabatt-Schild über Untertitel, Punkte in Pillen; 2: „Planen“ nicht in der Faktenliste, „Automatisch“ klein, Schild über dem Kopf des Barbiers). Alles behoben, nur neu gerendert (gleicher Take). Nach der Regel keine eigene Einplanung nach zwei Ablehnungen: Entscheidung beim Inhaber.",
-  "kundenpost_ansicht": "Wann: Jetzt senden, Knopf Senden, Status Gesendet (App-Wortlaute wallet-messages-merchant-text.ts)"
+  "kundenpost_ansicht": "Wann: Jetzt senden, Knopf Senden, Status Gesendet (App-Wortlaute wallet-messages-merchant-text.ts)",
+  "geplant": "2026-12-17T18:30 Europe/Berlin · Instagram, Facebook, TikTok (Freigabe des Inhabers im Chat, 15.12.2026 23:18: „Ja“)",
+  "zernioPostId": "6b21bce42fe293f7999bc96a",
+  "stichwort_automation": "Instagram und Facebook: Zernio-Kommentar-Automation KARTE (D1-KARTE Barbershop) nach der Veröffentlichung anlegen; TikTok: D2-KARTE über den Posteingang"
 }

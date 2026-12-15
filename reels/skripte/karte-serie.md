@@ -4,22 +4,24 @@ Stand: 15.12.2026. Auftrag des Inhabers (Chat, 15.12.2026): „Übernimm du was 
 aufzunehmen, produziert Claude die 10 Videos aus `2026-12-15-zehn-videos-karte.md`) und „Mache Andere 9 ab dem 27.12“.
 Grund für den Start am 28.12.: Das ElevenLabs-Guthaben (Starter-Tarif) wird am 27.12.2026 um 22:25 aufgefüllt.
 
-Diese Datei ist die Anleitung für den geplanten Lauf „BONIQEL KARTE-Serie“ (montags). Sie geht dem Skript-Dokument vor.
+**Entscheidung des Inhabers (Chat, 15.12.2026 23:18): „erstelle die 2-10 nicht“.** Die Filme 2 bis 10 werden nicht produziert,
+es gibt keinen geplanten Lauf dafür. Film 1 ist am 17.12.2026 um 18:30 eingeplant (Zernio-Post 6b21bce42fe293f7999bc96a).
+Der Rest dieser Datei bleibt als Unterlage, falls der Inhaber die Serie später fortsetzen will; ohne neuen Auftrag nichts davon ausführen.
 
 ## Status
 
 | Nr | Branche | Laden (Beispiel) | Kulisse | Symbol | Stand | Termin |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Barbershop | Barber Beispiel | barber (vorhanden) | scissors | fertig (reels/entwurf/2026-12-15-karte-01-barber), 2× Prüfer-Ablehnung, alles behoben, Entscheidung beim Inhaber | – |
-| 4 | Wimpern/Kosmetik | Studio Beispiel | kosmetik (neu) | lipstick | offen | |
-| 5 | Café | Café Beispiel | cafe (neu) | cup | offen | |
-| 2 | Nagelstudio | Nagelstudio Beispiel | nagelstudio (neu) | blossom | offen | |
-| 7 | Friseursalon | Salon Beispiel | salon (vorhanden) | scissors | offen | |
-| 6 | Bäckerei | Bäckerei Beispiel | baeckerei (neu) | croissant | offen | |
-| 3 | Döner/Imbiss | Imbiss Beispiel | imbiss (neu) | wrap | offen | |
-| 8 | Café | Café Beispiel | cafe (aus Nr. 5) | cup | offen | |
-| 10 | Bäckerei | Bäckerei Beispiel | baeckerei (aus Nr. 6) | croissant | offen | |
-| 9 | Kiosk | Kiosk Beispiel | kiosk (neu) | bag | offen | |
+| 1 | Barbershop | Barber Beispiel | barber (vorhanden) | scissors | eingeplant (reels/geplant/2026-12-17-karte-01-barber), Freigabe Inhaber | Do 17.12.2026 18:30 |
+| 4 | Wimpern/Kosmetik | Studio Beispiel | kosmetik (neu) | lipstick | nicht erstellen (Inhaber 15.12.) | |
+| 5 | Café | Café Beispiel | cafe (neu) | cup | nicht erstellen (Inhaber 15.12.) | |
+| 2 | Nagelstudio | Nagelstudio Beispiel | nagelstudio (neu) | blossom | nicht erstellen (Inhaber 15.12.) | |
+| 7 | Friseursalon | Salon Beispiel | salon (vorhanden) | scissors | nicht erstellen (Inhaber 15.12.) | |
+| 6 | Bäckerei | Bäckerei Beispiel | baeckerei (neu) | croissant | nicht erstellen (Inhaber 15.12.) | |
+| 3 | Döner/Imbiss | Imbiss Beispiel | imbiss (neu) | wrap | nicht erstellen (Inhaber 15.12.) | |
+| 8 | Café | Café Beispiel | cafe (aus Nr. 5) | cup | nicht erstellen (Inhaber 15.12.) | |
+| 10 | Bäckerei | Bäckerei Beispiel | baeckerei (aus Nr. 6) | croissant | nicht erstellen (Inhaber 15.12.) | |
+| 9 | Kiosk | Kiosk Beispiel | kiosk (neu) | bag | nicht erstellen (Inhaber 15.12.) | |
 
 Reihenfolge = Tabellenreihenfolge. Je Lauf höchstens 3 Filme. Ein Lauf trägt hier Stand und Termin ein.
 
