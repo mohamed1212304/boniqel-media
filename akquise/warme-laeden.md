@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 15.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 16.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -59,6 +59,14 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Hamid Foodtruck | https://www.instagram.com/foodtruck_currywurst/ | Hamburg | Imbiss | Foodtruck mit Currywurst, Bratwurst, Pommes und Pulled Pork, gefunden 15.12.2026 |
 | The Kitchen Düsseldorf | https://www.instagram.com/thekitchen_duesseldorf/ | Düsseldorf-Pempelfort (NRW) | Gastronomie | modernes europäisches Restaurant, Reservierung über OpenTable, gefunden 15.12.2026 |
 | Gloww Lashes & Liftings | https://www.instagram.com/glowwacademy/ | Hannover | Kosmetik | Wimpern und Liftings, staatlich geprüfte Kosmetikerin, Online-Termine, gefunden 15.12.2026 |
+| S.H Friseursalon | https://www.instagram.com/sh.friseursalon/ | Augsburg (Bayern) | Friseur | Damen und Herren, Friseurmeister, Hermanstraße 7, Mo–Sa 9–19 Uhr, Termine über Planity, gefunden 16.12.2026 |
+| Palladium Offenburg | https://www.instagram.com/palladiumoffenburg/ | Offenburg (Baden-Württemberg) | Gastronomie | Bar, Restaurant und Lounge, gefunden 16.12.2026 |
+| Pizzeria Borsalino | https://www.instagram.com/pizzeriaborsalinotulln/ | Tulln an der Donau (Österreich) | Gastronomie | Pizzeria am Minoritenplatz 3, gefunden 16.12.2026 |
+| Brauhaus Janes Leverkusen | https://www.instagram.com/brauhaus_janes_lev/ | Leverkusen (NRW) | Gastronomie | Brauhausküche und Bier, Bismarckstraße 69, täglich ab 12 Uhr, gefunden 16.12.2026 |
+| remos | https://www.instagram.com/remos_restaurants/ | Frankfurt, Köln, Koblenz, Westerwald, Wiesbaden | Gastronomie | Restaurantgruppe mit fünf Standorten, Feiern und Events, gefunden 16.12.2026 |
+| the colorbar | https://www.instagram.com/thecolorbar.de/ | Darmstadt (Hessen) | Friseur | Geschäftskonto „Hair Salon“, Termine telefonisch und über Planity, gefunden 16.12.2026 |
+| TopMan Barber Shop (Kochi Barber) | https://www.instagram.com/kochi_barber/ | Leinefelde (Thüringen) | Barber | Barbershop, Bahnhofstraße 31, gefunden 16.12.2026 |
+| aura.cosmetic.neuwied | https://www.tiktok.com/@aura.cosmetic.neuwied | Neuwied (Rheinland-Pfalz) | Kosmetik | Aquafacial und Microneedling, über TikTok, gefunden 16.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -93,3 +101,6 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Kühl & Edel | https://www.instagram.com/kuehlundedel/ | Vermietung mobiler Bars, keine Zielbranche (geprüft 15.12.2026) |
 | Parkcafé | https://www.instagram.com/parkcafe_ffb/ | geschlossen, das Frühstück gibt es jetzt in der Martha Pizzarei (geprüft 15.12.2026) |
 | Bottles'n'Burgers | https://www.instagram.com/bottlesandburgers/ | gleiche Gastro-Familie wie Martha Pizzarei, dort wird kommentiert (geprüft 15.12.2026) |
+| Casa Mia | https://www.instagram.com/casamia.atasehir/ | Türkei (Istanbul-Ataşehir), anderes Land (geprüft 16.12.2026) |
+| Jetboat Berlin | https://www.instagram.com/jetboat_berlin/ | Jetboot-Fahrten, keine Zielbranche (geprüft 16.12.2026) |
+| ALPHABULL FOREX | https://www.instagram.com/alphabull.fx/ | Forex-Bildung, keine Zielbranche (geprüft 16.12.2026) |

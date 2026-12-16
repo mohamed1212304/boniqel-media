@@ -14,17 +14,18 @@ Auftrag des Inhabers vom 15.12.2026: Diese Profile und Beiträge prüft der Lauf
 
 Beiträge, unter denen in den letzten Tagen kommentiert wurde (meist laufende Werbung). Der Lauf prüft sie jeden Werktag direkt, auch wenn sie älter sind. Auf dem Gratis-Tarif von Apify sind je Beitrag nur die neuesten Kommentare lesbar (etwa 12 bis 15), deshalb täglich.
 
-Stand: 15.12.2026. Nur Beiträge der Profile oben.
+Stand: 16.12.2026. Nur Beiträge der Profile oben.
 
 | Beitrag | Profil | Kommentare |
 | --- | --- | --- |
-| https://www.instagram.com/p/Dg5u6pgNh32/ | taggt_ | 137 |
+| https://www.instagram.com/p/Dg5u6pgNh32/ | taggt_ | 170 |
 | https://www.instagram.com/p/DgxPRcqRAWC/ | treueclub | 131 |
+| https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 98 |
 | https://www.instagram.com/p/DgnfPA-NCnn/ | taggt_ | 87 |
 | https://www.instagram.com/p/DgsyGKYzbvH/ | taggt_ | 63 |
+| https://www.instagram.com/p/Dg-4z9wz6KN/ | taggt_ | 41 |
 | https://www.instagram.com/p/Dg2X2M6xmuP/ | treueclub | 39 |
-| https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 36 |
-| https://www.instagram.com/p/Dg2K7asoVee/ | stammvorteil | 31 |
+| https://www.instagram.com/p/Dg2K7asoVee/ | stammvorteil | 33 |
 
 ## TikTok-Profile
 
