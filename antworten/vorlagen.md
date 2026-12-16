@@ -199,6 +199,8 @@ Dort siehst du eine Beispielkarte für Salons und kannst deine eigene direkt anl
 Dort siehst du eine Beispielkarte für Kosmetik- und Wimpernstudios und kannst deine eigene direkt anlegen. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
 (automatische Antwort)
 
+Zernio-Automationen Wimpern-Mia (16.12.2026, aktiv, exact, repeat „once“): Instagram 6b21df47fb82a2b6ec5284f6, Facebook 6b21df477de649b01e450f83.
+
 Zernio-Automationen (13.12.2026, alle aktiv, repeat „once“, D0 nach erfolgreicher DM): Instagram Barbershop-Reel
 6b1f0018cd1626bfc0f0c87d, Instagram Salon-Reel 6b1f00304e1dd3937093293f, Instagram Barbershop-Anzeige
 6b1f0031bac79c66fbe61356, Facebook Barbershop-Anzeige 6b1f004acd1626bfc0f0c89a, Facebook Barbershop-Reel
