@@ -195,6 +195,10 @@ Dort siehst du, wie die Karte aussieht, und kannst sie direkt für deinen Laden 
 Dort siehst du eine Beispielkarte für Salons und kannst deine eigene direkt anlegen. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
 (automatische Antwort)
 
+**Kosmetik/Wimpern (Reel „Mia im Wimpernstudio“, Freigabe des Inhabers 16.12.2026):** Hallo 👋 Hier ist dein Link: boniqel.com/de/branchen/kosmetik
+Dort siehst du eine Beispielkarte für Kosmetik- und Wimpernstudios und kannst deine eigene direkt anlegen. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
+(automatische Antwort)
+
 Zernio-Automationen (13.12.2026, alle aktiv, repeat „once“, D0 nach erfolgreicher DM): Instagram Barbershop-Reel
 6b1f0018cd1626bfc0f0c87d, Instagram Salon-Reel 6b1f00304e1dd3937093293f, Instagram Barbershop-Anzeige
 6b1f0031bac79c66fbe61356, Facebook Barbershop-Anzeige 6b1f004acd1626bfc0f0c89a, Facebook Barbershop-Reel
