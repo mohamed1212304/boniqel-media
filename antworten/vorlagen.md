@@ -208,11 +208,14 @@ Zernio-Automationen (13.12.2026, alle aktiv, repeat „once“, D0 nach erfolgre
 
 ### D2-KARTE TikTok (Kommentar-Antwort, keine DM möglich)
 
-Kommentiert jemand unter dem Barbershop- oder Salon-Reel auf TikTok „KARTE“ (allein oder mit Branche), antwortet
-der Posteingang-Agent öffentlich, einmal pro Person, wörtlich:
+Kommentiert jemand unter dem Barbershop-, Salon- oder Wimpern-Reel (Mia, Fassung 1 und 2) auf TikTok „KARTE“ (allein
+oder mit Branche), antwortet der Posteingang-Agent öffentlich, einmal pro Person, wörtlich:
 
 **Barbershop:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/barber 👋 Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
 **Salon:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/friseur 👋 Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
+**Wimpern/Kosmetik (Mia):** Hier ist deine Beispielkarte: boniqel.com/de/branchen/kosmetik 👋 Die ersten 7 Tage sind kostenlos,
+ohne Zahlungsdaten. (Ergänzt am 16.12.2026: derselbe Satz, nur mit der Kosmetik-Seite; so am 16.12. um 18:14 schon nach der
+Regel unten beantwortet.)
 
 Nennt der Kommentar eine andere Branche als Barber/Friseur, die in wissen.md Abschnitt 10 eine Branchenseite hat,
 gilt derselbe Satz mit dieser Branchenseite.
