@@ -8,6 +8,8 @@ Auftrag des Inhabers vom 16.12.2026: Zusätzlich die TikTok-Seite von stammvorte
 
 Auftrag des Inhabers vom 16.12.2026 (nachts): Die meistgesehenen TikTok-Videos von stammvorteil (Tabelle „Aktive TikTok-Videos“) fest prüfen. Test am 16.12.2026: Der TikTok-Abruf liefert Kommentare nicht nach Datum sortiert, deshalb gilt für TikTok kein Zeitfenster; Doppeltes wird über die Tabellen in akquise/warme-laeden.md vermieden.
 
+Auftrag des Inhabers vom 16.12.2026 (abends): Zusätzlich die TikTok-Seite von evecoo.de prüfen (Zeile in „TikTok-Profile“). Sie läuft im selben Aufruf T1 mit; bei 0,0003 US-$ je Kommentar bleiben die Kostengrenzen unverändert.
+
 GRENZEN:
 - Nur lesen. Kein Login bei Instagram, kein Liken, Folgen oder Kommentieren, keine Direktnachrichten, kein Kontakt zu irgendwem.
 - Datenquelle ist nur der Apify-Connector (Werkzeuge call-actor, get-actor-run, get-dataset-items) mit dem Actor apify/instagram-scraper für Instagram und dem Actor apidojo/tiktok-comments-scraper für TikTok (Schritt 2b). Kein anderer Scraper, kein Browser.

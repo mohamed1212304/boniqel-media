@@ -29,11 +29,12 @@ Stand: 16.12.2026. Nur Beiträge der Profile oben.
 
 ## TikTok-Profile
 
-Auftrag des Inhabers vom 16.12.2026. Der Lauf prüft die neuesten Videos dieser Profile an jedem Werktag (aufgaben/warme-laeden.md, Schritt 2b).
+Auftrag des Inhabers vom 16.12.2026 (evecoo.de am 16.12.2026 abends ergänzt). Der Lauf prüft die neuesten Videos dieser Profile an jedem Werktag (aufgaben/warme-laeden.md, Schritt 2b).
 
 | Profil | Link | Hinweis (Stand 16.12.2026) |
 | --- | --- | --- |
 | stammvorteil | https://www.tiktok.com/@stammvorteil | wenige Kommentare je Video (Test 16.12.: 4 Kommentare in 3 Videos), Stichwort „Karte“ |
+| evecoo.de | https://www.tiktok.com/@evecoo.de | Evecoo, Anbieter digitaler Stempelkarten (Profiltext: „Jetzt 30 Tage Testen“), etwa 1.000 Follower und 13 Beiträge laut TokPortal; vom Inhaber am 16.12.2026 aufgenommen, noch nicht abgerufen |
 
 ## Aktive TikTok-Videos
 
