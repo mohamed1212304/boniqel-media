@@ -7,6 +7,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-10 10:58 | Instagram | – | K1-AR (manuell, Inhaber-OK) | Beitrag Dgp3ytmgieJ
 2026-12-10 22:00 | TikTok | – | K2-AR (manuell, Inhaber-OK) | 7717667735555326753
 2026-12-10 22:51 | Mail | – | individuelle Mail (Inhaber-OK) | 1a261ef298fd28fb
+2026-12-16 18:15 | TikTok | +ZMQ843/BFQYfu0jZDEYtByYPrNRvyfrzmYNndIEGq+7ZkJV0vuEWpuBxlB4J9g+ | DE | D2-KARTE (Kosmetik-Seite) | KARTE unter Wimpern-Reel, Beispielkarte + Test | 7719946946598011670
 
 ## STOPP-Liste
 
