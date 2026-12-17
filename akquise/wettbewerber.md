@@ -14,17 +14,19 @@ Auftrag des Inhabers vom 15.12.2026: Diese Profile und Beiträge prüft der Lauf
 
 Beiträge, unter denen in den letzten Tagen kommentiert wurde (meist laufende Werbung). Der Lauf prüft sie jeden Werktag direkt, auch wenn sie älter sind. Auf dem Gratis-Tarif von Apify sind je Beitrag nur die neuesten Kommentare lesbar (etwa 12 bis 15), deshalb täglich.
 
-Stand: 16.12.2026. Nur Beiträge der Profile oben.
+Stand: 17.12.2026. Nur Beiträge der Profile oben.
 
 | Beitrag | Profil | Kommentare |
 | --- | --- | --- |
-| https://www.instagram.com/p/Dg5u6pgNh32/ | taggt_ | 170 |
+| https://www.instagram.com/p/Dg5u6pgNh32/ | taggt_ | 238 |
 | https://www.instagram.com/p/DgxPRcqRAWC/ | treueclub | 131 |
-| https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 98 |
-| https://www.instagram.com/p/DgnfPA-NCnn/ | taggt_ | 87 |
-| https://www.instagram.com/p/DgsyGKYzbvH/ | taggt_ | 63 |
-| https://www.instagram.com/p/Dg-4z9wz6KN/ | taggt_ | 41 |
-| https://www.instagram.com/p/Dg2X2M6xmuP/ | treueclub | 39 |
+| https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 123 |
+| https://www.instagram.com/p/Dg-4z9wz6KN/ | taggt_ | 107 |
+| https://www.instagram.com/p/DgnfPA-NCnn/ | taggt_ | 90 |
+| https://www.instagram.com/p/DgUx-d7RDuW/ | treueclub | 84 |
+| https://www.instagram.com/p/DgsyGKYzbvH/ | taggt_ | 64 |
+| https://www.instagram.com/p/DhAjx0hizrR/ | treueclub | 63 |
+| https://www.instagram.com/p/Dg2X2M6xmuP/ | treueclub | 41 |
 | https://www.instagram.com/p/Dg2K7asoVee/ | stammvorteil | 33 |
 
 ## TikTok-Profile

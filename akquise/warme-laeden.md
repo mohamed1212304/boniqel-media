@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 16.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 17.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -67,6 +67,11 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | the colorbar | https://www.instagram.com/thecolorbar.de/ | Darmstadt (Hessen) | Friseur | Geschäftskonto „Hair Salon“, Termine telefonisch und über Planity, gefunden 16.12.2026 |
 | TopMan Barber Shop (Kochi Barber) | https://www.instagram.com/kochi_barber/ | Leinefelde (Thüringen) | Barber | Barbershop, Bahnhofstraße 31, gefunden 16.12.2026 |
 | aura.cosmetic.neuwied | https://www.tiktok.com/@aura.cosmetic.neuwied | Neuwied (Rheinland-Pfalz) | Kosmetik | Aquafacial und Microneedling, über TikTok, gefunden 16.12.2026 |
+| RamenCado Regensburg | https://www.instagram.com/ramencado.regensburg/ | Regensburg (Bayern) | Gastronomie | Ramen-Restaurant, Simadergasse 3, Reservierung über gastronovi, gefunden 17.12.2026 |
+| Gringo's Taste | https://www.instagram.com/gringostaste/ | Frankfurt am Main (Hessen) | Gastronomie | Halal Smash Burger, Rohrbachstraße 26, TikTok mit 60.000 Followern, gefunden 17.12.2026 |
+| Cucina Incardona | https://www.instagram.com/cucina.incardona/ | Hilden (NRW) | Gastronomie | Restaurant und Bar, Walderstraße 286; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 17.12.2026 |
+| Barber Shop Walat | https://www.instagram.com/barber_shop_walat/ | Neuburg an der Donau (Bayern) | Barber | Geschäftskonto „Hair Salon“, Mo–Fr 9–19, Sa 9–16 Uhr, Termine über Planity, gefunden 17.12.2026 |
+| City Kebap Feldkirch | https://www.instagram.com/citykebapfeldkirch/ | Feldkirch (Österreich) | Imbiss | Kebap, Neustadt 18, täglich ab 9 Uhr, Fr–Sa bis 1 Uhr, gefunden 17.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -104,3 +109,7 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Casa Mia | https://www.instagram.com/casamia.atasehir/ | Türkei (Istanbul-Ataşehir), anderes Land (geprüft 16.12.2026) |
 | Jetboat Berlin | https://www.instagram.com/jetboat_berlin/ | Jetboot-Fahrten, keine Zielbranche (geprüft 16.12.2026) |
 | ALPHABULL FOREX | https://www.instagram.com/alphabull.fx/ | Forex-Bildung, keine Zielbranche (geprüft 16.12.2026) |
+| Schmidtburger Hof | https://www.instagram.com/schmidtburger.hof/ | Landhotel (Nahe und Hunsrück), keine Zielbranche (geprüft 17.12.2026) |
+| Cafe Domino | https://www.instagram.com/cafedomino_/ | Eiscafé in Italien (Website .it), anderes Land (geprüft 17.12.2026) |
+| Break N Smash | https://www.instagram.com/breaknsmash/ | Frankfurt, Branche aus dem Profil nicht als Zielbranche erkennbar (geprüft 17.12.2026) |
+| Planetbowling | https://www.instagram.com/planet_bowling_kirchberg/ | Bowlingcenter (Schweiz), keine Zielbranche (geprüft 17.12.2026) |
