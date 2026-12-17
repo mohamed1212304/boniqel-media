@@ -15,6 +15,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-17 18:14 | Instagram | 1496965929205770 | DE | Entwurf | Erste DM nur allgemeine Info-Bitte ohne Bezug, Firmenkonto mit unklarer Branche | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE1ODUyNzI5NDM5Mjk5NDQyMTUzNzY5NjM1NTcxMzAyNAZDZD
 2026-12-17 19:20 | Instagram | 1496965929205770 | DE | K2-DE (manuell, Inhaber-OK) | Antwort auf Info-Bitte (Entwurf von 18:14), K2 + Marker | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE1ODUyNzI5NDM5Mjk5NDQyMTUzNzY5NjM1NTcxMzAyNAZDZD
 2026-12-17 19:20 | TikTok | +ZMc643/U1QebuE7ZgsYrKLlM+RH6j2O0qxwRUSTN2Hvo1V3ZfghyYS3PfwS842a | DE | frei (manuell, Inhaber-OK) | Dank auf Lob unter D2-KARTE-Antwort (Wimpern-Reel Fassung 2) | 7720263731254674209
+2026-12-17 21:15 | TikTok | +ZMU6I3RX1MYfrwhZgsqqbzatCI2EmomP07OA0ss3hrA+xfH7n2bnYKLUsopDJCs | DE | Entwurf | Kritische/unklare Frage zum Wimpern-Reel (Fassung 2), Sinn nicht sicher, nicht in wissen.md | 7720359670267872022
 
 ## STOPP-Liste
 
