@@ -9,6 +9,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-10 22:51 | Mail | – | individuelle Mail (Inhaber-OK) | 1a261ef298fd28fb
 2026-12-16 18:15 | TikTok | +ZMQ843/BFQYfu0jZDEYtByYPrNRvyfrzmYNndIEGq+7ZkJV0vuEWpuBxlB4J9g+ | DE | D2-KARTE (Kosmetik-Seite) | KARTE unter Wimpern-Reel, Beispielkarte + Test | 7719946946598011670
 2026-12-17 14:15 | TikTok | +ZMc643/U1QebuE7ZgsYrKLlM+RH6j2O0qxwRUSTN2Hvo1V3ZfghyYS3PfwS842a | DE | D2-KARTE (Kosmetik-Seite) | KARTE unter Wimpern-Reel (Fassung 2), Beispielkarte + Test | 7720252508531426081
+2026-12-17 15:14 | TikTok | +ZMc643/U1QebuE7ZgsYrKLlM+RH6j2O0qxwRUSTN2Hvo1V3ZfghyYS3PfwS842a | DE | keine Antwort (kurzes Lob) | Lob als Reply unter unserer D2-KARTE-Antwort (Wimpern-Reel Fassung 2), K7 | 7720263731254674209
 
 ## STOPP-Liste
 
