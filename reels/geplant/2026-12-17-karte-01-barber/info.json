@@ -16,5 +16,26 @@
   "kundenpost_ansicht": "Wann: Jetzt senden, Knopf Senden, Status Gesendet (App-Wortlaute wallet-messages-merchant-text.ts)",
   "geplant": "2026-12-17T18:30 Europe/Berlin · Instagram, Facebook, TikTok (Freigabe des Inhabers im Chat, 15.12.2026 23:18: „Ja“)",
   "zernioPostId": "6b21bce42fe293f7999bc96a",
-  "stichwort_automation": "Instagram und Facebook: Zernio-Kommentar-Automation KARTE (D1-KARTE Barbershop) nach der Veröffentlichung anlegen; TikTok: D2-KARTE über den Posteingang"
+  "stichwort_automation": "Instagram und Facebook: Zernio-Kommentar-Automationen KARTE (D1-KARTE Barbershop, exact, repeat „once“, D0 „Schau in deine Nachrichten 📩“ nach gesendeter DM), angelegt 17.12.2026 19:09; TikTok: D2-KARTE über den Posteingang",
+  "veroeffentlicht": {
+    "instagram": {
+      "zeit": "2026-12-17T18:34 Europe/Berlin",
+      "platformPostId": "18232755244335214",
+      "url": "https://www.instagram.com/reel/DhDuFD9Bc23/"
+    },
+    "facebook": {
+      "zeit": "2026-12-17T18:31 Europe/Berlin",
+      "platformPostId": "122118789429549088",
+      "url": "https://www.facebook.com/reel/3489292431243316"
+    },
+    "tiktok": {
+      "zeit": "2026-12-17T18:31 Europe/Berlin",
+      "platformPostId": "7720326872508206369",
+      "url": "https://www.tiktok.com/@boniqel/video/7720326872508206369"
+    }
+  },
+  "zernioAutomationen": {
+    "instagram": "6b242550ba87c270fa321c7b",
+    "facebook": "6b24255e5e716c19c520d4d7"
+  }
 }

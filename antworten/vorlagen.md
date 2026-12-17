@@ -201,6 +201,11 @@ Dort siehst du eine Beispielkarte für Kosmetik- und Wimpernstudios und kannst d
 
 Zernio-Automationen Wimpern-Mia (16.12.2026, aktiv, exact, repeat „once“): Instagram 6b21df47fb82a2b6ec5284f6, Facebook 6b21df477de649b01e450f83.
 
+Zernio-Automationen KARTE-01 Barbershop (KARTE-Serie Film 1, Zernio-Post 6b21bce42fe293f7999bc96a, veröffentlicht
+17.12.2026; angelegt 17.12.2026 19:09, aktiv, exact, repeat „once“, D0 nach erfolgreicher DM, DM = Barbershop-Text
+oben): Instagram 6b242550ba87c270fa321c7b (Reel 18232755244335214), Facebook 6b24255e5e716c19c520d4d7
+(Beitrag 122118789429549088).
+
 Zernio-Automationen (13.12.2026, alle aktiv, repeat „once“, D0 nach erfolgreicher DM): Instagram Barbershop-Reel
 6b1f0018cd1626bfc0f0c87d, Instagram Salon-Reel 6b1f00304e1dd3937093293f, Instagram Barbershop-Anzeige
 6b1f0031bac79c66fbe61356, Facebook Barbershop-Anzeige 6b1f004acd1626bfc0f0c89a, Facebook Barbershop-Reel
@@ -209,7 +214,8 @@ Zernio-Automationen (13.12.2026, alle aktiv, repeat „once“, D0 nach erfolgre
 ### D2-KARTE TikTok (Kommentar-Antwort, keine DM möglich)
 
 Kommentiert jemand unter dem Barbershop-, Salon- oder Wimpern-Reel (Mia, Fassung 1 und 2) auf TikTok „KARTE“ (allein
-oder mit Branche), antwortet der Posteingang-Agent öffentlich, einmal pro Person, wörtlich:
+oder mit Branche), antwortet der Posteingang-Agent öffentlich, einmal pro Person, wörtlich (Barbershop-Satz auch unter
+KARTE-01 Barbershop, TikTok-Video 7720326872508206369, seit 17.12.2026):
 
 **Barbershop:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/barber 👋 Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
 **Salon:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/friseur 👋 Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
