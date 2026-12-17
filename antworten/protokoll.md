@@ -17,10 +17,13 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-17 19:20 | TikTok | +ZMc643/U1QebuE7ZgsYrKLlM+RH6j2O0qxwRUSTN2Hvo1V3ZfghyYS3PfwS842a | DE | frei (manuell, Inhaber-OK) | Dank auf Lob unter D2-KARTE-Antwort (Wimpern-Reel Fassung 2) | 7720263731254674209
 2026-12-17 21:15 | TikTok | +ZMU6I3RX1MYfrwhZgsqqbzatCI2EmomP07OA0ss3hrA+xfH7n2bnYKLUsopDJCs | DE | Entwurf | Kritische/unklare Frage zum Wimpern-Reel (Fassung 2), Sinn nicht sicher, nicht in wissen.md | 7720359670267872022
 2026-12-17 23:03 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | 3 Fragen: Kosten, Punkte vergeben, Einlösen; Entwurf vom Agenten, vom Inhaber selbst gesendet | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE1ODg0NjA4NTM2NDMwMTU5MzU0NTM4MDU2OTU0Njc1MgZDZD
+2026-12-17 23:15 | Instagram | 1496965929205770 | DE | Entwurf | Folgefrage: Punkte nach Umsatz (1 Punkt je 10 €) und zwei Prämienstufen auf einer Karte; Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE1ODg2MjU3NDMwNzA5NjI5MDgyOTE2NDUzODIzMjgzMgZDZD
 
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
+
+2026-12-17 | Instagram | Punkte nach Einkaufsbetrag (z. B. 1 Punkt je 10 €)? Mehrere Prämienstufen auf einer Punktekarte? | Einheit legt der Laden fest (z. B. 10 € Einkauf), an der Theke Einheiten eintippen; je Programm eine Prämie, Stufen nur über getrennte Programme (geprüft: ui-text pointsHint, core.sql rewards) | 6b2417477396dfe15c20f321
 
 ## STOPP-Liste
 
