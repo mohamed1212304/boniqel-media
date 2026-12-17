@@ -10,6 +10,8 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-16 18:15 | TikTok | +ZMQ843/BFQYfu0jZDEYtByYPrNRvyfrzmYNndIEGq+7ZkJV0vuEWpuBxlB4J9g+ | DE | D2-KARTE (Kosmetik-Seite) | KARTE unter Wimpern-Reel, Beispielkarte + Test | 7719946946598011670
 2026-12-17 14:15 | TikTok | +ZMc643/U1QebuE7ZgsYrKLlM+RH6j2O0qxwRUSTN2Hvo1V3ZfghyYS3PfwS842a | DE | D2-KARTE (Kosmetik-Seite) | KARTE unter Wimpern-Reel (Fassung 2), Beispielkarte + Test | 7720252508531426081
 2026-12-17 15:14 | TikTok | +ZMc643/U1QebuE7ZgsYrKLlM+RH6j2O0qxwRUSTN2Hvo1V3ZfghyYS3PfwS842a | DE | keine Antwort (kurzes Lob) | Lob als Reply unter unserer D2-KARTE-Antwort (Wimpern-Reel Fassung 2), K7 | 7720263731254674209
+2026-12-17 16:16 | TikTok | +ZMU646kHVQYbukheTFZqfbQ8dIq5edQwo0SJD5XassmMeolLx7cJTJ+fS+ebhky | DE | D2-KARTE (Kosmetik-Seite) | KARTE unter Wimpern-Reel (Fassung 2), Beispielkarte + Test | 7720282239313036065
+2026-12-17 16:16 | TikTok | +ZMY847RHUwefrAkeRscqQOG3m3qhQ5HlV05Fv3Q98QO1COPEbcUqHjullEAWOhW | DE | frei | Frage „ohne App?“: ja, QR-Code, Browser/Wallet | 7720282252420645665
 
 ## STOPP-Liste
 
