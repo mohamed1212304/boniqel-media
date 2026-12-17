@@ -2,6 +2,8 @@
 
 Stand: 11.12.2026 · Freigabe Inhaber: 11.12.2026 (Chat: „Ja du hast meine Freigabe mach dein bestens“)
 Geprüft gegen: Repo `boniqel`, Branch `main`, Stand 11.12.2026 (Commit 09d6d7da).
+Ergänzt 17.12.2026 (Inhaber, Chat: „Lerne auf solche Fragen und Antworten immer dein Wissen“): FAQ 44–46 und
+Abschnitt 18, geprüft gegen main Commit f070373.
 Prüfer-KI (unabhängig): 11.12.2026 geprüft und korrigiert (Schnellbeitritt-Daten, Datenübermittlung, „Lange nicht
 da“, Papier-Vergleich, Kundenpost/Wallet je Geschäft, andere Sprachen → Entwurf, FAQ 41–43).
 
@@ -425,3 +427,28 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
 42. **Ich bin Privatperson / Kunde und will BONIQEL für mich nutzen.** → Entwurf (Händlerverträge nur mit
     Unternehmern; Kundenkarten gibt es nur über einen teilnehmenden Laden).
 43. **Wann antwortet der Support / Garantie / Ausfallsicherheit / Verfügbarkeit?** → Entwurf (keine Zusagen).
+44. **Wie vergebe ich Stempel oder Punkte?** Dein Kunde öffnet seine Karte und zeigt seinen Code (gilt 2 Minuten
+    und nur einmal). Du öffnest „Theke“, scannst den Code mit der Kamera oder tippst ihn ein und tippst auf
+    „1 Stempel geben“; bei Stempeln wählst du unter „Anzahl“ 1 bis 5. Geht im Browser und in der Händler-App.
+    Vertippt? „Rückgängig“ geht 2 Minuten lang. (Ob ein Programm Stempel oder Punkte nutzt, legst du beim
+    Anlegen fest.)
+45. **Wie lösen Kunden die Prämie ein?** Ist die Karte voll, zeigt sie „Prämie bereit“. Der Kunde zeigt seinen
+    Code an der Theke, du scannst ihn wie beim Stempeln und tippst auf „Prämie einlösen“. Danach beginnt die
+    Karte wieder bei 0. Auch hier geht „Rückgängig“ 2 Minuten lang.
+46. **Wie löse ich einen Gutschein ein?** Unter „Angebote & Gutscheine“ beim Gutschein „Jetzt einlösen“ tippen,
+    die Karte des Kunden scannen, Berechtigung prüfen, bestätigen. Jeder Gutschein einmal je Kunde.
+
+## 18. Gelernt aus echten Fragen
+
+Auftrag des Inhabers 17.12.2026: Fragen, die Interessenten wirklich stellen, samt der Antwort, die der Inhaber
+gesendet oder freigegeben hat, kommen hierher, damit der Agent sie später selbst beantworten kann. Aufnahme nur
+durch eine Sitzung im Auftrag des Inhabers (nie durch einen geplanten Lauf), jede Tatsache vorher gegen das Repo
+`boniqel` (main) geprüft. Ablauf: `aufgaben/posteingang.md`, Abschnitt 9. Keine Namen oder Konten, nur die Frage
+sinngemäß.
+
+| Datum | Frage (sinngemäß) | Antwort steht in |
+| --- | --- | --- |
+| 17.12.2026 | Instagram-DM: „Kosten?“, „Wie vergebe ich Punkte?“, „Wie kann man einlösen?“ | FAQ 1, 44, 45 |
+
+Quelle FAQ 44–46: `src/lib/help-text.ts` (Abschnitte counter, reward, vouchers), Stand main 17.12.2026
+(Commit f070373).

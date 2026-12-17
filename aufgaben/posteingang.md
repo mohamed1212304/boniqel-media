@@ -202,9 +202,9 @@ hätte sie jemand anderes geschrieben. Gesendet wird nur, was **jede** Frage mit
   Im Feld Vorlage: Vorlage, „frei“, „Entwurf“ oder „keine Antwort (<Grund in 1–2 Wörtern>)“. Nur gesendete
   Zeilen zählen für die Grenzen. Bei DMs als ID „<Konversations-ID>/<ID der beantworteten eingehenden
   Nachricht>“, bei Kommentaren die Kommentar-ID, bei Mails die Gmail-Thread-ID. Neue Zeilen direkt über der
-  Überschrift „## STOPP-Liste“ einfügen. Die Grenze „5 pro Person in 24 Stunden“ zählt über die Konto-ID; fehlt
+  Überschrift „## Lernvorschläge“ einfügen. Die Grenze „5 pro Person in 24 Stunden“ zählt über die Konto-ID; fehlt
   sie, über die Konversation.
-- Aufbewahrung (Inhaber 11.12.2026): Jeder Lauf löscht vor dem Schreiben alle Zeilen über „## STOPP-Liste“, die
+- Aufbewahrung (Inhaber 11.12.2026): Jeder Lauf löscht vor dem Schreiben alle Zeilen über „## Lernvorschläge“, die
   älter als **90 Tage** sind. STOPP-Einträge bleiben, damit die Person nie wieder angeschrieben wird.
 - Nie Nachrichtentext, Benutzernamen, Namen, Telefonnummern, Mail-Adressen, Fotos oder Angaben über Dritte ins
   Protokoll oder ins Repo.
@@ -231,3 +231,20 @@ Automatisch beantwortet: <Anzahl> (je Zeile Kanal · Benutzername aus diesem Lau
 Protokoll nur Kanal · Vorlage oder „frei“ · Kurzinhalt).
 Wartet auf dich: je Fall eine Zeile (Kanal · Wer · worum es geht · Vorschlag bzw. wo der Entwurf liegt).
 Hinweise: STOPP, Sperren, Fehler, fehlende Verbindungen, Rest für den nächsten Lauf.
+
+## 9. Lernen aus Fragen (Inhaber 17.12.2026)
+
+Auftrag: „Lerne auf solche Fragen und Antworten immer dein Wissen, damit du sie später selber beantworten kannst.“
+Ein geplanter Lauf darf `wissen.md` nicht ändern (Grenzen in `.agents/product-marketing.md`). Deshalb so:
+
+- Jeder Lauf prüft (a) jeden neuen Entwurf, der entstand, weil eine Frage in wissen.md fehlt, und (b) jede
+  Antwort, die der Inhaber selbst gesendet hat (ausgehende Nachricht ohne Automatik-Marker bzw. Protokollzeile
+  „manuell, Inhaber-OK“). Steht die Frage samt Antwort noch nicht in wissen.md, trägt der Lauf in
+  `antworten/protokoll.md` unter „## Lernvorschläge“ eine Zeile ein: „<Datum> | <Kanal> | <Frage sinngemäß, ohne
+  Namen> | <Kern der Antwort des Inhabers bzw. „Antwort fehlt“> | <ID wie im Protokoll>“. Keine Namen, Konten,
+  Zitate mit persönlichen Daten.
+- Lernvorschläge lösen allein **keinen** stündlichen Push aus. Der **Morgenlauf** nennt offene Lernvorschläge in
+  seinem Abschnitt (je eine Zeile, höchstens 3, Rest als Anzahl) mit der Frage „Ins Wissen aufnehmen?“.
+- Sagt der Inhaber ja (Chat), nimmt eine Sitzung in seinem Auftrag sie in wissen.md auf (FAQ und Abschnitt 18),
+  prüft dabei jede Tatsache gegen das Repo `boniqel` (main) und fragt bei Abweichung nach; dann löscht sie den
+  Vorschlag. Was der Inhaber ablehnt, wird gelöscht.
