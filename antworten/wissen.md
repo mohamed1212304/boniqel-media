@@ -2,7 +2,7 @@
 
 Stand: 11.12.2026 · Freigabe Inhaber: 11.12.2026 (Chat: „Ja du hast meine Freigabe mach dein bestens“)
 Geprüft gegen: Repo `boniqel`, Branch `main`, Stand 11.12.2026 (Commit 09d6d7da).
-Ergänzt 17.12.2026 (Inhaber, Chat: „Lerne auf solche Fragen und Antworten immer dein Wissen“): FAQ 44–46 und
+Ergänzt 17.12.2026 (Inhaber, Chat: „Lerne auf solche Fragen und Antworten immer dein Wissen“): FAQ 44–47 und
 Abschnitt 18, geprüft gegen main Commit f070373.
 Prüfer-KI (unabhängig): 11.12.2026 geprüft und korrigiert (Schnellbeitritt-Daten, Datenübermittlung, „Lange nicht
 da“, Papier-Vergleich, Kundenpost/Wallet je Geschäft, andere Sprachen → Entwurf, FAQ 41–43).
@@ -437,6 +437,14 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
     Karte wieder bei 0. Auch hier geht „Rückgängig“ 2 Minuten lang.
 46. **Wie löse ich einen Gutschein ein?** Unter „Angebote & Gutscheine“ beim Gutschein „Jetzt einlösen“ tippen,
     die Karte des Kunden scannen, Berechtigung prüfen, bestätigen. Jeder Gutschein einmal je Kunde.
+47. **Punkte nach Einkaufsbetrag (z. B. 1 Punkt je 10 €)? Mehrere Prämien auf einer Karte?** Ja, Punkte nach
+    Einkauf gehen: Bei einer Punktekarte legst du selbst fest, was eine Einheit ist (z. B. „10 € Einkauf“ oder
+    „1 Artikel“), wie viele Punkte es je Einheit gibt und höchstens je Einkauf. An der Theke tippst du die
+    Einheiten des Einkaufs ein (30 € bei „10 € Einkauf“ = 3). Wichtig: „Höchstens je Einkauf“ hoch genug wählen.
+    Pro Punktekarte gibt es **eine** Prämie mit ihrem Punktepreis (z. B. 5 Punkte = 1 Kaffee). Mehrere Stufen auf
+    derselben Karte (5 Punkte Kaffee, 10 Punkte Essen) gehen derzeit nicht; möglich ist eine zweite Karte, die
+    getrennt zählt (das Team bucht dann auf beiden). Name, Ziel und Prämie lassen sich nach dem Veröffentlichen
+    nicht mehr ändern. Zusagen, ab wann Stufen gehen: → Entwurf.
 
 ## 18. Gelernt aus echten Fragen
 
@@ -449,6 +457,10 @@ sinngemäß.
 | Datum | Frage (sinngemäß) | Antwort steht in |
 | --- | --- | --- |
 | 17.12.2026 | Instagram-DM: „Kosten?“, „Wie vergebe ich Punkte?“, „Wie kann man einlösen?“ | FAQ 1, 44, 45 |
+| 17.12.2026 | Instagram-DM: 1 Punkt je 10 € Einkauf, 5 Punkte Kaffee / 10 Punkte Essen – geht das? | FAQ 47 |
 
 Quelle FAQ 44–46: `src/lib/help-text.ts` (Abschnitte counter, reward, vouchers), Stand main 17.12.2026
 (Commit f070373).
+Quelle FAQ 47: `src/lib/ui-text.ts` (pointsHint, programFixedHint), `src/lib/counter-text.ts` (units, maxUnits),
+`src/components/program-builder-fields.tsx` (points_per_unit, reward_cost, max_per_visit),
+`database/migrations/202611080001_core.sql` (eine Prämie je Programm beim Anlegen), Stand main Commit f070373.

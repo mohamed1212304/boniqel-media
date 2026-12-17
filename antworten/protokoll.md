@@ -23,7 +23,6 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
 
-2026-12-17 | Instagram | Punkte nach Einkaufsbetrag (z. B. 1 Punkt je 10 €)? Mehrere Prämienstufen auf einer Punktekarte? | Einheit legt der Laden fest (z. B. 10 € Einkauf), an der Theke Einheiten eintippen; je Programm eine Prämie, Stufen nur über getrennte Programme (geprüft: ui-text pointsHint, core.sql rewards) | 6b2417477396dfe15c20f321
 
 ## STOPP-Liste
 
