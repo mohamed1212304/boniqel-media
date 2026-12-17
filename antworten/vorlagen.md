@@ -96,9 +96,21 @@ nutzbar ist, das **nicht** in der Liste „Weitere Länder“ steht (wissen.md, 
 
 **EN (nur freie Antworten):** Thanks for asking 🙏 BONIQEL is currently available for businesses in Germany, Turkey, the EU and a few other countries such as Switzerland, Norway, Australia, Japan, Qatar and Kuwait, but not yet in your country. We've noted your interest and will let you know once it is.
 
-## K7 Kurzes Lob („👍“, „super“, „🔥“, „ممتاز“, „harika“)
+## K7 Kurzes Lob („super“, „wie geil“, „ممتاز“, „harika“)
 
-Keine Antwort und kein Like. Im Bericht aufführen; der Inhaber liked von Hand.
+Geändert am 17.12.2026 (Inhaber, Chat: kurzes Lob bekommt einen Dank). Nur für Kommentare unter eigenen
+Beiträgen/Anzeigen, nur für Lob ohne Frage und ohne weiteren Inhalt in DE, TR, AR oder EN, wörtlich, kein Like.
+Auch als einmalige Antwort auf Lob unter unserer eigenen Antwort (siehe `aufgaben/posteingang.md`, Abschnitt 2).
+Lob nur aus Emoji oder Zeichen („👍“, „🔥“): keine Antwort (Sprache nicht erkennbar). DMs: nicht K7, wie bisher
+nach `posteingang.md`.
+
+**DE:** Danke dir! 🙏
+
+**AR:** شكراً إلك! 🙏
+
+**TR:** Teşekkürler! 🙏
+
+**EN (nur freie Antworten):** Thanks a lot! 🙏
 
 ---
 
