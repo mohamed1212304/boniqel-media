@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 17.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 18.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -72,6 +72,15 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Cucina Incardona | https://www.instagram.com/cucina.incardona/ | Hilden (NRW) | Gastronomie | Restaurant und Bar, Walderstraße 286; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 17.12.2026 |
 | Barber Shop Walat | https://www.instagram.com/barber_shop_walat/ | Neuburg an der Donau (Bayern) | Barber | Geschäftskonto „Hair Salon“, Mo–Fr 9–19, Sa 9–16 Uhr, Termine über Planity, gefunden 17.12.2026 |
 | City Kebap Feldkirch | https://www.instagram.com/citykebapfeldkirch/ | Feldkirch (Österreich) | Imbiss | Kebap, Neustadt 18, täglich ab 9 Uhr, Fr–Sa bis 1 Uhr, gefunden 17.12.2026 |
+| ANOAH Plant based | https://www.instagram.com/anoah.plantbased/ | offen (vermutlich Zürich, Schweiz) | Gastronomie | Plant-based Fine Dining, Mi–So, Brunch Sa und So, gefunden 18.12.2026 |
+| BiBoB Eventgastronomie | https://www.instagram.com/bibob.eventgastronomie/ | offen (Website .de) | Gastronomie | hausgemachte Pizza, Burger, Steaks, Fingerfood und Cocktails, gefunden 18.12.2026 |
+| Junior's Food | https://www.instagram.com/juniorsfood58/ | offen | Imbiss | Steak-Döner, Falafel und Wings, 100 % halal, Geschäftskonto „Restaurant“, gefunden 18.12.2026 |
+| Sahling's Gasthaus | https://www.instagram.com/sahlingsgasthaus/ | offen (Website .de) | Gastronomie | griechisches Restaurant, Di Ruhetag, gefunden 18.12.2026 |
+| Mekan Restaurant & Event Catering | https://www.instagram.com/mekan_restaurant_munchen/ | München | Gastronomie | türkische und mediterrane Küche, Grill und Steinofen, Frühstücksbuffet, Reservierung über OpenTable, gefunden 18.12.2026 |
+| Trattoria Valentina | https://www.instagram.com/trattoria.valentina/ | Düsseldorf (NRW) | Gastronomie | italienische Küche, Münsterstraße 275, gefunden 18.12.2026 |
+| Getha Barberstudio | https://www.instagram.com/__getha/ | Luzern (Schweiz) | Barber | Baselstrasse 89, eigene Termin-App, gefunden 18.12.2026 |
+| Microblading-Studio Hamza & Monika | https://www.instagram.com/hamza_und_monika/ | offen | Kosmetik/Beauty | Microblading, Browlamination, Lashlifting, Skincare und Schulungen, gefunden 18.12.2026 |
+| Jumeya Lashes | https://www.instagram.com/jumeya_lashes/ | Hannover | Kosmetik | Wimpernverlängerung und Browdesign; kein Geschäftskonto, Profiltext zeigt das Studio, gefunden 18.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -113,3 +122,8 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Cafe Domino | https://www.instagram.com/cafedomino_/ | Eiscafé in Italien (Website .it), anderes Land (geprüft 17.12.2026) |
 | Break N Smash | https://www.instagram.com/breaknsmash/ | Frankfurt, Branche aus dem Profil nicht als Zielbranche erkennbar (geprüft 17.12.2026) |
 | Planetbowling | https://www.instagram.com/planet_bowling_kirchberg/ | Bowlingcenter (Schweiz), keine Zielbranche (geprüft 17.12.2026) |
+| A Shop | https://www.instagram.com/ashop_aliozbay/ | Einzelhandel (Recklinghausen, Gelsenkirchen), keine Zielbranche (geprüft 18.12.2026) |
+| stylewerk | https://www.instagram.com/stylewerkprint/ | Textildruck, keine Zielbranche (geprüft 18.12.2026) |
+| Daniels KFZ-Werkstatt | https://www.instagram.com/daniels_kfz_werkstatt/ | Autowerkstatt, keine Zielbranche (geprüft 18.12.2026) |
+| pizzeria_veramirano | https://www.instagram.com/pizzeria_veramirano/ | kein Geschäftskonto, kein Profiltext, Land nicht erkennbar (geprüft 18.12.2026) |
+| derpaellakoch | https://www.instagram.com/derpaellakoch/ | Privat-Catering, gleiche Gastro-Familie wie ANOAH Plant based (geprüft 18.12.2026) |
