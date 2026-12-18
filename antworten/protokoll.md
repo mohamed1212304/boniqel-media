@@ -30,6 +30,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Profil-Übernahme bestätigt (Bewertungsportal), kein Interessent | 1a289a1c9c1ef12d
 2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Eingang der Profil-Übernahme (Bewertungsportal), kein Interessent | 1a289a1f2ecef6fd
 2026-12-18 16:35 | Instagram | 1496965929205770 | DE | Entwurf | Enttäuscht über zwei Karten; Lösung mit einer Punktekarte (Punkte zählen weiter, 2× einlösen = 100 Punkte); Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MDAwMTY4MTExMjU0NDUyNjU0MzU4ODg1NTY0NDE2MAZDZD
+2026-12-18 16:45 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | Eine Punktekarte, Punkte zählen weiter, 2× einlösen = 100 Punkte (Bowl); Entwurf von 16:35, nach Freigabe im Chat gesendet | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MDAwMTY4MTExMjU0NDUyNjU0MzU4ODg1NTY0NDE2MAZDZD
 
 ## Lernvorschläge
 
