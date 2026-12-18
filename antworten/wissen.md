@@ -443,10 +443,11 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
     Einkauf gehen: Bei einer Punktekarte legst du selbst fest, was eine Einheit ist (z. B. „10 € Einkauf“ oder
     „1 Artikel“), wie viele Punkte es je Einheit gibt und höchstens je Einkauf. An der Theke tippst du die
     Einheiten des Einkaufs ein (30 € bei „10 € Einkauf“ = 3). Wichtig: „Höchstens je Einkauf“ hoch genug wählen.
-    Pro Punktekarte gibt es **eine** Prämie mit ihrem Punktepreis (z. B. 5 Punkte = 1 Kaffee). Mehrere Stufen auf
-    derselben Karte (5 Punkte Kaffee, 10 Punkte Essen) gehen derzeit nicht; möglich ist eine zweite Karte, die
-    getrennt zählt (das Team bucht dann auf beiden). Name, Ziel und Prämie lassen sich nach dem Veröffentlichen
-    nicht mehr ändern. Zusagen, ab wann Stufen gehen: → Entwurf.
+    Pro Punktekarte gibt es **eine** Prämie mit ihrem Punktepreis (z. B. 5 Punkte = 1 Kaffee). Eigene Stufen mit
+    getrennten Prämien gibt es nicht. Ist die höhere Stufe ein Vielfaches der ersten (5 Punkte Kaffee, 10 Punkte
+    Essen; 50/100), geht es trotzdem mit **einer** Karte: zuerst den Weg aus FAQ 48 anbieten, nicht „geht nicht“.
+    Sonst ist eine zweite Karte möglich, die getrennt zählt (das Team bucht dann auf beiden). Name, Ziel und Prämie
+    lassen sich nach dem Veröffentlichen nicht mehr ändern. Zusagen, ab wann Stufen gehen: → Entwurf.
 48. **Zwei Stufen mit nur einer Punktekarte (z. B. 50 Punkte Kaffee, 100 Punkte Bowl)?** Ja, so: Punkte zählen
     nach dem Prämienziel weiter, und beim Einlösen werden nur die Punkte der Prämie abgezogen. Punktekarte mit
     Prämie bei 50 Punkten, Prämientext z. B. „Kaffee oder Smoothie – oder bei 100 Punkten 1 Bowl“. Für die Bowl
