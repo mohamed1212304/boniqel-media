@@ -31,12 +31,12 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Eingang der Profil-Übernahme (Bewertungsportal), kein Interessent | 1a289a1f2ecef6fd
 2026-12-18 16:35 | Instagram | 1496965929205770 | DE | Entwurf | Enttäuscht über zwei Karten; Lösung mit einer Punktekarte (Punkte zählen weiter, 2× einlösen = 100 Punkte); Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MDAwMTY4MTExMjU0NDUyNjU0MzU4ODg1NTY0NDE2MAZDZD
 2026-12-18 16:45 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | Eine Punktekarte, Punkte zählen weiter, 2× einlösen = 100 Punkte (Bowl); Entwurf von 16:35, nach Freigabe im Chat gesendet | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MDAwMTY4MTExMjU0NDUyNjU0MzU4ODg1NTY0NDE2MAZDZD
+2026-12-18 17:45 | TikTok | +ZMU6I3RX1MYfrwhZgsqqbzatCI2EmomP07OA0ss3hrA+xfH7n2bnYKLUsopDJCs | DE | frei (manuell, Inhaber-OK) | Frage „übrige Termine verschwenden?“ (Lernvorschlag 17.12.): gesammelte Stempel will keiner verschenken, Papierkarte wird vergessen, im Handy sichtbar, Erinnerung mit Einwilligung; jetzt FAQ 49 | 7720592459294163751
 
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
 
-2026-12-17 | TikTok | Warum sollte man die übrigen Termine auf der Karte „verschwenden“? (Sinn unklar, vermutlich: was passiert mit Stempeln, wenn die Kundin nicht wiederkommt) | Antwort fehlt | 7720359670267872022
 
 
 ## STOPP-Liste

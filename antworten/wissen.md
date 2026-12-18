@@ -457,6 +457,13 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
     gleichzeitigem Einkauf und Einlösen: erst Punkte buchen, dann einlösen (nach dem Einlösen ist die Karte kurz
     für neue Punkte gesperrt, voreingestellt 60 Sekunden). Pro Einkauf höchstens so viele Punkte, wie die Prämie
     kostet (bei 50 Punkten und „2 € = 1 Punkt“: bis 100 € je Buchung).
+49. **„Warum sollte man die übrigen Stempel oder Termine auf der Karte verschwenden?“** (Einwand unter einem
+    Werbevideo: Mit Stempeln auf der Karte kommt die Kundin doch sowieso wieder.) Zustimmen und den Unterschied
+    nennen: Gesammelte Stempel will niemand verschenken, aber die Papierkarte wird oft vergessen oder liegt in der
+    Schublade. Im Handy sieht die Kundin jederzeit, wie viele Stempel noch fehlen, und das Geschäft kann sie mit
+    Kundenpost erinnern, nur mit ihrer Einwilligung (FAQ 25). Am 18.12.2026 so gesendet (Inhaber-OK im Chat):
+    „Genau, gesammelte Stempel will keiner verschenken 🙂 Nur liegt die Papierkarte oft vergessen in der Schublade.
+    Im Handy sieht sie, wie viele Termine noch fehlen, und das Studio kann sie mit ihrer Einwilligung erinnern.“
 
 ## 18. Gelernt aus echten Fragen
 
@@ -471,6 +478,7 @@ sinngemäß.
 | 17.12.2026 | Instagram-DM: „Kosten?“, „Wie vergebe ich Punkte?“, „Wie kann man einlösen?“ | FAQ 1, 44, 45 |
 | 17.12.2026 | Instagram-DM: 1 Punkt je 10 € Einkauf, 5 Punkte Kaffee / 10 Punkte Essen – geht das? | FAQ 47 |
 | 18.12.2026 | Instagram-DM: zwei Prämienstufen (50 Punkte Kaffee/Smoothie, 100 Punkte Bowl) mit einer Karte? | FAQ 48 (Inhaber-OK im Chat) |
+| 17.12.2026 | TikTok-Kommentar: „Warum sollte man die übrigen Termine auf der Karte verschwenden?“ | FAQ 49 (Inhaber-OK im Chat 18.12.) |
 
 Quelle FAQ 44–46: `src/lib/help-text.ts` (Abschnitte counter, reward, vouchers), Stand main 17.12.2026
 (Commit f070373).
