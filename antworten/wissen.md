@@ -3,7 +3,8 @@
 Stand: 11.12.2026 · Freigabe Inhaber: 11.12.2026 (Chat: „Ja du hast meine Freigabe mach dein bestens“)
 Geprüft gegen: Repo `boniqel`, Branch `main`, Stand 11.12.2026 (Commit 09d6d7da).
 Ergänzt 17.12.2026 (Inhaber, Chat: „Lerne auf solche Fragen und Antworten immer dein Wissen“): FAQ 44–47 und
-Abschnitt 18, geprüft gegen main Commit f070373.
+Abschnitt 18, geprüft gegen main Commit f070373. Ergänzt 18.12.2026 (Inhaber, Chat): FAQ 48, FAQ 45 präzisiert,
+geprüft gegen main Commit 6c978c2.
 Prüfer-KI (unabhängig): 11.12.2026 geprüft und korrigiert (Schnellbeitritt-Daten, Datenübermittlung, „Lange nicht
 da“, Papier-Vergleich, Kundenpost/Wallet je Geschäft, andere Sprachen → Entwurf, FAQ 41–43).
 
@@ -433,8 +434,9 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
     Vertippt? „Rückgängig“ geht 2 Minuten lang. (Ob ein Programm Stempel oder Punkte nutzt, legst du beim
     Anlegen fest.)
 45. **Wie lösen Kunden die Prämie ein?** Ist die Karte voll, zeigt sie „Prämie bereit“. Der Kunde zeigt seinen
-    Code an der Theke, du scannst ihn wie beim Stempeln und tippst auf „Prämie einlösen“. Danach beginnt die
-    Karte wieder bei 0. Auch hier geht „Rückgängig“ 2 Minuten lang.
+    Code an der Theke, du scannst ihn wie beim Stempeln und tippst auf „Prämie einlösen“. Dabei wird der Preis
+    der Prämie abgezogen (Stempelkarte: zurück auf 0; Punktekarte: übrige Punkte bleiben). Auch hier geht
+    „Rückgängig“ 2 Minuten lang.
 46. **Wie löse ich einen Gutschein ein?** Unter „Angebote & Gutscheine“ beim Gutschein „Jetzt einlösen“ tippen,
     die Karte des Kunden scannen, Berechtigung prüfen, bestätigen. Jeder Gutschein einmal je Kunde.
 47. **Punkte nach Einkaufsbetrag (z. B. 1 Punkt je 10 €)? Mehrere Prämien auf einer Karte?** Ja, Punkte nach
@@ -445,6 +447,15 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
     derselben Karte (5 Punkte Kaffee, 10 Punkte Essen) gehen derzeit nicht; möglich ist eine zweite Karte, die
     getrennt zählt (das Team bucht dann auf beiden). Name, Ziel und Prämie lassen sich nach dem Veröffentlichen
     nicht mehr ändern. Zusagen, ab wann Stufen gehen: → Entwurf.
+48. **Zwei Stufen mit nur einer Punktekarte (z. B. 50 Punkte Kaffee, 100 Punkte Bowl)?** Ja, so: Punkte zählen
+    nach dem Prämienziel weiter, und beim Einlösen werden nur die Punkte der Prämie abgezogen. Punktekarte mit
+    Prämie bei 50 Punkten, Prämientext z. B. „Kaffee oder Smoothie – oder bei 100 Punkten 1 Bowl“. Für die Bowl
+    sammelt der Gast weiter, und bei 100 Punkten wird zweimal eingelöst (der Gast zeigt dafür zweimal seinen Code,
+    jeder Code gilt nur einmal). Ab 50 Punkten zeigt die Karte „Prämie bereit“; der Gast sagt an der Theke, ob er
+    einlöst oder weitersammelt. Die Bowl-Regel muss im Prämientext stehen (danach nicht mehr änderbar). Bei
+    gleichzeitigem Einkauf und Einlösen: erst Punkte buchen, dann einlösen (nach dem Einlösen ist die Karte kurz
+    für neue Punkte gesperrt, voreingestellt 60 Sekunden). Pro Einkauf höchstens so viele Punkte, wie die Prämie
+    kostet (bei 50 Punkten und „2 € = 1 Punkt“: bis 100 € je Buchung).
 
 ## 18. Gelernt aus echten Fragen
 
@@ -458,9 +469,15 @@ sinngemäß.
 | --- | --- | --- |
 | 17.12.2026 | Instagram-DM: „Kosten?“, „Wie vergebe ich Punkte?“, „Wie kann man einlösen?“ | FAQ 1, 44, 45 |
 | 17.12.2026 | Instagram-DM: 1 Punkt je 10 € Einkauf, 5 Punkte Kaffee / 10 Punkte Essen – geht das? | FAQ 47 |
+| 18.12.2026 | Instagram-DM: zwei Prämienstufen (50 Punkte Kaffee/Smoothie, 100 Punkte Bowl) mit einer Karte? | FAQ 48 (Inhaber-OK im Chat) |
 
 Quelle FAQ 44–46: `src/lib/help-text.ts` (Abschnitte counter, reward, vouchers), Stand main 17.12.2026
 (Commit f070373).
 Quelle FAQ 47: `src/lib/ui-text.ts` (pointsHint, programFixedHint), `src/lib/counter-text.ts` (units, maxUnits),
 `src/components/program-builder-fields.tsx` (points_per_unit, reward_cost, max_per_visit),
 `database/migrations/202611080001_core.sql` (eine Prämie je Programm beim Anlegen), Stand main Commit f070373.
+Quelle FAQ 45 (Abzug) und 48: `database/migrations/202611080001_core.sql` (execute_command: reward.redeem zieht
+rr.cost ab, Sperrzeit nur bei Gutschrift, Saldo ohne Obergrenze), `database/migrations/202611230073_counter_flow.sql`
+(Theke: Einlösen zieht rw.cost ab; Code ungültig nach Saldoänderung), `database/migrations/202611240098_points_per_booking_cap.sql`
+(Einheiten × Punkte je Einheit ≤ Prämienpunkte), `src/lib/workspace-i18n.ts`, `src/lib/counter-text.ts`;
+Stand main Commit 6c978c2, Freigabe Inhaber 18.12.2026 (Chat).
