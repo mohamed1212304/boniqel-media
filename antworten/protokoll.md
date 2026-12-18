@@ -23,6 +23,8 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
 
+2026-12-17 | TikTok | Warum sollte man die übrigen Termine auf der Karte „verschwenden“? (Sinn unklar, vermutlich: was passiert mit Stempeln, wenn die Kundin nicht wiederkommt) | Antwort fehlt | 7720359670267872022
+
 
 ## STOPP-Liste
 
