@@ -21,6 +21,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-18 13:15 | TikTok | +ZMY9Y/vU1AdbrQjZhsEqQ9jzkE2dIvrj1V3quAAPZQUXXghn/n2KAvOjqy100lN | DE | D2-KARTE (Kosmetik-Seite) | KARTE unter Wimpern-Reel (Fassung 2), Beispielkarte + Test | 7720614904571888392
 2026-12-18 15:15 | Mail | – | DE | keine Antwort (Automail) | Automatische Bestätigungsmail eines Bewertungsportals zur Profilanfrage, kein Interessent | 1a289769993c5db3
 2026-12-18 15:25 | Instagram | 1496965929205770 | DE | Entwurf | Folgefragen: 2 € = 1 Punkt, zwei Prämienstufen (50/100 Punkte), Einlösen bei 50; Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE1OTkzNTUxNzUwNTM4NjY5MzU1Mjg2NjAyODY4MzI2NAZDZD
+2026-12-18 15:26 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | Zwei Stufen nur mit zwei getrennten Punktekarten (FAQ 47); Entwurf vom Agenten, vom Inhaber selbst gesendet | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE1OTkzNTUxNzUwNTM4NjY5MzU1Mjg2NjAyODY4MzI2NAZDZD
 
 ## Lernvorschläge
 
