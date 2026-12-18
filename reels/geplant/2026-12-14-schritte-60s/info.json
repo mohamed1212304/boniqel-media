@@ -8,5 +8,18 @@
   "netz": "instagram, facebook, tiktok",
   "geplant": "2026-12-14T18:30:00+01:00",
   "zernioPostId": "6b1b37d9f223d7efe2a5d079",
-  "geplant_ueber": "Zernio (umgezogen von Metricool am 11.12.2026)"
+  "geplant_ueber": "Zernio (umgezogen von Metricool am 11.12.2026)",
+  "nachgereicht": {
+    "auftrag": "Inhaber 18.12.2026 16:05: „ja“ (bisherige Reels zusätzlich auf YouTube und Pinterest)",
+    "youtube": {
+      "zernioPostId": "6b254c83e378b4486133a3c6",
+      "geplant": "2026-12-18T19:30 Europe/Berlin",
+      "hinweis": "KI-Kennzeichnung containsSyntheticMedia"
+    },
+    "pinterest": {
+      "zernioPostId": "6b254c9d2ef08792808a364a",
+      "geplant": "2026-12-18T19:35 Europe/Berlin",
+      "pinnwand": "Digitale Stempelkarte"
+    }
+  }
 }

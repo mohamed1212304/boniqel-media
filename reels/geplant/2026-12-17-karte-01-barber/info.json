@@ -37,5 +37,18 @@
   "zernioAutomationen": {
     "instagram": "6b242550ba87c270fa321c7b",
     "facebook": "6b24255e5e716c19c520d4d7"
+  },
+  "nachgereicht": {
+    "auftrag": "Inhaber 18.12.2026 16:05: „ja“ (bisherige Reels zusätzlich auf YouTube und Pinterest)",
+    "youtube": {
+      "zernioPostId": "6b254cef5718f0a15c85acaa",
+      "geplant": "2026-12-20T12:30 Europe/Berlin",
+      "hinweis": "KI-Kennzeichnung containsSyntheticMedia"
+    },
+    "pinterest": {
+      "zernioPostId": "6b254cf0fe4423dbe1005c40",
+      "geplant": "2026-12-20T12:35 Europe/Berlin",
+      "pinnwand": "Digitale Stempelkarte"
+    }
   }
 }
