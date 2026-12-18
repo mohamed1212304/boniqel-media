@@ -1,14 +1,14 @@
 # Anleitungen der geplanten Aufgaben
 
 Seit 10.12.2026 (Entscheidung des Inhabers: möglichst wenige geplante Aufgaben) gibt es drei geplante
-Aufgaben, die diese Anleitungen in fester Reihenfolge ausführen:
+Aufgaben, die diese Anleitungen in fester Reihenfolge ausführen. Am 18.12.2026 hat der Inhaber die später
+dazugekommenen Läufe „Warme Läden“ und „Partner-Kandidaten“ wieder zusammengeführt:
 
 | Geplante Aufgabe | Zeit (Europe/Berlin) | Führt aus |
 | --- | --- | --- |
-| BONIQEL Morgenlauf | täglich 08:23 | `posteingang.md`, `gesamtbericht.md`; Mo–Fr zusätzlich `tagesliste.md`; donnerstags zusätzlich `geld-check.md` |
+| BONIQEL Morgenlauf | täglich 07:41 (seit 18.12.2026, vorher 08:23) | Mo–Fr zuerst `warme-laeden.md`; jeden Tag `posteingang.md`, `gesamtbericht.md`; Mo–Fr zusätzlich `tagesliste.md`; donnerstags zusätzlich `geld-check.md` |
 | BONIQEL Posteingang | stündlich von 9 bis 22 Uhr (seit 11.12.2026; Einrichtung der Zeiten durch den Inhaber) | `posteingang.md` (BONIQEL-Agent) |
-| BONIQEL Wochenlauf | sonntags 18:34 | `social-wochenplan.md`, danach `wachstums-check.md` |
-| BONIQEL Warme Läden | Mo–Fr 07:41 (seit 15.12.2026, Auftrag des Inhabers) | `warme-laeden.md` (vor der Tagesliste des Morgenlaufs) |
+| BONIQEL Wochenlauf | sonntags 18:34 | `social-wochenplan.md`, danach `wachstums-check.md`; am ersten Sonntag im Monat zusätzlich `partner-kandidaten.md` |
 
 Regeln für alle Teile:
 - Jede Datei ist ein eigener Teil mit eigenen Grenzen. Grenzen eines Teils gelten nur für diesen Teil, aber die

@@ -1,4 +1,4 @@
-# Teil: Warme Läden aus Wettbewerber-Kommentaren (Mo–Fr, 07:41)
+# Teil: Warme Läden aus Wettbewerber-Kommentaren (Mo–Fr, erster Teil des Morgenlaufs um 07:41)
 
 Auftrag des Inhabers vom 15.12.2026: Jeden Werktag vor der Morgenliste neue Geschäftskonten finden, die öffentlich unter Beiträgen von Wettbewerbern mit Werbung kommentiert haben (meist „Karte“ oder „Treue“), und sie in akquise/warme-laeden.md eintragen. Die Tagesliste (aufgaben/tagesliste.md, Abschnitt 2a) setzt sie an den Anfang.
 
@@ -43,4 +43,4 @@ Passt ein Geschäftskonto mit Ladennamen nicht (andere Branche, anderes Land), t
 
 6) Commit auf main von boniqel-media mit der Nachricht „Warme Läden TT.MM.JJJJ: <n> neu“ und pushen. Gab es nichts Neues und keine Änderung an „Aktive Beiträge“ oder „Erfasst“, keinen Commit.
 
-7) Bericht: Deine Schlussantwort in dieser Sitzung ist eine Zeile auf Deutsch: „Warme Läden: <n> neu (<Namen>), <m> geprüft, Kosten ca. <x> $“. Eine Push-Nachricht nur bei Fehlern oder wenn Apify meldet, dass das Guthaben knapp oder aufgebraucht ist.
+7) Bericht: eine Zeile auf Deutsch, die der Morgenlauf an den Anfang seines Abschnitts „🏪 Läden heute“ setzt: „Warme Läden: <n> neu (<Namen>), <m> geprüft, Kosten ca. <x> $“, bei Fehlern oder knappem bzw. aufgebrauchtem Apify-Guthaben mit diesem Hinweis. Seit 18.12.2026 kein eigener Lauf und keine eigene Push-Nachricht mehr (Entscheidung des Inhabers: Warme Läden ist der erste Teil des Morgenlaufs).
