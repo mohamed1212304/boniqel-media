@@ -22,6 +22,13 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-18 15:15 | Mail | – | DE | keine Antwort (Automail) | Automatische Bestätigungsmail eines Bewertungsportals zur Profilanfrage, kein Interessent | 1a289769993c5db3
 2026-12-18 15:25 | Instagram | 1496965929205770 | DE | Entwurf | Folgefragen: 2 € = 1 Punkt, zwei Prämienstufen (50/100 Punkte), Einlösen bei 50; Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE1OTkzNTUxNzUwNTM4NjY5MzU1Mjg2NjAyODY4MzI2NAZDZD
 2026-12-18 15:26 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | Zwei Stufen nur mit zwei getrennten Punktekarten (FAQ 47); Entwurf vom Agenten, vom Inhaber selbst gesendet | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE1OTkzNTUxNzUwNTM4NjY5MzU1Mjg2NjAyODY4MzI2NAZDZD
+2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Willkommensmail eines Bewertungsportals, kein Interessent | 1a28991a70d658b1
+2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Bestätigungsmail eines Bewertungsportals, kein Interessent | 1a2898ba4c6b24ee
+2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Kontoaktivierung eines Bewertungsportals, kein Interessent | 1a28992db4544465
+2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Anmeldelink eines Bewertungsportals, kein Interessent | 1a2899b769d283bb
+2026-12-18 16:15 | Mail | – | DE | keine Antwort (Automail) | E-Mail-Bestätigung einer Social-Plattform, kein Interessent | 1a2899e37bb1c9ad
+2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Profil-Übernahme bestätigt (Bewertungsportal), kein Interessent | 1a289a1c9c1ef12d
+2026-12-18 16:15 | Mail | – | EN | keine Antwort (Automail) | Eingang der Profil-Übernahme (Bewertungsportal), kein Interessent | 1a289a1f2ecef6fd
 
 ## Lernvorschläge
 
