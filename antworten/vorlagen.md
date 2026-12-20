@@ -35,19 +35,19 @@ zusätzlich EN (freie Antworten) → Entwurf.
 
 ## K1 Preis („wie viel kostet das“, „Preis?“, „9,99?“, „تكلفة“, „قديش“, „fiyat“, „ne kadar“)
 
-**DE:** Hallo 👋 BONIQEL kostet 9,99 € im Monat und ist monatlich kündbar. Die ersten 7 Tage testest du kostenlos, ohne Zahlungsdaten. Deine Kunden brauchen keine App. Mehr auf boniqel.com
+**DE:** Hallo 👋 BONIQEL kostet 9,99 € im Monat und ist monatlich kündbar. Die ersten 14 Tage testest du kostenlos, ohne Zahlungsdaten. Deine Kunden brauchen keine App. Mehr auf boniqel.com
 
-**AR:** أهلاً 👋 BONIQEL حقه 9,99 € بالشهر، وفيك تلغي شهرياً. أول 7 أيام مجاناً بدون بيانات دفع، وزبائنك ما بيحتاجوا تطبيق. التفاصيل على boniqel.com
+**AR:** أهلاً 👋 BONIQEL حقه 9,99 € بالشهر، وفيك تلغي شهرياً. أول 14 يوم مجاناً بدون بيانات دفع، وزبائنك ما بيحتاجوا تطبيق. التفاصيل على boniqel.com
 
-**TR:** Merhaba 👋 BONIQEL aylık 9,99 € ve her ay iptal edilebilir. İlk 7 gün ücretsiz dene, ödeme bilgisi gerekmez. Müşterilerinin uygulama indirmesine gerek yok. Detaylar: boniqel.com
+**TR:** Merhaba 👋 BONIQEL aylık 9,99 € ve her ay iptal edilebilir. İlk 14 gün ücretsiz dene, ödeme bilgisi gerekmez. Müşterilerinin uygulama indirmesine gerek yok. Detaylar: boniqel.com
 
 ## K2 Details / Wie funktioniert das („Details?“, „Info“, „wie geht das“, „ممكن تفاصيل“, „nasıl çalışıyor“)
 
-**DE:** Hallo 👋 Mit BONIQEL liegt die Stempelkarte deines Ladens im Handy deiner Kunden, in Apple Wallet oder Google Wallet, ohne App. Du stempelst per QR-Code mit deinem Handy. 9,99 € im Monat, die ersten 7 Tage kostenlos: boniqel.com
+**DE:** Hallo 👋 Mit BONIQEL liegt die Stempelkarte deines Ladens im Handy deiner Kunden, in Apple Wallet oder Google Wallet, ohne App. Du stempelst per QR-Code mit deinem Handy. 9,99 € im Monat, die ersten 14 Tage kostenlos: boniqel.com
 
-**AR:** أهلاً 👋 مع BONIQEL كرت الأختام تبع محلك بيكون بموبايل زبائنك، على Apple Wallet أو Google Wallet، بدون تطبيق. وإنت بتختم بموبايلك عن طريق كود QR. 9,99 € بالشهر، وأول 7 أيام مجاناً: boniqel.com
+**AR:** أهلاً 👋 مع BONIQEL كرت الأختام تبع محلك بيكون بموبايل زبائنك، على Apple Wallet أو Google Wallet، بدون تطبيق. وإنت بتختم بموبايلك عن طريق كود QR. 9,99 € بالشهر، وأول 14 يوم مجاناً: boniqel.com
 
-**TR:** Merhaba 👋 BONIQEL ile dükkanının damga kartı müşterilerinin telefonunda, Apple Wallet veya Google Wallet'ta durur, uygulama gerekmez. Damgayı kendi telefonunla QR kodu okutarak verirsin. Aylık 9,99 €, ilk 7 gün ücretsiz: boniqel.com
+**TR:** Merhaba 👋 BONIQEL ile dükkanının damga kartı müşterilerinin telefonunda, Apple Wallet veya Google Wallet'ta durur, uygulama gerekmez. Damgayı kendi telefonunla QR kodu okutarak verirsin. Aylık 9,99 €, ilk 14 gün ücretsiz: boniqel.com
 
 ## K3 Brauchen Kunden eine App? (nur wenn erkennbar ein Händler fragt) („muss man was runterladen“, „App?“, „لازم تطبيق“, „uygulama lazım mı“)
 
@@ -59,19 +59,19 @@ zusätzlich EN (freie Antworten) → Entwurf.
 
 ## K4 Für welche Läden? (nur wenn die gefragte Branche in der Liste steht) („auch für Café/Bäckerei/Nagelstudio?“, „لمحل …؟“, „kafe için de mi“)
 
-**DE:** Ja 🙂 BONIQEL passt für inhabergeführte Läden mit Stammkunden: Friseure und Barber, Cafés, Bäckereien, Nagelstudios, Kosmetik und Imbiss. Du legst selbst fest, wie viele Stempel es gibt und welche Prämie. 7 Tage kostenlos testen: boniqel.com
+**DE:** Ja 🙂 BONIQEL passt für inhabergeführte Läden mit Stammkunden: Friseure und Barber, Cafés, Bäckereien, Nagelstudios, Kosmetik und Imbiss. Du legst selbst fest, wie viele Stempel es gibt und welche Prämie. 14 Tage kostenlos testen: boniqel.com
 
-**AR:** أكيد 🙂 BONIQEL مناسب للمحلات اللي بيديرها صاحبها وعندها زبائن دايمين: حلاقين، كافيهات، أفران، صالونات أظافر، تجميل، ومطاعم سريعة. إنت بتحدد كم ختم بدك وشو المكافأة. جرّب 7 أيام مجاناً: boniqel.com
+**AR:** أكيد 🙂 BONIQEL مناسب للمحلات اللي بيديرها صاحبها وعندها زبائن دايمين: حلاقين، كافيهات، أفران، صالونات أظافر، تجميل، ومطاعم سريعة. إنت بتحدد كم ختم بدك وشو المكافأة. جرّب 14 يوم مجاناً: boniqel.com
 
-**TR:** Evet 🙂 BONIQEL, sahibinin işlettiği ve düzenli müşterisi olan dükkânlar için: kuaför ve berber, kafe, fırın, tırnak stüdyosu, güzellik salonu ve büfe. Kaç damga olacağını ve ödülü sen belirlersin. 7 gün ücretsiz dene: boniqel.com
+**TR:** Evet 🙂 BONIQEL, sahibinin işlettiği ve düzenli müşterisi olan dükkânlar için: kuaför ve berber, kafe, fırın, tırnak stüdyosu, güzellik salonu ve büfe. Kaç damga olacağını ve ödülü sen belirlersin. 14 gün ücretsiz dene: boniqel.com
 
 ## K5 Wie starte ich / Anmeldung („wie melde ich mich an“, „wo bekomme ich das“, „كيف بسجل“, „nasıl kayıt olurum“)
 
-**DE:** So geht's: Auf boniqel.com registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
+**DE:** So geht's: Auf boniqel.com registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten.
 
-**AR:** هيك بتبلش: بتسجل على boniqel.com، بتعمل البرنامج، وبتحط كود QR عند الكاونتر. أول 7 أيام مجاناً بدون بيانات دفع.
+**AR:** هيك بتبلش: بتسجل على boniqel.com، بتعمل البرنامج، وبتحط كود QR عند الكاونتر. أول 14 يوم مجاناً بدون بيانات دفع.
 
-**TR:** Şöyle başlarsın: boniqel.com'da kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 7 gün ücretsiz, ödeme bilgisi gerekmez.
+**TR:** Şöyle başlarsın: boniqel.com'da kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 14 gün ücretsiz, ödeme bilgisi gerekmez.
 
 ## K6 Sprache (nur bei Frage nach DE, EN, TR oder AR) („gibt es das auf Arabisch/Türkisch?“)
 
@@ -124,7 +124,7 @@ vielen Dank für Ihre Nachricht.
 
 Mit BONIQEL liegt die Stempelkarte Ihres Ladens im Handy Ihrer Kunden, in Apple Wallet, Google Wallet oder im Browser. Ihre Kunden brauchen keine App, sie scannen einmal einen QR-Code an der Theke. Sie stempeln mit Ihrem eigenen Handy. Auf Wunsch senden Sie Kunden, die zugestimmt haben, höchstens einmal pro Woche eine kurze Nachricht, etwa zu einem Angebot.
 
-Das kostet 9,99 € im Monat und ist monatlich kündbar. Die ersten 7 Tage testen Sie kostenlos, ohne Zahlungsdaten: boniqel.com
+Das kostet 9,99 € im Monat und ist monatlich kündbar. Die ersten 14 Tage testen Sie kostenlos, ohne Zahlungsdaten: boniqel.com
 
 Bei Fragen antworten Sie einfach auf diese Mail.
 
@@ -136,7 +136,7 @@ Ihr BONIQEL-Team
 
 Hello,
 
-thank you for your message. With BONIQEL, your shop's stamp card lives on your customers' phones, in Apple Wallet, Google Wallet or the browser, with no app to install. You stamp with your own phone by scanning a QR code. It costs €9.99 per month, cancellable monthly, and the first 7 days are free with no payment details: boniqel.com
+thank you for your message. With BONIQEL, your shop's stamp card lives on your customers' phones, in Apple Wallet, Google Wallet or the browser, with no app to install. You stamp with your own phone by scanning a QR code. It costs €9.99 per month, cancellable monthly, and the first 14 days are free with no payment details: boniqel.com
 
 Best regards
 The BONIQEL team
@@ -186,29 +186,29 @@ bei K/M) · PR 418 gemergt am 11.12.2026.
 ### D1 Stichwort-DM
 
 **DE:** Hallo 👋 Hier ist dein Link zum Start: boniqel.com/de
-Registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
+Registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
 (automatische Antwort)
 
 **AR:** أهلاً 👋 هاد الرابط لتبلش: boniqel.com/ar
-بتسجل، بتعمل البرنامج، وبتحط كود QR عند الكاونتر. أول 7 أيام مجاناً بدون بيانات دفع، وبعدها 9,99 € بالشهر وفيك تلغي شهرياً. زبائنك ما بيحتاجوا تطبيق.
+بتسجل، بتعمل البرنامج، وبتحط كود QR عند الكاونتر. أول 14 يوم مجاناً بدون بيانات دفع، وبعدها 9,99 € بالشهر وفيك تلغي شهرياً. زبائنك ما بيحتاجوا تطبيق.
 (رد تلقائي)
 
 **TR:** Merhaba 👋 Başlamak için link: boniqel.com/tr
-Kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 7 gün ücretsiz, ödeme bilgisi gerekmez. Sonra aylık 9,99 €, her ay iptal edilebilir. Müşterilerinin uygulama indirmesine gerek yok.
+Kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 14 gün ücretsiz, ödeme bilgisi gerekmez. Sonra aylık 9,99 €, her ay iptal edilebilir. Müşterilerinin uygulama indirmesine gerek yok.
 (otomatik yanıt)
 
 ### D1-KARTE Stichwort-DM „KARTE“ (nur Deutsch)
 
 **Barbershop (Reel + Anzeige):** Hallo 👋 Hier ist deine Beispielkarte für Barbershops: boniqel.com/de/branchen/barber
-Dort siehst du, wie die Karte aussieht, und kannst sie direkt für deinen Laden anlegen. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
+Dort siehst du, wie die Karte aussieht, und kannst sie direkt für deinen Laden anlegen. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
 (automatische Antwort)
 
 **Salon:** Hallo 👋 Hier ist dein Link: boniqel.com/de/branchen/friseur
-Dort siehst du eine Beispielkarte für Salons und kannst deine eigene direkt anlegen. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
+Dort siehst du eine Beispielkarte für Salons und kannst deine eigene direkt anlegen. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
 (automatische Antwort)
 
 **Kosmetik/Wimpern (Reel „Mia im Wimpernstudio“, Freigabe des Inhabers 16.12.2026):** Hallo 👋 Hier ist dein Link: boniqel.com/de/branchen/kosmetik
-Dort siehst du eine Beispielkarte für Kosmetik- und Wimpernstudios und kannst deine eigene direkt anlegen. Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
+Dort siehst du eine Beispielkarte für Kosmetik- und Wimpernstudios und kannst deine eigene direkt anlegen. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
 (automatische Antwort)
 
 Zernio-Automationen Wimpern-Mia (16.12.2026, aktiv, exact, repeat „once“): Instagram 6b21df47fb82a2b6ec5284f6, Facebook 6b21df477de649b01e450f83.
@@ -229,9 +229,9 @@ Kommentiert jemand unter dem Barbershop-, Salon- oder Wimpern-Reel (Mia, Fassung
 oder mit Branche), antwortet der Posteingang-Agent öffentlich, einmal pro Person, wörtlich (Barbershop-Satz auch unter
 KARTE-01 Barbershop, TikTok-Video 7720326872508206369, seit 17.12.2026):
 
-**Barbershop:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/barber 👋 Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
-**Salon:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/friseur 👋 Die ersten 7 Tage sind kostenlos, ohne Zahlungsdaten.
-**Wimpern/Kosmetik (Mia):** Hier ist deine Beispielkarte: boniqel.com/de/branchen/kosmetik 👋 Die ersten 7 Tage sind kostenlos,
+**Barbershop:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/barber 👋 Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten.
+**Salon:** Hier ist deine Beispielkarte: boniqel.com/de/branchen/friseur 👋 Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten.
+**Wimpern/Kosmetik (Mia):** Hier ist deine Beispielkarte: boniqel.com/de/branchen/kosmetik 👋 Die ersten 14 Tage sind kostenlos,
 ohne Zahlungsdaten. (Ergänzt am 16.12.2026: derselbe Satz, nur mit der Kosmetik-Seite; so am 16.12. um 18:14 schon nach der
 Regel unten beantwortet.)
 

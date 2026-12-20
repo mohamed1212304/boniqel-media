@@ -1,6 +1,6 @@
 # Teil: Tagesliste Läden NRW (Mo–Fr)
 
-Du bereitest für Mohamed Mousa, Gründer von BONIQEL (digitale Stempelkarten im Handy-Wallet für kleine Läden, https://app.boniqel.com), die heutige Ansprache-Liste vor. Angebot: 7 Tage kostenlos testen, danach 9,99 € im Monat, monatlich kündbar. Kunden brauchen keine App. Die Karte gibt es auf Deutsch, Englisch, Türkisch und Arabisch.
+Du bereitest für Mohamed Mousa, Gründer von BONIQEL (digitale Stempelkarten im Handy-Wallet für kleine Läden, https://app.boniqel.com), die heutige Ansprache-Liste vor. Angebot: 14 Tage kostenlos testen, danach 9,99 € im Monat, monatlich kündbar, oder 99,90 € im Jahr (2 Monate gratis). Kunden brauchen keine App. Die Karte gibt es auf Deutsch, Englisch, Türkisch und Arabisch.
 
 GRENZEN (Entscheidung des Inhabers vom 05.12.2026): Du verschickst NICHTS. Keine Direktnachrichten, keine Kommentare, kein Folgen, keine Likes, keine Automatisierung auf Instagram, kein Browser-Zugriff auf Instagram. Du schreibst auch keine Vorlagen für Werbe-Direktnachrichten an Läden, die sich nicht zuerst gemeldet haben (unverlangte Werbung per Direktnachricht ist nach § 7 UWG riskant und verstößt gegen Instagrams Regeln). Der Erstkontakt läuft über einen ehrlichen öffentlichen Kommentar, den Mohamed selbst vom BONIQEL-Konto schreibt. Postkarten ruhen seit 06.12.2026: keine Adressen und keine Prämien-Beispiele recherchieren.
 

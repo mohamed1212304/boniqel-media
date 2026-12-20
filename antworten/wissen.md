@@ -134,7 +134,8 @@ Quelle: `src/lib/home-i18n.ts` (pricing.items, faq), `src/lib/trade-pages.ts` (B
 ### Deutschland
 
 - **9,99 € im Monat** inklusive 19 % Umsatzsteuer, für Unternehmen in Deutschland. Ein Tarif, alle Funktionen.
-- **7 Tage kostenlos testen.** Für die Testphase ist **kein Zahlungsmittel nötig** („Keine Zahlungsdaten nötig“).
+- **14 Tage kostenlos testen** (seit 20.12.2026; vorher 7 Tage, laufende Testphasen bleiben).
+- **Jahresabo** (seit 20.12.2026): 99,90 € im Jahr statt 12 × 9,99 € (zwei Monate gratis), 12 Monate Laufzeit, verlängert sich um 12 Monate, kündbar zum Ende der Laufzeit. Türkei 4.999,90 TL, außerhalb der EU 99,90 € ohne deutsche USt. Wählbar bei der Buchung; wer monatlich zahlt, wechselt unter „Abrechnung“ mit „Zum Jahresabo wechseln“ (der bezahlte Rest des Monats wird angerechnet). Zurück zu monatlich erst zum Ende des Jahres. Für die Testphase ist **kein Zahlungsmittel nötig** („Keine Zahlungsdaten nötig“).
   Die Testphase gibt es einmal je Händler und je E-Mail-Adresse; sie beginnt mit dem Anlegen des ersten
   Geschäfts. Weitere Geschäfte desselben Händlers starten ohne Testphase.
 - Die Testphase **endet automatisch** und geht **nicht** in ein Abo über. Ohne Buchung entstehen keine Kosten.
@@ -149,7 +150,7 @@ Quelle: `src/lib/home-i18n.ts` (pricing.items, faq), `src/lib/trade-pages.ts` (B
 ### Türkei
 
 - Für Läden in der Türkei: **499,99 TL im Monat**, ohne deutsche Umsatzsteuer, Zahlung **nur per Karte**,
-  ebenfalls 7 Tage kostenlos testen und monatlich kündbar (so auf boniqel.com/tr und bei der Registrierung).
+  ebenfalls 14 Tage kostenlos testen und monatlich kündbar (so auf boniqel.com/tr und bei der Registrierung).
 - Ob die bezahlte Buchung in der Türkei schon freigeschaltet ist, hängt an einer Einstellung, die im Repo nicht
   sichtbar ist. Fragen wie „Kann ich in der Türkei schon bezahlen/buchen?“: **nicht beantworten → Entwurf**.
 - Türkischsprachige Personen können in Deutschland oder in der Türkei sitzen: Preis nur nennen, wenn das Land
@@ -164,7 +165,7 @@ Quelle: `src/lib/home-i18n.ts` (pricing.items, faq), `src/lib/trade-pages.ts` (B
   Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Zypern), der **Schweiz**, **Liechtenstein**, **Norwegen**,
   **Island**, **Australien**, **Neuseeland**, **Japan**, **Singapur**, **Hongkong**, **Taiwan**, **Katar** und
   **Kuwait**. Das Land wählt der Laden bei der Registrierung („Weitere Länder“); die Rechnungsadresse muss in
-  diesem Land liegen. Auch dort 7 Tage kostenlos testen und monatlich kündbar.
+  diesem Land liegen. Auch dort 14 Tage kostenlos testen und monatlich kündbar.
 - **Preis in der EU (außer Deutschland):** wie in Deutschland 9,99 € im Monat inkl. 19 % deutscher USt; mit
   gültiger USt-IdNr. des eigenen Landes 8,39 € netto (Reverse Charge).
 - **Preis außerhalb der EU** (Schweiz, Liechtenstein, Norwegen, Island, Australien, Neuseeland, Japan, Singapur,
@@ -312,7 +313,7 @@ Quelle: `src/lib/merchant-voice.ts`, `.agents/product-marketing.md` (Proof Point
 | Stempelkarte | damga kartı | بطاقة أختام | stamp card |
 | Stempel | damga | ختم | stamp |
 | Prämie | ödül | مكافأة | reward |
-| 7 Tage kostenlos | 7 gün ücretsiz | 7 أيام مجانًا | 7 days free |
+| 14 Tage kostenlos | 14 gün ücretsiz | 14 يومًا مجانًا | 14 days free |
 | monatlich kündbar | her ay iptal edilebilir | يمكن الإلغاء شهريًا | cancel monthly |
 | ohne App | uygulamasız | بلا تطبيق | no app |
 | QR-Code scannen | QR kodu tara | امسح رمز QR | scan the QR code |
@@ -353,12 +354,12 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
 „→ Entwurf“ heißt: nicht automatisch senden, Entwurf für den Inhaber.
 
 1. **Was kostet das?** 9,99 € im Monat inkl. 19 % USt. für Läden in Deutschland, alle Funktionen drin. Die
-   ersten 7 Tage sind kostenlos, ohne Zahlungsdaten. Monatlich kündbar. (Andere Länder: Abschnitt 5.)
-2. **Was kostet es in der Türkei?** 499,99 TL im Monat, ohne deutsche USt., Zahlung nur per Karte, 7 Tage
+   ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Monatlich kündbar. (Andere Länder: Abschnitt 5.)
+2. **Was kostet es in der Türkei?** 499,99 TL im Monat, ohne deutsche USt., Zahlung nur per Karte, 14 Tage
    kostenlos testen. (Frage, ob die Buchung schon offen ist → Entwurf.)
 3. **Gibt es einen Rabatt / Jahrespreis?** → Entwurf.
 4. **Zu teuer.** Ehrlich bleiben, nicht drängen: Es ist ein Tarif mit allen Funktionen für 9,99 € im Monat,
-   monatlich kündbar, und die ersten 7 Tage kosten nichts; so lässt sich in Ruhe testen, ob es im Laden passt.
+   monatlich kündbar, und die ersten 14 Tage kosten nichts; so lässt sich in Ruhe testen, ob es im Laden passt.
    Keine Rechnung mit Umsatz versprechen.
 5. **Muss ich nach dem Test zahlen?** Nein. Die Testphase endet automatisch, ohne Buchung entstehen keine Kosten.
 6. **Brauche ich eine Kreditkarte für den Test?** Nein, für die Testphase sind keine Zahlungsdaten nötig.

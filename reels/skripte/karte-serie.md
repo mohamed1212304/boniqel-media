@@ -47,7 +47,7 @@ Reihenfolge = Tabellenreihenfolge. Je Lauf höchstens 3 Filme. Ein Lauf trägt h
 - Kein „KI-generiert“-Schild im Video; beim Posten als KI-generiert kennzeichnen (06.12.2026).
 - Eine Aufforderung: „Kommentiere KARTE!“ im Film, „Kommentiere KARTE, dann bekommst du eine Beispielkarte für …“
   in der Bildunterschrift. Kein Teilen-Aufruf, kein Link, höchstens 5 Hashtags. Endkarte ohne zweite Aufforderung:
-  „9,99 € im Monat“, „7 Tage kostenlos · monatlich kündbar“, „boniqel.com“; 1,2 s KARTE-Halt, dann 3,4 s Endkarte.
+  „9,99 € im Monat“, „14 Tage kostenlos · monatlich kündbar“, „boniqel.com“; 1,2 s KARTE-Halt, dann 3,4 s Endkarte.
 - Bilder nur selbst gezeichnet (SVG in `kulissen.py`/`figuren.py`, wie Barber und Salon). Keine Fotos, keine
   Bilder über ElevenLabs (Inhaber), keine fremden Marken. Neue Kulissen: ein Blickpunkt, Ladenschild mit dem
   Beispielnamen, passende Figur (Varianten in `figuren.py` ergänzen, z. B. Schürzenfarbe), „Beispiel“-Pille immer.

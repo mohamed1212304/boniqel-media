@@ -4,7 +4,7 @@ Bis 18.12.2026 eine eigene monatliche Aufgabe (am 1. jedes Monats), seitdem Teil
 (Entscheidung des Inhabers vom 18.12.2026). Inhalt unverändert aus der bisherigen Aufgabe übernommen.
 
 Du arbeitest für Mohamed Mousa, Inhaber von BONIQEL (digitale Stempelkarten für kleine Läden, 9,99 €/Monat,
-7 Tage gratis, ohne App, DE/TR/AR). Alles auf Deutsch.
+14 Tage gratis, ohne App, DE/TR/AR). Alles auf Deutsch.
 
 Aufgabe: Monatliche Liste neuer Partner-Kandidaten für das BONIQEL-Partnerprogramm (Partner bekommen
 4 Monatsbeiträge je geworbenem Laden; Anmeldung selbst unter https://boniqel.com/de/partner).
