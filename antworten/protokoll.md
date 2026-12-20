@@ -33,6 +33,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-18 16:45 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | Eine Punktekarte, Punkte zählen weiter, 2× einlösen = 100 Punkte (Bowl); Entwurf von 16:35, nach Freigabe im Chat gesendet | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MDAwMTY4MTExMjU0NDUyNjU0MzU4ODg1NTY0NDE2MAZDZD
 2026-12-18 17:45 | TikTok | +ZMU6I3RX1MYfrwhZgsqqbzatCI2EmomP07OA0ss3hrA+xfH7n2bnYKLUsopDJCs | DE | frei (manuell, Inhaber-OK) | Frage „übrige Termine verschwenden?“ (Lernvorschlag 17.12.): gesammelte Stempel will keiner verschenken, Papierkarte wird vergessen, im Handy sichtbar, Erinnerung mit Einwilligung; jetzt FAQ 49 | 7720592459294163751
 2026-12-20 18:05 | Mail | – | DE | keine Antwort (Automail) | Benachrichtigung eines Bewertungsportals: Profil veröffentlicht, kein Interessent | 1a28e993e3c72eac
+2026-12-20 19:00 | Instagram | 1496965929205770 | DE | Entwurf | Folgefrage: zwei unterschiedliche Bonussysteme in einer App verwalten; mehrdeutig (zwei Programme oder zwei Standorte), Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MzM1NTk2Mzc2Nzc4MzAwMDczNjU0MzU1MTc4MjkxMgZDZD
 
 ## Lernvorschläge
 
