@@ -54,6 +54,11 @@ Mails bleiben bei den Vorlagen (keine freien Antworten per Mail).
 - Alles andere: create_draft als Antwortentwurf (mit Signatur; Inhalt nur aus wissen.md) und im Bericht unter
   „Wartet auf dich“. Nie an Absender schreiben, die nicht selbst geschrieben haben. Keine Anhänge öffnen oder
   weiterleiten.
+- Antworten auf die AGB-Mitteilung „BONIQEL — Termine auf der Karte und Jahresabo: bitte kurz zustimmen“
+  (gesendet am 20.12.2026 an Asselner Barber Shop, Anstoß Kiosk und SPACE BARBERSHOP; Zustimmung nach § 15 AGB):
+  nie automatisch beantworten, kein Entwurf. In antworten/protokoll.md Datum, Geschäft und Wortlaut festhalten
+  („Ich stimme zu“ = ab 01.02.2027, „Ich stimme zu, ab sofort“ = sofort). Im Bericht unter „Wartet auf dich“
+  mit dem Wortlaut nennen, Fragen oder Ablehnung ebenso. Diese Threads nie löschen oder archivieren (Nachweis).
 
 ## 2. Kommentare unter eigenen Beiträgen und Anzeigen (Zernio; Instagram, Facebook, TikTok)
 
