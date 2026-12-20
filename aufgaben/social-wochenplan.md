@@ -18,7 +18,7 @@ ZIEL: Für die kommende Woche (Mo, Mi, Fr) höchstens 3 Beiträge: Mo Karussell,
 
 2. FAKTEN (nur diese; nichts erfinden)
 Maßgeblich ist .agents/product-marketing.md auf main; die folgende Liste ist deren Kurzfassung. Weicht die Datei ab, gilt die Datei – Abweichung im Bericht nennen.
-- Händler-Abo 9,99 €/Monat, 7 Tage kostenlos testen (keine Zahlungsdaten nötig), monatlich kündbar. Registrierung nur auf boniqel.com bzw. app.boniqel.com.
+- Händler-Abo 9,99 €/Monat, monatlich kündbar, oder 99,90 €/Jahr (Jahresabo, 2 Monate gratis, 12 Monate Laufzeit, verlängert sich um 12 Monate). 14 Tage kostenlos testen (keine Zahlungsdaten nötig; Release 126, Inhaber 18.12.2026). Registrierung nur auf boniqel.com bzw. app.boniqel.com.
 - Händler-Apps: „BONIQEL Händler“ (iPhone, App Store), „BONIQEL Merchant“ (Android, Google Play). Kunden brauchen keine App: Karte im Apple Wallet / Google Wallet oder im Browser.
 - Funktionen: digitale Stempelkarte, Prämien, Gutscheine, QR-Code scannen und stempeln, „Kundenpost“ (Angebot max. 1× pro Woche je Händler auf dem Sperrbildschirm, nur mit Einwilligung des Kunden; Empfängergruppen „Alle mit Einwilligung“, „Seit 14 Tagen nicht da“, „Seit 30 Tagen nicht da“, „Prämie bereit“; Versand nur zwischen 9 und 20 Uhr).
 - Zielbranchen: Friseure/Barber, Cafés, Bäckereien, Nagelstudios, Imbiss.
