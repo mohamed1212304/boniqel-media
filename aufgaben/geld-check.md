@@ -13,7 +13,7 @@ NUR LESEN UND VORSCHLAGEN: Du änderst nichts in Stripe, Railway oder der App, s
 - Testphasen, die in den nächsten 7 Tagen enden (trial_end).
 - Fehlgeschlagene Zahlungen und offene Rechnungen der letzten 14 Tage.
 - Monatlicher wiederkehrender Umsatz: Summe der aktiven, nicht gekündigten Abos; Veränderung gegenüber der Vorwoche, wenn ableitbar.
-- Die App hat zusätzlich eine eigene 7-Tage-Probezeit ohne Stripe-Buchung; die siehst du hier nicht. Sag das in einer Zeile, statt Zahlen dafür zu schätzen.
+- Die App hat zusätzlich eine eigene Probezeit ohne Stripe-Buchung (14 Tage für Anmeldungen seit 20.12.2026, vorher 7); die siehst du hier nicht. Sag das in einer Zeile, statt Zahlen dafür zu schätzen.
 - Fällt Stripe aus oder verlangt eine neue Anmeldung: Abschnitt mit „Stripe heute nicht abrufbar – bitte im Chat neu verbinden“ und diesen Teil beenden.
 
 3. VORSCHLÄGE (nach churn-prevention und emails)
