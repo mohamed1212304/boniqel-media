@@ -62,6 +62,11 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-21 20:00 | Instagram-Erwähnung | – | DE | Entwurf (nachgereicht) | Laden nennt Besuchsrhythmus seiner Stammkunden; Entwurf im Chat | 6b241928449cb73f17b7b8c2/18142099759637572/18085434005383404
 2026-12-21 20:00 | Instagram-Erwähnung | – | DE | Entwurf (nachgereicht) | Laden bestätigt, Bezug ohne unseren Kommentar unklar; Entwurf im Chat | 6b241b54618438089e9603b1/17960170116324577/18058816877738016
 2026-12-21 20:00 | Instagram-Erwähnung | – | DE | Entwurf (nachgereicht) | Laden nennt Qualität als Belohnung; Entwurf im Chat | 6b24dec2f0106d2fbff5edbb/18449349619178151/18112391626917083
+2026-12-21 20:03 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank + Stempelkarte im Handy, 14 Tage (Antwort 17873779623664558); Entwurf von 20:00, nach Freigabe im Chat gesendet | 6b21c5fbdd85b9a575feef75/18362340610175132/17849740464621095
+2026-12-21 20:03 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Nur Dank auf Absage, ohne Werbung (Antwort 18139692511673332); Entwurf von 20:00, nach Freigabe im Chat gesendet | 6b23d41a3f6a1bb9c0cd8222/17877058701640682/18079887968206070
+2026-12-21 20:03 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank + Stempel im Handy, Beispielkarte angeboten (Antwort 18121740674523106); Entwurf von 20:00, nach Freigabe im Chat gesendet | 6b241928449cb73f17b7b8c2/18142099759637572/18085434005383404
+2026-12-21 20:03 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank + Karte geht nicht verloren, 14 Tage (Antwort 18661168597049736); Entwurf von 20:00, nach Freigabe im Chat gesendet | 6b241b54618438089e9603b1/17960170116324577/18058816877738016
+2026-12-21 20:03 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Zustimmung + Stempelkarte im Handy, 14 Tage (Antwort 17880770277584805); Entwurf von 20:00, nach Freigabe im Chat gesendet | 6b24dec2f0106d2fbff5edbb/18449349619178151/18112391626917083
 
 ## Lernvorschläge
 
