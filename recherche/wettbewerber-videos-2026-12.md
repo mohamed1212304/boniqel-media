@@ -62,6 +62,6 @@ Das Mia-Video folgt im Aufbau dem Lash-Studio-Video von stammvorteil, und der Ei
 
 ### Drei BONIQEL-Versionen für die nächsten Videos
 
-1. Nagelstudio, Preis: „Eine Gel-Auffüllung bei dir kostet mehr als BONIQEL im ganzen Monat.“ Danach: Stempelkarte im Wallet, ohne App, 9,99 € im Monat, 7 Tage kostenlos testen.
+1. Nagelstudio, Preis: „Eine Gel-Auffüllung bei dir kostet mehr als BONIQEL im ganzen Monat.“ Danach: Stempelkarte im Wallet, ohne App, 9,99 € im Monat, 14 Tage kostenlos testen (seit 20.12.2026; vorher 7 Tage).
 2. Wimpern oder Kosmetik, Kundenpost: „Lücke im Kalender? Schreib deinen Stammkundinnen direkt auf den Sperrbildschirm.“ Danach: nur an Kundinnen mit Einwilligung, höchstens einmal pro Woche.
 3. Friseurin oder Kosmetik, Sprachen: „Deine Kundinnen sprechen Türkisch oder Arabisch? BONIQEL auch.“ Danach: BONIQEL gibt es auf Deutsch, Türkisch, Arabisch und Englisch.
