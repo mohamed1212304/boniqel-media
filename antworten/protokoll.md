@@ -50,6 +50,12 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-21 13:15 | Mail | – | DE | keine Antwort (Automail) | Zugang zum Profil eines Bewertungsportals aktivieren, kein Interessent | 1a29861825128b1b
 2026-12-21 13:15 | Instagram | 1496965929205770 | EN | Entwurf | Kurze Zusage zum Start („bin dabei“), konkretes Kaufinteresse; Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2NDU1NDg4MzQ0NTQ2NjQzNDgzNzMwNjM2MjgyMjY1NgZDZD
 2026-12-21 14:19 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | Antwort auf Zusage zum Start (Entwurf von 13:15): Willkommen, Hinweis auf „Händler werben Händler“ mit persönlichem Link; vom Inhaber selbst gesendet, ohne Marker | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2NDU1NDg4MzQ0NTQ2NjQzNDgzNzMwNjM2MjgyMjY1NgZDZD
+2026-12-21 19:58 | Instagram-Erwähnung | – | – | Entwurf (nicht lesbar) | Antwort eines Ladens unter fremdem Beitrag vom 18.12. 08:20, dem Inhaber im Chat gemeldet | 6b24dec2f0106d2fbff5edbb/18449349619178151/18112391626917083
+2026-12-21 19:58 | Instagram-Erwähnung | – | – | Entwurf (nicht lesbar) | Antwort eines Ladens unter fremdem Beitrag vom 17.12. 18:26, dem Inhaber im Chat gemeldet | 6b241b54618438089e9603b1/17960170116324577/18058816877738016
+2026-12-21 19:58 | Instagram-Erwähnung | – | – | Entwurf (nicht lesbar) | Antwort eines Ladens unter fremdem Beitrag vom 17.12. 18:17, dem Inhaber im Chat gemeldet | 6b241928449cb73f17b7b8c2/18142099759637572/18085434005383404
+2026-12-21 19:58 | Instagram-Erwähnung | – | – | Entwurf (nicht lesbar) | Antwort eines Ladens unter fremdem Beitrag vom 17.12. 13:22, dem Inhaber im Chat gemeldet | 6b23d41a3f6a1bb9c0cd8222/17877058701640682/18079887968206070
+2026-12-21 19:58 | Instagram-Erwähnung | – | – | Entwurf (nicht lesbar) | Antwort eines Ladens unter fremdem Beitrag vom 16.12. 20:52, dem Inhaber im Chat gemeldet | 6b22ebfcab1d37cdd4d28d7d/18428412103084077/18079887968206070
+2026-12-21 19:58 | Instagram-Erwähnung | – | – | Entwurf (nicht lesbar) | Antwort eines Ladens unter fremdem Beitrag vom 15.12. 23:58, dem Inhaber im Chat gemeldet | 6b21c5fbdd85b9a575feef75/18362340610175132/17849740464621095
 
 ## Lernvorschläge
 
