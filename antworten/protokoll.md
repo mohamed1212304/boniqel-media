@@ -49,10 +49,13 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-21 13:15 | Mail | – | DE | keine Antwort (Automail) | Zweite PIN zur E-Mail-Bestätigung eines Bewertungsportals, kein Interessent | 1a29860a7c4f4bf6
 2026-12-21 13:15 | Mail | – | DE | keine Antwort (Automail) | Zugang zum Profil eines Bewertungsportals aktivieren, kein Interessent | 1a29861825128b1b
 2026-12-21 13:15 | Instagram | 1496965929205770 | EN | Entwurf | Kurze Zusage zum Start („bin dabei“), konkretes Kaufinteresse; Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2NDU1NDg4MzQ0NTQ2NjQzNDgzNzMwNjM2MjgyMjY1NgZDZD
+2026-12-21 14:19 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | Antwort auf Zusage zum Start (Entwurf von 13:15): Willkommen, Hinweis auf „Händler werben Händler“ mit persönlichem Link; vom Inhaber selbst gesendet, ohne Marker | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2NDU1NDg4MzQ0NTQ2NjQzNDgzNzMwNjM2MjgyMjY1NgZDZD
 
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
+
+2026-12-21 | Instagram | Neuer Händler startet: Gibt es „Händler werben Händler“ schon (wissen.md Abschnitt 8 und FAQ 35 bisher → Entwurf)? | Inhaber nennt es als verfügbar: persönlicher Link im Händlerbereich unter „Händler werben Händler“; Geworbener bucht binnen 90 Tagen → erster regulärer Monat gratis (beim Jahresabo 9,99 € Rabatt auf die erste Jahresrechnung); Werbender 5 € Guthaben nach erster bezahlter Rechnung | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2NDU1NDg4MzQ0NTQ2NjQzNDgzNzMwNjM2MjgyMjY1NgZDZD
 
 
 
