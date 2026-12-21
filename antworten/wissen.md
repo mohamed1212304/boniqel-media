@@ -270,8 +270,13 @@ Quelle: `src/lib/partner-text.ts` (de, PARTNER_CONTACT), `docs/PARTNER_PROGRAM.m
 
 - boniqel.com leitet auf app.boniqel.com weiter; beide Schreibweisen sind richtig. In Kommentaren den Link
   ohne „https://“ schreiben. Keine Kurz-Links, keine fremden Links.
+- In Direktnachrichten (auch Entwürfe für den Inhaber) tragen Links auf Startseite, Registrierung, Branchenseiten,
+  Karte gestalten und Ratgeber eine Herkunftskennung: `app.boniqel.com/<pfad>?utm_source=instagram&utm_medium=dm`
+  (Facebook: `utm_source=facebook`; Stichwort-DMs zusätzlich `utm_campaign`, siehe `antworten/vorlagen.md`,
+  Abschnitt D). Hilfe-Seite und App-Store-Links ohne Kennung; Kommentare ohne Kennung (Inhaber 21.12.2026).
 
-Quelle: `src/lib/public-hosts.ts`, `src/lib/i18n.ts` (Sprachen de/en/tr/ar), `src/app/[locale]/` (sign-up,
+Quelle: `src/lib/signup-source.ts` und `src/components/site/referral-carry.tsx` (Kennung bis zur Registrierung),
+`src/lib/public-hosts.ts`, `src/lib/i18n.ts` (Sprachen de/en/tr/ar), `src/app/[locale]/` (sign-up,
 branchen, hilfe), `src/lib/trade-pages.ts` (slugs), `src/lib/app-stores.ts`, `antworten/vorlagen.md` (D1-Links).
 
 ## 11. Kontakt

@@ -173,6 +173,14 @@ bei K/M) · PR 418 gemergt am 11.12.2026.
   höchstens eine Antwort pro Thema und zwei insgesamt). Alles aus „NIE automatisch“ → Entwurf.
 - Hinweis auf Automatik (Inhaber 11.12.2026): Jede automatische DM endet mit einer eigenen Zeile „(automatische
   Antwort)“ / „(رد تلقائي)“ / „(otomatik yanıt)“ in der Sprache der DM; das gilt auch für K1–K6 als DM-Antwort.
+- **Herkunftskennung in DMs (Inhaber 21.12.2026, Chat):** Jeder BONIQEL-Link in einer DM, ob automatisch, frei oder
+  als Entwurf für den Inhaber, trägt eine Kennung, damit Anmeldungen aus DMs in der Verwaltung unter „Herkunft der
+  Anmeldungen“ als eigener Kanal erscheinen: `app.boniqel.com/<pfad>?utm_source=<instagram|facebook>&utm_medium=dm`,
+  bei Stichwort-DMs zusätzlich `&utm_campaign=<karte-barber|karte-salon|karte-kosmetik|test>`. Nennt ein K-Text in
+  einer DM „boniqel.com“, steht dort `app.boniqel.com/de?utm_source=<instagram|facebook>&utm_medium=dm` (AR `/ar`,
+  TR `/tr`); das ist die einzige erlaubte Abweichung vom Wortlaut. Die Kennung wirkt nur auf Seiten, die sie bis zur
+  Registrierung weitergeben: Startseite, Registrierung, Branchenseiten, Karte gestalten, Ratgeber. Hilfe-Seite und
+  App-Store-Links ohne Kennung. Kommentare (auch D0 und D2-KARTE) und Mails ohne Kennung.
 - Keine Platzhalter in den Texten (auch kein {{first_name}}); die Anrede bleibt „Hallo“ bzw. „أهلاً“ / „Merhaba“.
 - Keine Nachfass-Nachricht, keine DM an jemanden, der nicht zuerst geschrieben hat, keine Werbung in Antworten
   auf Support-Fragen. Wer „stopp“, „keine Nachrichten“ o. Ä. schreibt, bekommt nichts mehr; Bericht an den Inhaber.
@@ -185,29 +193,34 @@ bei K/M) · PR 418 gemergt am 11.12.2026.
 
 ### D1 Stichwort-DM
 
-**DE:** Hallo 👋 Hier ist dein Link zum Start: boniqel.com/de
+Auf Facebook steht in den Links `utm_source=facebook` statt `instagram` (Herkunftskennung, siehe Regeln).
+
+**DE:** Hallo 👋 Hier ist dein Link zum Start: app.boniqel.com/de?utm_source=instagram&utm_medium=dm&utm_campaign=test
 Registrieren, Programm anlegen, QR-Code an die Theke. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
 (automatische Antwort)
 
-**AR:** أهلاً 👋 هاد الرابط لتبلش: boniqel.com/ar
+**AR:** أهلاً 👋 هاد الرابط لتبلش: app.boniqel.com/ar?utm_source=instagram&utm_medium=dm&utm_campaign=test
 بتسجل، بتعمل البرنامج، وبتحط كود QR عند الكاونتر. أول 14 يوم مجاناً بدون بيانات دفع، وبعدها 9,99 € بالشهر وفيك تلغي شهرياً. زبائنك ما بيحتاجوا تطبيق.
 (رد تلقائي)
 
-**TR:** Merhaba 👋 Başlamak için link: boniqel.com/tr
+**TR:** Merhaba 👋 Başlamak için link: app.boniqel.com/tr?utm_source=instagram&utm_medium=dm&utm_campaign=test
 Kayıt ol, programını oluştur, QR kodu tezgâha koy. İlk 14 gün ücretsiz, ödeme bilgisi gerekmez. Sonra aylık 9,99 €, her ay iptal edilebilir. Müşterilerinin uygulama indirmesine gerek yok.
 (otomatik yanıt)
 
 ### D1-KARTE Stichwort-DM „KARTE“ (nur Deutsch)
 
-**Barbershop (Reel + Anzeige):** Hallo 👋 Hier ist deine Beispielkarte für Barbershops: boniqel.com/de/branchen/barber
+Auf Facebook steht in den Links `utm_source=facebook`. Alle zehn KARTE-Automationen in Zernio senden seit 21.12.2026
+diese Texte mit Kennung (Instagram `instagram`, Facebook `facebook`).
+
+**Barbershop (Reel + Anzeige):** Hallo 👋 Hier ist deine Beispielkarte für Barbershops: app.boniqel.com/de/branchen/barber?utm_source=instagram&utm_medium=dm&utm_campaign=karte-barber
 Dort siehst du, wie die Karte aussieht, und kannst sie direkt für deinen Laden anlegen. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kunden brauchen keine App.
 (automatische Antwort)
 
-**Salon:** Hallo 👋 Hier ist dein Link: boniqel.com/de/branchen/friseur
+**Salon:** Hallo 👋 Hier ist dein Link: app.boniqel.com/de/branchen/friseur?utm_source=instagram&utm_medium=dm&utm_campaign=karte-salon
 Dort siehst du eine Beispielkarte für Salons und kannst deine eigene direkt anlegen. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
 (automatische Antwort)
 
-**Kosmetik/Wimpern (Reel „Mia im Wimpernstudio“, Freigabe des Inhabers 16.12.2026):** Hallo 👋 Hier ist dein Link: boniqel.com/de/branchen/kosmetik
+**Kosmetik/Wimpern (Reel „Mia im Wimpernstudio“, Freigabe des Inhabers 16.12.2026):** Hallo 👋 Hier ist dein Link: app.boniqel.com/de/branchen/kosmetik?utm_source=instagram&utm_medium=dm&utm_campaign=karte-kosmetik
 Dort siehst du eine Beispielkarte für Kosmetik- und Wimpernstudios und kannst deine eigene direkt anlegen. Die ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Danach 9,99 € im Monat, monatlich kündbar. Deine Kundinnen brauchen keine App.
 (automatische Antwort)
 
