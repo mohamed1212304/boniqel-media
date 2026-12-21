@@ -141,7 +141,8 @@ sobald der Text lesbar ist.
   - type „media“ (ein Laden nennt @boniqel in einem eigenen Beitrag): nur melden, ohne Entwurf.
 - Nachreichen: Pro Lauf höchstens ein Probeabruf mit getAccountMention für die neueste Erwähnung, die im
   Protokoll als „Entwurf (nicht lesbar)“ steht und höchstens 14 Tage alt ist. Gelingt er, für alle solchen
-  Erwähnungen der letzten 14 Tage je einmal den Entwurf nachreichen (Protokoll „Entwurf (nachgereicht)“, dieselbe
+  Erwähnungen der letzten 14 Tage, zu deren ID noch keine spätere Zeile im Protokoll steht, je einmal den Entwurf
+  nachreichen (Protokoll „Entwurf (nachgereicht)“, dieselbe
   ID). Danach nicht mehr.
 - Im Bericht höchstens 5 Zeilen dazu, den Rest als Zahl.
 - Nie selbst antworten: kein createMentionReply, keine DM, kein Like. Die Antwort schickt der Inhaber in der
