@@ -122,7 +122,7 @@ Registrierung).
   - Kundenpost wird je Geschäft freigeschaltet (Einstellung nicht im Repo sichtbar). „Warum kann ich keine
     Kundenpost senden?“ oder Zusagen, ab wann es geht: **nicht beantworten → Entwurf**.
 - Nicht vorhanden bzw. nicht zusagen: Kassensystem-Anbindung, NFC-Stempeln, Standort-Hinweise („Nähe-Push“),
-  eigener Jahrespreis, Rabatte → Fragen danach: **nicht beantworten → Entwurf**.
+  Rabatte oder Sonderpreise → Fragen danach: **nicht beantworten → Entwurf**. (Das Jahresabo gibt es: Abschnitt 5.)
 
 Quelle: `src/lib/home-i18n.ts` (pricing.items, faq), `src/lib/trade-pages.ts` (Bäckerei/Friseur-FAQ),
 `src/lib/help-text.ts` (design), `src/lib/voucher-text.ts` (de), `src/lib/customer-post-text.ts` (de),
@@ -181,7 +181,7 @@ Quelle: `src/lib/home-i18n.ts` (pricing.items, faq), `src/lib/trade-pages.ts` (B
 
 - Alles darüber hinaus zu anderen Ländern (Preis in anderer Währung, Steuer im eigenen Land, OSS, Schwellen,
   „wann kommt mein Land“, Vertrieb oder Partnerschaft im Ausland), Umsatzsteuerfragen über die Sätze oben hinaus,
-  Rabatte, Jahrespreis, Rechnungskorrekturen, Erstattungen: **nicht beantworten → Entwurf**.
+  Rabatte, Sonderpreise, Rechnungskorrekturen, Erstattungen: **nicht beantworten → Entwurf**.
 - Weitere Nutzungsgrenzen (Buchungen je Monat) werden vor der Bestellung angezeigt; keine Zahl nennen.
 
 Quelle: `src/lib/pricing.ts` (standardPriceMinor 999, turkeyPriceMinor 49999), `src/lib/home-i18n.ts`
@@ -222,7 +222,7 @@ Quelle: `src/lib/home-i18n.ts` (trust), `ops/legal/legal-documents.v1.9.approved
 ## 8. Händler werben Händler
 
 - Vorgesehen laut App-Texten: Ein Händler mit bezahltem Abo gibt seinen Code oder Link weiter. Der neue
-  Unternehmer bekommt zusätzlich zur 7-tägigen Testphase den ersten regulären Abomonat kostenlos, wenn er
+  Unternehmer bekommt zusätzlich zur regulären Testphase (derzeit 14 Tage) den ersten regulären Abomonat kostenlos, wenn er
   innerhalb von 90 Tagen nach der Registrierung bucht. Der werbende Händler bekommt 5,00 € Guthaben auf sein Abo,
   sobald der Geworbene seine erste reguläre Monatsrechnung bezahlt hat (Freigabe nach 14 Tagen); keine
   Auszahlung. Den Gratismonat gibt es nur mit dem Code eines Händlers, nicht mit einem Partnercode.
@@ -353,19 +353,23 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
 
 „→ Entwurf“ heißt: nicht automatisch senden, Entwurf für den Inhaber.
 
-1. **Was kostet das?** 9,99 € im Monat inkl. 19 % USt. für Läden in Deutschland, alle Funktionen drin. Die
-   ersten 14 Tage sind kostenlos, ohne Zahlungsdaten. Monatlich kündbar. (Andere Länder: Abschnitt 5.)
+1. **Was kostet das?** 9,99 € im Monat inkl. 19 % USt. für Läden in Deutschland, alle Funktionen drin,
+   monatlich kündbar; oder 99,90 € im Jahr (zwei Monate gratis, 12 Monate Laufzeit). Die ersten 14 Tage sind
+   kostenlos, ohne Zahlungsdaten. (Andere Länder: Abschnitt 5.)
 2. **Was kostet es in der Türkei?** 499,99 TL im Monat, ohne deutsche USt., Zahlung nur per Karte, 14 Tage
    kostenlos testen. (Frage, ob die Buchung schon offen ist → Entwurf.)
-3. **Gibt es einen Rabatt / Jahrespreis?** → Entwurf.
+3. **Gibt es einen Jahrespreis oder Rabatt?** Ja, das Jahresabo: 99,90 € im Jahr statt 12 × 9,99 € (zwei Monate
+   gratis), 12 Monate Laufzeit, verlängert sich um 12 Monate, kündbar zum Ende der Laufzeit. Wählbar bei der
+   Buchung; wer schon monatlich zahlt, wechselt unter „Abo & Abrechnung“ mit „Zum Jahresabo wechseln“. Andere
+   Rabatte oder Sonderpreise → Entwurf. (Inhaber-OK im Chat 21.12.2026.)
 4. **Zu teuer.** Ehrlich bleiben, nicht drängen: Es ist ein Tarif mit allen Funktionen für 9,99 € im Monat,
    monatlich kündbar, und die ersten 14 Tage kosten nichts; so lässt sich in Ruhe testen, ob es im Laden passt.
    Keine Rechnung mit Umsatz versprechen.
 5. **Muss ich nach dem Test zahlen?** Nein. Die Testphase endet automatisch, ohne Buchung entstehen keine Kosten.
 6. **Brauche ich eine Kreditkarte für den Test?** Nein, für die Testphase sind keine Zahlungsdaten nötig.
-7. **Kann ich kündigen?** Ja, monatlich, ohne Mindestlaufzeit, zum Ende des laufenden Abrechnungszeitraums: im
-   Kundenportal unter „Abo & Abrechnung“ oder per E-Mail an info@boniqel.com. (Konkreter Kündigungswunsch,
-   Erstattung, Rechnung → Entwurf.)
+7. **Kann ich kündigen?** Ja. Das Monatsabo monatlich, ohne Mindestlaufzeit, zum Ende des laufenden
+   Abrechnungszeitraums; das Jahresabo zum Ende seiner 12 Monate. Im Kundenportal unter „Abo & Abrechnung“ oder
+   per E-Mail an info@boniqel.com. (Konkreter Kündigungswunsch, Erstattung, Rechnung → Entwurf.)
 8. **Wie bezahle ich?** Über Stripe mit den bei der Bestellung angebotenen Zahlungsarten (Kreditkarte,
    gegebenenfalls SEPA-Lastschrift); in der Türkei nur Karte.
 9. **Brauchen meine Kunden eine App?** Nein. Kunden scannen den QR-Code; die Karte läuft im Browser und kann in
@@ -465,6 +469,10 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
     Kundenpost erinnern, nur mit ihrer Einwilligung (FAQ 25). Am 18.12.2026 so gesendet (Inhaber-OK im Chat):
     „Genau, gesammelte Stempel will keiner verschenken 🙂 Nur liegt die Papierkarte oft vergessen in der Schublade.
     Im Handy sieht sie, wie viele Termine noch fehlen, und das Studio kann sie mit ihrer Einwilligung erinnern.“
+50. **Ein Standort, zwei Programme: Wie starte und buche ich?** Auf boniqel.com registrieren (14 Tage kostenlos,
+    ohne Zahlungsdaten), in der Händler-App anmelden, beide Programme anlegen und testen. Gebucht wird einmal für
+    den Standort unter „Abo & Abrechnung“: 9,99 € im Monat, monatlich kündbar, oder 99,90 € im Jahr (zwei Monate
+    gratis). Beide Programme laufen über dieses eine Abo. (Antwort des Inhabers 20.12.2026, aufgenommen 21.12.)
 
 ## 18. Gelernt aus echten Fragen
 
@@ -480,9 +488,15 @@ sinngemäß.
 | 17.12.2026 | Instagram-DM: 1 Punkt je 10 € Einkauf, 5 Punkte Kaffee / 10 Punkte Essen – geht das? | FAQ 47 |
 | 18.12.2026 | Instagram-DM: zwei Prämienstufen (50 Punkte Kaffee/Smoothie, 100 Punkte Bowl) mit einer Karte? | FAQ 48 (Inhaber-OK im Chat) |
 | 17.12.2026 | TikTok-Kommentar: „Warum sollte man die übrigen Termine auf der Karte verschwenden?“ | FAQ 49 (Inhaber-OK im Chat 18.12.) |
+| 20.12.2026 | Instagram-DM: Ein Standort, zwei Programme – wie starten und buchen? (Jahrespreis) | FAQ 50, 1, 3, 7 (Inhaber-OK im Chat 21.12.) |
 
 Quelle FAQ 44–46: `src/lib/help-text.ts` (Abschnitte counter, reward, vouchers), Stand main 17.12.2026
 (Commit f070373).
+
+Quelle FAQ 1, 3, 7, 50: `src/lib/pricing.ts` (`trialDays` 14, `standardYearlyPriceMinor` 9990),
+`src/lib/yearly-plan-text.ts` (Laufzeit, Verlängerung, „Zum Jahresabo wechseln“), `src/lib/guide-pages.ts`
+(mehrere Programme, ein Preis je Standort), `src/lib/help-text.ts` („Abo & Abrechnung“), Stand main 21.12.2026
+(Commit 4b139a66).
 Quelle FAQ 47: `src/lib/ui-text.ts` (pointsHint, programFixedHint), `src/lib/counter-text.ts` (units, maxUnits),
 `src/components/program-builder-fields.tsx` (points_per_unit, reward_cost, max_per_visit),
 `database/migrations/202611080001_core.sql` (eine Prämie je Programm beim Anlegen), Stand main Commit f070373.
