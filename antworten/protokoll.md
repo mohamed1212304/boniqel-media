@@ -45,6 +45,10 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-21 07:45 | Mail | – | DE | keine Antwort (Newsletter) | Werbemail eines Bewertungsportals, kein Interessent | 1a296f91c55110fc
 2026-12-21 09:15 | Mail | – | DE | keine Antwort (Portal-Antwort) | Antwort des Software-Verzeichnisses auf die Korrekturbitte vom 21.12. 02:26: Profiltext selbst über „Profil beanspruchen“ anpassen; Thread im Protokoll, kein Interessent | 1a296353cd8e4d33
 2026-12-21 10:15 | Mail | – | EN | keine Antwort (Newsletter) | Feedback-Umfrage mit Gutschrift-Angebot eines Software-Dienstleisters, kein Interessent | 1a297c6c9b14c123
+2026-12-21 13:15 | Mail | – | DE | keine Antwort (Automail) | PIN zur E-Mail-Bestätigung eines Bewertungsportals, kein Interessent | 1a2985b531c3fc81
+2026-12-21 13:15 | Mail | – | DE | keine Antwort (Automail) | Zweite PIN zur E-Mail-Bestätigung eines Bewertungsportals, kein Interessent | 1a29860a7c4f4bf6
+2026-12-21 13:15 | Mail | – | DE | keine Antwort (Automail) | Zugang zum Profil eines Bewertungsportals aktivieren, kein Interessent | 1a29861825128b1b
+2026-12-21 13:15 | Instagram | 1496965929205770 | EN | Entwurf | Kurze Zusage zum Start („bin dabei“), konkretes Kaufinteresse; Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2NDU1NDg4MzQ0NTQ2NjQzNDgzNzMwNjM2MjgyMjY1NgZDZD
 
 ## Lernvorschläge
 
