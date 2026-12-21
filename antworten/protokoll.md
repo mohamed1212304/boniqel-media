@@ -55,7 +55,6 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
 
-2026-12-21 | Instagram | Neuer Händler startet: Gibt es „Händler werben Händler“ schon (wissen.md Abschnitt 8 und FAQ 35 bisher → Entwurf)? | Inhaber nennt es als verfügbar: persönlicher Link im Händlerbereich unter „Händler werben Händler“; Geworbener bucht binnen 90 Tagen → erster regulärer Monat gratis (beim Jahresabo 9,99 € Rabatt auf die erste Jahresrechnung); Werbender 5 € Guthaben nach erster bezahlter Rechnung | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2NDU1NDg4MzQ0NTQ2NjQzNDgzNzMwNjM2MjgyMjY1NgZDZD
 
 
 

@@ -221,16 +221,24 @@ Quelle: `src/lib/home-i18n.ts` (trust), `ops/legal/legal-documents.v1.9.approved
 
 ## 8. Händler werben Händler
 
-- Vorgesehen laut App-Texten: Ein Händler mit bezahltem Abo gibt seinen Code oder Link weiter. Der neue
-  Unternehmer bekommt zusätzlich zur regulären Testphase (derzeit 14 Tage) den ersten regulären Abomonat kostenlos, wenn er
-  innerhalb von 90 Tagen nach der Registrierung bucht. Der werbende Händler bekommt 5,00 € Guthaben auf sein Abo,
-  sobald der Geworbene seine erste reguläre Monatsrechnung bezahlt hat (Freigabe nach 14 Tagen); keine
-  Auszahlung. Den Gratismonat gibt es nur mit dem Code eines Händlers, nicht mit einem Partnercode.
-- Ob das Programm in Produktion eingeschaltet ist, steht nicht im Repo (Schalter `REFERRAL_PROGRAM_ENABLED`).
-  Deshalb: **nicht beantworten → Entwurf** (die Angaben oben sind nur für den Entwurf des Inhabers).
+- In Produktion eingeschaltet (Inhaber bestätigt im Chat am 21.12.2026).
+- Jeder Händler findet im Händlerbereich unter „Händler werben Händler“ seinen persönlichen Code und Link. Beides
+  wird freigeschaltet, sobald er ein Abo abgeschlossen hat, auch schon in der Testphase.
+- Der neue Unternehmer registriert sich über den Link oder gibt den Code bei der Registrierung ein; nachtragen oder
+  ändern geht danach nicht. Bucht er innerhalb von 90 Tagen nach der Registrierung, ist zusätzlich zur Testphase
+  (derzeit 14 Tage) sein erster regulärer Abomonat kostenlos. Bucht er das Jahresabo, gibt es stattdessen 9,99 €
+  Rabatt auf die erste Jahresrechnung.
+- Der werbende Händler bekommt 5,00 € Guthaben auf sein Abo, sobald der Geworbene seine erste reguläre Rechnung
+  über 0 € bezahlt hat (Testphase und Gratismonat zählen nicht). Freigabe nach 14 Tagen, wenn der Werbende selbst
+  schon eine Abo-Rechnung bezahlt hat; keine Auszahlung.
+- Den Gratismonat gibt es nur mit dem Code eines Händlers, nicht mit einem Partnercode.
+- Fragen zum genauen Wortlaut der Empfehlungsbedingungen (Fassung, Obergrenzen, Rücknahme einer Prämie):
+  **nicht beantworten → Entwurf**.
 
-Quelle: `src/lib/referral-text.ts` (de, Zeilen um 117–216), `src/lib/referral-config.ts`,
-`docs/REFERRAL_TERMS_OVERVIEW.md`.
+Quelle: `src/lib/referral-text.ts` (de, Zeilen 119–206: Freischaltung mit Abo auch in der Testphase, 90 Tage,
+Gratismonat, 9,99 € beim Jahresabo, 5,00 €, Partnercode ohne Gratismonat), `src/lib/referral-config.ts`
+(`STRIPE_COUPON_REFERRAL_YEARLY`, Inhaberentscheidung 18.12.2026), `ops/referral/referral-terms-r1.2.de.txt` § 4
+(gilt ab 22.01.2027), Stand main Commit 4b139a66.
 
 ## 9. Partnerprogramm (Vertriebspartner)
 
@@ -421,7 +429,11 @@ Quelle: `.agents/product-marketing.md` (Brand Voice, Customer Language, Grenzen)
 33. **Wo melde ich mich an?** Auf boniqel.com (Registrierung: boniqel.com/de/sign-up bzw. /tr, /ar, /en).
     In den Händler-Apps kann man sich nur anmelden, nicht registrieren.
 34. **Kosten für meine Kunden?** Keine, die Teilnahme ist für Kunden kostenlos.
-35. **Gibt es Händler werben Händler / Empfehlungsrabatt?** → Entwurf.
+35. **Gibt es Händler werben Händler / Empfehlungsrabatt?** Ja. Wer ein Abo hat (auch in der Testphase), findet
+    im Händlerbereich unter „Händler werben Händler“ seinen persönlichen Link und Code. Bucht der neue Laden
+    innerhalb von 90 Tagen nach der Registrierung, ist sein erster regulärer Monat nach der Testphase gratis, beim
+    Jahresabo gibt es 9,99 € Rabatt auf die erste Jahresrechnung. Der Werber bekommt 5,00 € Guthaben auf sein Abo,
+    sobald der neue Laden seine erste reguläre Rechnung bezahlt hat. Mehr: Abschnitt 8.
 36. **Wie werde ich Partner / Vertriebspartner?** → Entwurf (Infos für den Entwurf: Abschnitt 9).
 37. **Ist BONIQEL besser als [Anbieter]?** → Entwurf.
 38. **Funktioniert es mit meiner Kasse?** → Entwurf.
@@ -489,6 +501,7 @@ sinngemäß.
 | 18.12.2026 | Instagram-DM: zwei Prämienstufen (50 Punkte Kaffee/Smoothie, 100 Punkte Bowl) mit einer Karte? | FAQ 48 (Inhaber-OK im Chat) |
 | 17.12.2026 | TikTok-Kommentar: „Warum sollte man die übrigen Termine auf der Karte verschwenden?“ | FAQ 49 (Inhaber-OK im Chat 18.12.) |
 | 20.12.2026 | Instagram-DM: Ein Standort, zwei Programme – wie starten und buchen? (Jahrespreis) | FAQ 50, 1, 3, 7 (Inhaber-OK im Chat 21.12.) |
+| 21.12.2026 | Instagram-DM: Ein neuer Händler fragt, ob es „Händler werben Händler“ schon gibt | FAQ 35, Abschnitt 8 (Inhaber-OK im Chat 21.12.) |
 
 Quelle FAQ 44–46: `src/lib/help-text.ts` (Abschnitte counter, reward, vouchers), Stand main 17.12.2026
 (Commit f070373).
@@ -497,6 +510,8 @@ Quelle FAQ 1, 3, 7, 50: `src/lib/pricing.ts` (`trialDays` 14, `standardYearlyPri
 `src/lib/yearly-plan-text.ts` (Laufzeit, Verlängerung, „Zum Jahresabo wechseln“), `src/lib/guide-pages.ts`
 (mehrere Programme, ein Preis je Standort), `src/lib/help-text.ts` („Abo & Abrechnung“), Stand main 21.12.2026
 (Commit 4b139a66).
+Quelle FAQ 35: wie Abschnitt 8 (`src/lib/referral-text.ts`, `src/lib/referral-config.ts`, Stand main Commit
+4b139a66); Freischaltung in Produktion laut Inhaber 21.12.2026.
 Quelle FAQ 47: `src/lib/ui-text.ts` (pointsHint, programFixedHint), `src/lib/counter-text.ts` (units, maxUnits),
 `src/components/program-builder-fields.tsx` (points_per_unit, reward_cost, max_per_visit),
 `database/migrations/202611080001_core.sql` (eine Prämie je Programm beim Anlegen), Stand main Commit f070373.
