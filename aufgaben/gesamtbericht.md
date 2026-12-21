@@ -12,6 +12,7 @@ Quellen (jede einzeln abfragen; wenn eine ausfällt, in ihrer Zeile "heute nicht
 5. Stripe – Stripe MCP, nur lesend, Live-Konto acct_1UaNUrBn4cnyEoV3: neue Abos, Kündigungen, aktive Abos gesamt, Umsatz gestern, fehlgeschlagene Zahlungen (Anzahl).
 6. Webseite – Railway MCP, Projekt 03eff11b-78cf-4af8-9688-e4b250074d6e, Umgebung 02fc6042-ab8e-43d4-8597-c18ca6ec17a5, Service "boniqel" (b8cd0aa7-218d-4af2-b557-a43e2aa6bebf): 5xx-Fehler, Antwortzeit p95; Worker b38503a9-3b17-4783-9eb2-5d9308f2436a auf Abstürze/Fehler prüfen. Nur Lese-Tools.
 7. Posteingang – Gmail-Connector (Postfach boniqel.mail@gmail.com), nur lesen: neue eingehende Mails von gestern, davon beantwortet und offen; offene Entwürfe ("in:drafts"). antworten/protokoll.md in boniqel-media: automatische Antworten von gestern je Kanal. Keine Absenderadressen oder Namen in den Bericht.
+8. Läden-Ansprache (Inhaber 21.12.2026) – (a) Google Drive: neueste Datei, deren Name mit „BONIQEL Salon-Ansprache“ beginnt, mit download_file_content als CSV laden (read_file_content liefert nur eine Stichprobe). Kommentiert = Zeilen mit Status „kommentiert“, „geantwortet“ oder „Kunde“ (Groß- und Kleinschreibung egal); neu = davon mit Datum gestern. (b) Antworten = Läden, die geantwortet haben: in antworten/protokoll.md (boniqel-media) jede Beitrags-ID (dritter Teil der ID) aus Zeilen mit Kanal „Instagram-Erwähnung“ einmal (Antworten mit @boniqel, automatisch erkannt seit 15.12.2026), dazu jede Zeile der Drive-Liste mit „ja“ in „Antwort erhalten“ oder Status „geantwortet“ bzw. „Kunde“ (dort trägt der Inhaber nur Antworten ohne @boniqel ein). Neu = Beitrags-IDs, deren erste Protokollzeile von gestern ist. Quote = Antworten geteilt durch kommentiert, in ganzen Prozent.
 
 Bericht-Abschnitt – genau diese Reihenfolge, Klartext ohne Tabellen:
 
@@ -27,6 +28,7 @@ Dein BONIQEL-Tag – <Wochentag, Datum>
 🔎 Google (<Datum>): <Klicks> Klicks · bester Suchbegriff „…“
 💳 Stripe: +<neu> Abos · <Kündigungen> Kündigungen · <aktiv> aktiv · <Umsatz> €
 📬 Posteingang gestern: <X> neue Mails · <Y> beantwortet · <Z> offen · <A> automatische Kommentar-Antworten
+🗣️ Läden angesprochen: <kommentiert> kommentiert (+<neu>) · <Antworten> Antworten (+<neu>) · Quote <x> %
 🌐 Webseite: "Alles ok" oder kurz das Problem · lädt in <p95> s
 
 Was du heute tun kannst:
