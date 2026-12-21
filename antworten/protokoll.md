@@ -41,13 +41,15 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-20 19:25 | Instagram | 1496965929205770 | DE | frei (manuell, Inhaber-OK) | Hinweis auf Hilfeseite boniqel.com/de/hilfe für die Einrichtung; Text vom Agenten, auf Freigabe des Inhabers im Chat gesendet, ohne Marker | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MzM4NDUzNjU4NzIxMjk2MTk2ODQxODU0MTUzNTIzMgZDZD
 2026-12-20 20:01 | Mail | – | DE | keine Antwort (AGB-Zustimmung) | Antwort auf AGB-Mitteilung v1.13 vom 20.12.2026, Wortlaut „Ich stimme zu, ab sofort“ (gilt sofort); Geschäft in der Mail nicht genannt, Zuordnung über den Empfänger der Mitteilung durch den Inhaber; Thread als Nachweis behalten | 1a294d23f1ebc945
 2026-12-20 22:15 | Instagram | 1496965929205770 | DE | Entwurf | Kurze positive Rückmeldung nach Ablauf-Erklärung und Hilfeseite, keine Frage; laufendes Kaufinteresse, Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MzU0NzIzNzk4OTI3MzA2Mzg2MjI5MzU0NDA0MjQ5NgZDZD
+2026-12-21 02:26 | Mail | – | DE | frei (manuell, Inhaber-OK) | Bitte um Korrektur des Profiltexts in einem Software-Verzeichnis (Testphase 14 statt 7 Tage) | 1a296353cd8e4d33
 
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
 
 2026-12-20 | Instagram | Ein Standort, zwei Programme: wie starten und buchen? | Website registrieren (14 Tage kostenlos), Händler-App anmelden, Programme testen, unter „Abo & Abrechnung“ buchen: 9,99 €/Monat monatlich kündbar oder 99,90 €/Jahr (2 Monate gratis); wissen.md nennt noch 7 Tage und keinen Jahrespreis (Release 126) | 6b2417477396dfe15c20f321
-2026-12-21 02:26 | Mail | – | DE | frei (manuell, Inhaber-OK) | Bitte um Korrektur des Profiltexts in einem Software-Verzeichnis (Testphase 14 statt 7 Tage) | 1a296353cd8e4d33
+
+
 
 ## STOPP-Liste
 
