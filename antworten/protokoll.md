@@ -43,6 +43,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-20 22:15 | Instagram | 1496965929205770 | DE | Entwurf | Kurze positive Rückmeldung nach Ablauf-Erklärung und Hilfeseite, keine Frage; laufendes Kaufinteresse, Entwurf für Inhaber im Chat | 6b2417477396dfe15c20f321/aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDU4MDUxNDU4MjczOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2ODYwMzI1MzM4MjYyMDozMzE2MzU0NzIzNzk4OTI3MzA2Mzg2MjI5MzU0NDA0MjQ5NgZDZD
 2026-12-21 02:26 | Mail | – | DE | frei (manuell, Inhaber-OK) | Bitte um Korrektur des Profiltexts in einem Software-Verzeichnis (Testphase 14 statt 7 Tage) | 1a296353cd8e4d33
 2026-12-21 07:45 | Mail | – | DE | keine Antwort (Newsletter) | Werbemail eines Bewertungsportals, kein Interessent | 1a296f91c55110fc
+2026-12-21 09:15 | Mail | – | DE | keine Antwort (Portal-Antwort) | Antwort des Software-Verzeichnisses auf die Korrekturbitte vom 21.12. 02:26: Profiltext selbst über „Profil beanspruchen“ anpassen; Thread im Protokoll, kein Interessent | 1a296353cd8e4d33
 
 ## Lernvorschläge
 
