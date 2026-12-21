@@ -47,8 +47,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
 
 2026-12-20 | Instagram | Ein Standort, zwei Programme: wie starten und buchen? | Website registrieren (14 Tage kostenlos), Händler-App anmelden, Programme testen, unter „Abo & Abrechnung“ buchen: 9,99 €/Monat monatlich kündbar oder 99,90 €/Jahr (2 Monate gratis); wissen.md nennt noch 7 Tage und keinen Jahrespreis (Release 126) | 6b2417477396dfe15c20f321
-
-
+2026-12-21 02:26 | Mail | – | DE | frei (manuell, Inhaber-OK) | Bitte um Korrektur des Profiltexts in einem Software-Verzeichnis (Testphase 14 statt 7 Tage) | 1a296353cd8e4d33
 
 ## STOPP-Liste
 
