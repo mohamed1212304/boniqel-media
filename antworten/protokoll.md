@@ -44,6 +44,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-21 02:26 | Mail | – | DE | frei (manuell, Inhaber-OK) | Bitte um Korrektur des Profiltexts in einem Software-Verzeichnis (Testphase 14 statt 7 Tage) | 1a296353cd8e4d33
 2026-12-21 07:45 | Mail | – | DE | keine Antwort (Newsletter) | Werbemail eines Bewertungsportals, kein Interessent | 1a296f91c55110fc
 2026-12-21 09:15 | Mail | – | DE | keine Antwort (Portal-Antwort) | Antwort des Software-Verzeichnisses auf die Korrekturbitte vom 21.12. 02:26: Profiltext selbst über „Profil beanspruchen“ anpassen; Thread im Protokoll, kein Interessent | 1a296353cd8e4d33
+2026-12-21 10:15 | Mail | – | EN | keine Antwort (Newsletter) | Feedback-Umfrage mit Gutschrift-Angebot eines Software-Dienstleisters, kein Interessent | 1a297c6c9b14c123
 
 ## Lernvorschläge
 
