@@ -43,5 +43,14 @@ Preise, Bild 1) nachziehen.
 „Testphase · noch 7 Tage“). Neu bauen: `python3 -I make_slides.py <ausgabeordner>` (braucht cairocffi, Pillow,
 Inter unter /usr/share/fonts/opentype/inter und das Repo boniqel unter /home/claude/boniqel).
 
+## Video (Capterra, GetApp, Software Advice)
+
+`video/produktvideo-ohne-ton.mp4`, 41,5 s, 1920 × 1080, ohne Ton: die sechs Bilder je 6 s mit 0,5 s Überblendung,
+dann eine Endkarte 5 s („14 Tage kostenlos testen“, „Danach 9,99 € im Monat, monatlich kündbar.“, „Keine
+Zahlungsdaten nötig.“, „boniqel.com“). Gebaut mit `python3 -I make_video.py` (braucht ffmpeg und die Bilder hier).
+Inhaber 21.12.2026: jetzt ohne Stimme öffentlich auf YouTube, nach dem 27.12. (ElevenLabs-Zeichen wieder da)
+gegen die Fassung mit Sprecherin Clara tauschen. Die drei Verzeichnisse verlangen mindestens ein Video, sonst
+wird der Eintrag nicht veröffentlicht.
+
 Quellen der Aussagen: `.agents/product-marketing.md`, `src/lib/pricing.ts`, `src/lib/home-i18n.ts` (boniqel, main),
 `antworten/wissen.md` (Abschnitte 4, 5, 7), `ops/legal/legal-documents.v1.14.approved.json` (Datenschutz).
