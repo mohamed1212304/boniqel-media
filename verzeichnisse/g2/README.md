@@ -12,7 +12,7 @@ angemeldet, kostenloser Tarif). Ausgefüllt am 21.12.2026 mit Freigabe des Inhab
 | Capterra | 5/5 | nichts |
 | GetApp | 6/6 | nichts |
 | Software Advice | 3/3 | nichts |
-| G2 | 4/7, Profil 40 % | CTA-Einstellungen (UTM, Knopf), Banner, Videos, Downloads, Demo, Integrationen nur im Tarif „Starter“; „Featured Companies“ braucht mindestens 3 Läden mit Einverständnis |
+| G2 | 4/7, Profil 40 % | CTA-Einstellungen (UTM, Knopf), Banner, Videos, Downloads, Demo, Integrationen nur im Tarif „Starter“; „Featured Companies“ nur mit Firmen aus der G2-Datenbank (siehe unten) |
 
 ## Firmenangaben (Seller Information)
 
@@ -21,8 +21,12 @@ HQ: Dortmund, Germany. Seller Description (vorher ein falscher, automatisch erze
 Customers get their card by scanning a QR code at the counter, without an app, and keep it in Apple Wallet,
 Google Wallet or the browser. Merchants design their own card, stamp at the counter by QR code and see their
 customer list with insights. BONIQEL is developed and supported in Dortmund, Germany.“
-Offen: Gründungsjahr und Firmengröße (nur der Inhaber kann sie angeben). LinkedIn zeigt den Platzhalter
-www.linkedin.com, im Formular nicht änderbar.
+Gründungsjahr 2026 und Firmengröße 0-1 (Inhaber 21.12.2026). LinkedIn zeigt den Platzhalter www.linkedin.com,
+im Formular nicht änderbar.
+
+„Featured Companies“ („Wird genutzt von“): Der Inhaber hat am 21.12.2026 erlaubt, Asselner Barber Shop, Anstoß
+Kiosk und Ivano Backwaren zu zeigen. G2 lässt dort aber nur Firmen aus der eigenen Datenbank auswählen (Suche
+über products.json), und keiner der drei Läden ist dort verzeichnet. Deshalb nicht eingetragen.
 
 ## Texte je Seite
 
