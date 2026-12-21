@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 18.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 21.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -81,6 +81,15 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Getha Barberstudio | https://www.instagram.com/__getha/ | Luzern (Schweiz) | Barber | Baselstrasse 89, eigene Termin-App, gefunden 18.12.2026 |
 | Microblading-Studio Hamza & Monika | https://www.instagram.com/hamza_und_monika/ | offen | Kosmetik/Beauty | Microblading, Browlamination, Lashlifting, Skincare und Schulungen, gefunden 18.12.2026 |
 | Jumeya Lashes | https://www.instagram.com/jumeya_lashes/ | Hannover | Kosmetik | Wimpernverlängerung und Browdesign; kein Geschäftskonto, Profiltext zeigt das Studio, gefunden 18.12.2026 |
+| BARROWZ | https://www.instagram.com/barrowzstudio/ | Winterthur (Schweiz) | Barber | Barbershop mit Online-Terminbuchung; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 21.12.2026 |
+| ZEHN 15 | https://www.instagram.com/zehn15_restaurant/ | offen | Gastronomie | Restaurant & Bar, Mo–Di Ruhetag, Mi–So 12–19 Uhr, gefunden 21.12.2026 |
+| Lieblingsecke | https://www.instagram.com/lieblingseckewuppertal/ | Wuppertal (NRW, City Arkaden) | Imbiss | Çiğ Köfte, Börek und Baklava, gefunden 21.12.2026 |
+| Schönis Fischwaren & Seemannskost | https://www.instagram.com/schoenis_fischwaren/ | Bergen auf Rügen (Mecklenburg-Vorpommern) | Gastronomie | Fischrestaurant mit Fischbrötchen, Frisch- und Räucherfisch zum Mitnehmen, gefunden 21.12.2026 |
+| Big Döner Rengsdorf | https://www.instagram.com/bigdoener.rengsdorf/ | Rengsdorf (Rheinland-Pfalz) | Imbiss | Döner, Pizza, Pasta, seit 1999, Westerwaldstr. 48; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 21.12.2026 |
+| Restaurant Troja Magdeburg | https://www.instagram.com/restauranttrojamagdeburg/ | Magdeburg | Gastronomie | griechisches Restaurant, Mittagstisch Mi–Fr, Online-Reservierung, gefunden 21.12.2026 |
+| Kebabland | https://www.instagram.com/kebabland.ch/ | Brunnen (Schweiz) | Imbiss | Rib-Eye-Steak-Kebab, Brot täglich selbst gebacken, hausgemachte Saucen, Bahnhofstrasse 7, gefunden 21.12.2026 |
+| Yumi Thai & Sushi | https://www.instagram.com/yumiasia.ch/ | Brunnen (Schweiz) | Gastronomie | Thai & Sushi, Take-away, Eisengasse 9, eröffnet 01.11.2025, gefunden 21.12.2026 |
+| Natolien Grillhaus | https://www.instagram.com/natoliengrillhaus/ | Schweiz (Stadt offen) | Gastronomie | Grillhaus, Website .ch, Di Ruhetag; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 21.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -127,3 +136,5 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Daniels KFZ-Werkstatt | https://www.instagram.com/daniels_kfz_werkstatt/ | Autowerkstatt, keine Zielbranche (geprüft 18.12.2026) |
 | pizzeria_veramirano | https://www.instagram.com/pizzeria_veramirano/ | kein Geschäftskonto, kein Profiltext, Land nicht erkennbar (geprüft 18.12.2026) |
 | derpaellakoch | https://www.instagram.com/derpaellakoch/ | Privat-Catering, gleiche Gastro-Familie wie ANOAH Plant based (geprüft 18.12.2026) |
+| BOB Barbershop | https://www.instagram.com/bob_barbershop.eg/ | Ägypten (Kairo), anderes Land (geprüft 21.12.2026) |
+| Di Maria Immobilien AG | https://www.instagram.com/dimaria_immobilien_ag/ | Immobilien, keine Zielbranche (geprüft 21.12.2026) |
