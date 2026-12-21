@@ -247,7 +247,9 @@ hätte sie jemand anderes geschrieben. Gesendet wird nur, was **jede** Frage mit
   Überschrift „## Lernvorschläge“ einfügen. Die Grenze „5 pro Person in 24 Stunden“ zählt über die Konto-ID; fehlt
   sie, über die Konversation.
 - Aufbewahrung (Inhaber 11.12.2026): Jeder Lauf löscht vor dem Schreiben alle Zeilen über „## Lernvorschläge“, die
-  älter als **90 Tage** sind. STOPP-Einträge bleiben, damit die Person nie wieder angeschrieben wird.
+  älter als **90 Tage** sind. STOPP-Einträge bleiben, damit die Person nie wieder angeschrieben wird. Zeilen mit Kanal
+  „Instagram-Erwähnung“ bleiben ebenfalls (nur IDs; daraus zählen Dashboard „BONIQEL Live-Stand“ und Morgenbericht die
+  Antworten der Läden, Inhaber 21.12.2026).
 - Nie Nachrichtentext, Benutzernamen, Namen, Telefonnummern, Mail-Adressen, Fotos oder Angaben über Dritte ins
   Protokoll oder ins Repo.
 - STOPP-Fälle unter „STOPP-Liste“: „<Datum> | <Kanal> | <Konto-ID der Person> | STOPP“. Liefert Zernio keine
