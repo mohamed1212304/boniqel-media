@@ -65,3 +65,18 @@ Das Mia-Video folgt im Aufbau dem Lash-Studio-Video von stammvorteil, und der Ei
 1. Nagelstudio, Preis: „Eine Gel-Auffüllung bei dir kostet mehr als BONIQEL im ganzen Monat.“ Danach: Stempelkarte im Wallet, ohne App, 9,99 € im Monat, 14 Tage kostenlos testen (seit 20.12.2026; vorher 7 Tage).
 2. Wimpern oder Kosmetik, Kundenpost: „Lücke im Kalender? Schreib deinen Stammkundinnen direkt auf den Sperrbildschirm.“ Danach: nur an Kundinnen mit Einwilligung, höchstens einmal pro Woche.
 3. Friseurin oder Kosmetik, Sprachen: „Deine Kundinnen sprechen Türkisch oder Arabisch? BONIQEL auch.“ Danach: BONIQEL gibt es auf Deutsch, Türkisch, Arabisch und Englisch.
+
+## Arabische TikTok-Videos zu Treuekarten (Stand 22.12.2026)
+
+Auftrag des Inhabers vom 22.12.2026: Videos mit den meisten Aufrufen und Kommentaren finden, auch auf Arabisch, um die Formel nachzumachen. Quelle: Apify, clockworks/tiktok-scraper, Lauf PQRUIjlCLxzy0MEq0 (Suche „بطاقة ولاء رقمية“, „بطاقة ولاء للمحلات“, „برنامج ولاء العملاء“, 45 Videos). Nur Zahlen und Geschäftskonten.
+
+| Aufrufe | Kommentare | Speichern | Länge | Konto | Idee | Link |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1.900.000 | 211 | 16.071 | 25 s | almo3lin (Wissen, kein Anbieter) | Psychologie: Menschen lassen Dinge nicht gern unfertig, je näher die Karte am Ziel, desto eher kommt man wieder | https://www.tiktok.com/@almo3lin/video/7681009706189491477 |
+| 243.900 | 789 | 4.572 | 42 s | koroot.io (Ägypten) | Kommentier-Wort „كروت“ = Karte gratis, Wallet ohne App | https://www.tiktok.com/@koroot.io/video/7704428860367965460 |
+| 280.600 | 93 | 75 | 50 s | btaqa0 (Saudi-Arabien, Werbung) | Papierkarten der Autowäsche gehen verloren | https://www.tiktok.com/@btaqa0/video/7624194686848126240 |
+| 258.800 | 120 | 5.035 | 59 s | barndaksa (Saudi-Arabien) | Kunde läuft täglich vorbei, Karte im Handy erinnert | https://www.tiktok.com/@barndaksa/video/7711735310056459528 |
+| 97.600 | 143 | 1.276 | 36 s | barndaksa | „Du zahlst für Werbung, und der Kunde geht zum Nachbarn?“ | https://www.tiktok.com/@barndaksa/video/7708922191500315911 |
+| 16.500 | 78 | 335 | 56 s | salons.rekaz | Salon-Inhaberin spricht Kolleginnen direkt an | https://www.tiktok.com/@salons.rekaz/video/7690712526702513415 |
+
+Was übernehmen: (1) die Psychologie-Erklärung als kurzes Wissensvideo, (2) ein arabisches Kommentier-Wort wie bei koroot (Kommentare je 1.000 Aufrufe: 3,2, höchster Wert), (3) Papierkarte geht verloren. Nicht übernehmen: barndaksa und koroot werben mit Hinweis auf dem Sperrbildschirm, wenn der Kunde am Laden vorbeigeht; BONIQEL macht keine Aussagen zu Nähe, NFC oder Standort.
