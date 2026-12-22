@@ -69,6 +69,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-21 20:03 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Zustimmung + Stempelkarte im Handy, 14 Tage (Antwort 17880770277584805); Entwurf von 20:00, nach Freigabe im Chat gesendet | 6b24dec2f0106d2fbff5edbb/18449349619178151/18112391626917083
 2026-12-22 07:50 | Mail | – | EN | keine Antwort (Newsletter) | Werbemail einer Werbeplattform, kein Interessent | 1a29be22462a601a
 2026-12-22 14:15 | Instagram-Erwähnung | – | – | keine Antwort (nur Emoji) | Antwort eines Ladens unter fremdem Beitrag vom 22.12. 13:41, nur Emoji, dem Inhaber gemeldet | 6b2a6ff9ce66e039322822c9/18109538399019986/18104466578355890
+2026-12-22 21:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Barbershops unter fremdem Beitrag vom 22.12. 21:13: Kunden bleiben wegen Qualität und Betreuung, nicht wegen des Preises; Entwurf dem Inhaber gemeldet | 6b2ada06b3001d2c4d52927a/18174020200465066/18115398442636759
 
 ## Lernvorschläge
 
