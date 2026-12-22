@@ -72,6 +72,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-22 21:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Barbershops unter fremdem Beitrag vom 22.12. 21:13: Kunden bleiben wegen Qualität und Betreuung, nicht wegen des Preises; Entwurf dem Inhaber gemeldet | 6b2ada06b3001d2c4d52927a/18174020200465066/18115398442636759
 2026-12-22 21:25 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 17984412500918159); Entwurf von 21:15, nach Freigabe im Chat gesendet | 6b2ada06b3001d2c4d52927a/18174020200465066/18115398442636759
 2026-12-22 22:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 22.12. 21:49: kurze positive Rückmeldung (zum Glück kommen alle wieder); Entwurf dem Inhaber gemeldet | 6b2ae270678c92f94fd467d1/17907438423375983/18275868772306243
+2026-12-22 22:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Freude über wiederkommende Kunden + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18660983956052230); Entwurf von 22:15, nach Freigabe im Chat gesendet | 6b2ae270678c92f94fd467d1/17907438423375983/18275868772306243
 
 ## Lernvorschläge
 
