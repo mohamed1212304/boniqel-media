@@ -77,6 +77,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-23 07:50 | Mail | – | DE | keine Antwort (Automail) | Hinweis eines App-Stores zu Servicegebühren in anderen Ländern, kein Interessent | 1a29fa7f7205d96d
 2026-12-23 09:15 | Mail | – | DE | keine Antwort (Automail) | Hinweis einer Werbeplattform: Unternehmensverifizierung für weitere Anzeigenschaltung nötig, kein Interessent | 1a2a1d0acb29dc5c
 2026-12-23 14:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 23.12. 13:45: Kunden bleiben durch gute Arbeit; Entwurf dem Inhaber gemeldet | 6b2bc25988bd4835e9e7f914/18477429829136089/17935187784166318
+2026-12-23 14:34 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18160167922552967); Entwurf von 14:15, nach Freigabe im Chat gesendet | 6b2bc25988bd4835e9e7f914/18477429829136089/17935187784166318
 
 ## Lernvorschläge
 
