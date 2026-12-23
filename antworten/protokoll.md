@@ -75,6 +75,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-22 22:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Freude über wiederkommende Kunden + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18660983956052230); Entwurf von 22:15, nach Freigabe im Chat gesendet | 6b2ae270678c92f94fd467d1/17907438423375983/18275868772306243
 2026-12-23 07:50 | Mail | – | EN | keine Antwort (Newsletter) | Zwei-Wochen-Bericht eines Bewertungsportals, kein Interessent | 1a29fc7630602a66
 2026-12-23 07:50 | Mail | – | DE | keine Antwort (Automail) | Hinweis eines App-Stores zu Servicegebühren in anderen Ländern, kein Interessent | 1a29fa7f7205d96d
+2026-12-23 09:15 | Mail | – | DE | keine Antwort (Automail) | Hinweis einer Werbeplattform: Unternehmensverifizierung für weitere Anzeigenschaltung nötig, kein Interessent | 1a2a1d0acb29dc5c
 
 ## Lernvorschläge
 
