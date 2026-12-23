@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 22.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 23.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -93,6 +93,15 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Mr Oriental GmbH | https://www.instagram.com/mr_orintalgmbh/ | Osnabrück | Barber | Geschäftskonto „Hair Salon“, Haarschnitte und Bartpflege für Männer, orientalischer Stil, gefunden 22.12.2026 |
 | Tre Pi | https://www.instagram.com/trepi_tuebingen/ | Tübingen | Gastronomie | Geschäftskonto „Restaurant“, original italienisch, Mo–Sa mittags und abends, gefunden 22.12.2026 |
 | Maison Saveur - Korean BBQ | https://www.instagram.com/maisonsaveur.de/ | Berlin | Gastronomie | Geschäftskonto „Korean Restaurant“, Korean BBQ mit Grillen am Tisch, gefunden 22.12.2026 |
+| Café Zeitlos | https://www.instagram.com/cafe.zeitlos_traismauer/ | Traismauer (Österreich) | Café | Geschäftskonto „Cafe“, familienfreundlich, Frühstück, Mittag und hausgemachte Mehlspeisen, Kremserstrasse 2, gefunden 23.12.2026 |
+| Goga's Cut Barbershop | https://www.instagram.com/gogascut/ | Stuttgart | Barber | Barbershop, Neckarstr. 178, Parkplätze für Kunden, gefunden 23.12.2026 |
+| Döneria | https://www.instagram.com/donerianms/ | Neumünster (Schleswig-Holstein) | Imbiss | Döneria Türkish Food and More, Lütjenstraße 2, gefunden 23.12.2026 |
+| Cafe Robelli | https://www.instagram.com/cafe.robelli/ | Gloggnitz (Österreich) | Café | Kaffee, Frühstück, Mehlspeisen, Pancakes, Matcha und Acai, gefunden 23.12.2026 |
+| Picasso Barbershop | https://www.instagram.com/picasso.babershop_1/ | offen (deutsche Handynummer) | Barber | Herren: Bart, Haare, Augenbrauen, Waxing; Kinderhaarschnitt; Mo–Fr 9–19, Sa 9–17 Uhr, gefunden 23.12.2026 |
+| Ella's Zapiekanki | https://www.instagram.com/ellas.zapiekanki/ | Büdingen (Hessen) | Café/Imbiss | Café mit Zapiekanki, Düdelsheimer Straße 22, gefunden 23.12.2026 |
+| Ünye Döner & Pizzeria | https://www.instagram.com/unyebadhersfeld/ | Bad Hersfeld (Hessen) | Imbiss | Geschäftskonto „Restaurant“, Döner und Pizza, Petersberger Straße 35, gefunden 23.12.2026 |
+| Fishkent | https://www.instagram.com/fishkent2024/ | Mönchengladbach (NRW) | Gastronomie | Geschäftskonto „Seafood Restaurant“, Hauptstraße 12, gefunden 23.12.2026 |
+| Chameo-kitchen | https://www.instagram.com/chameo_kitchen/ | Nürnberg (Bayern) | Gastronomie | Café, Bar, Burger, Bowls und Wraps, Pilotystr. 20, Reservierung und Bestellung, gefunden 23.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -143,3 +152,5 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Di Maria Immobilien AG | https://www.instagram.com/dimaria_immobilien_ag/ | Immobilien, keine Zielbranche (geprüft 21.12.2026) |
 | Zum Jöppken | https://www.instagram.com/zum_joeppken/ | Bar (Speakeasy) in Gütersloh, keine Zielbranche (geprüft 22.12.2026) |
 | Küsten-Kiosk Kiel | https://www.instagram.com/kustenkioskkiel/ | Kiosk, keine Zielbranche (geprüft 22.12.2026) |
+| Dady's Kebab & Grill | https://www.instagram.com/dadyskebabs/ | Mallorca (Spanien), anderes Land (geprüft 23.12.2026) |
+| Mad Donkey Mallorca | https://www.instagram.com/mad_donkey_mallorca/ | Mallorca (Spanien), anderes Land (geprüft 23.12.2026) |
