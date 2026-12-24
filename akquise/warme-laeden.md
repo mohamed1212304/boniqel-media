@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 23.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 24.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -102,6 +102,13 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Ünye Döner & Pizzeria | https://www.instagram.com/unyebadhersfeld/ | Bad Hersfeld (Hessen) | Imbiss | Geschäftskonto „Restaurant“, Döner und Pizza, Petersberger Straße 35, gefunden 23.12.2026 |
 | Fishkent | https://www.instagram.com/fishkent2024/ | Mönchengladbach (NRW) | Gastronomie | Geschäftskonto „Seafood Restaurant“, Hauptstraße 12, gefunden 23.12.2026 |
 | Chameo-kitchen | https://www.instagram.com/chameo_kitchen/ | Nürnberg (Bayern) | Gastronomie | Café, Bar, Burger, Bowls und Wraps, Pilotystr. 20, Reservierung und Bestellung, gefunden 23.12.2026 |
+| Poempel & Peperoni | https://www.instagram.com/pizzeria_poempel/ | Bottrop (NRW) | Gastronomie | Geschäftskonto „Restaurant“, Familienunternehmen, Pizzeria und Live & Raw Food, Osterfelder Straße 21, bald auch Castrop-Rauxel, gefunden 24.12.2026 |
+| Reza's Street Gemüsekebab | https://www.instagram.com/rezasgemuesekebab030/ | Berlin (Karl-Marx-Straße 210) | Imbiss | Gemüsekebab, 20 Jahre Erfahrung, täglich geöffnet, gefunden 24.12.2026 |
+| BENiM BERBER & LASH STUDiO | https://www.instagram.com/benimberberandlashstudio/ | Lübeck | Barber/Kosmetik | Geschäftskonto „Hair Salon“, Herrenfriseur mit Skin Fade und Bartpflege, dazu Lash-Studio, Friedhofsallee 1, gefunden 24.12.2026 |
+| Döner Factory Bergneustadt | https://www.instagram.com/doenerfactory.official/ | Bergneustadt (NRW) | Imbiss | Geschäftskonto „Turkish Restaurant“, Döner, Burger, Pizza, Nudeln, 100 % halal, Website .de, gefunden 24.12.2026 |
+| Café Schulz | https://www.instagram.com/schulzbaeckerei/ | Schweiz (Stadt offen) | Bäckerei/Café | Bäckerei-Konditorei mit Café, Website .ch; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 24.12.2026 |
+| Bistro Cloud Oldenburg | https://www.instagram.com/bistro_cloud_oldenburg/ | Oldenburg (laut Name, Website .de) | Gastronomie | Geschäftskonto, Bistro, kaum Profiltext, gefunden 24.12.2026 |
+| Bäckerei MacherBrot | https://www.instagram.com/macher_brot/ | Wien (Österreich) | Bäckerei | Geschäftskonto, vegane Bäckerei, Linzer Str. 174/180, Di, Do, Fr 7–14 Uhr, gefunden 24.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -154,3 +161,6 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Küsten-Kiosk Kiel | https://www.instagram.com/kustenkioskkiel/ | Kiosk, keine Zielbranche (geprüft 22.12.2026) |
 | Dady's Kebab & Grill | https://www.instagram.com/dadyskebabs/ | Mallorca (Spanien), anderes Land (geprüft 23.12.2026) |
 | Mad Donkey Mallorca | https://www.instagram.com/mad_donkey_mallorca/ | Mallorca (Spanien), anderes Land (geprüft 23.12.2026) |
+| Noble Lashes Österreich | https://www.instagram.com/noblelashes.at/ | Shop für Wimpern-Zubehör und Schulungen, keine Zielbranche (geprüft 24.12.2026) |
+| Palm & More | https://www.instagram.com/palm_and_more/ | Türkei (Döşemealtı), anderes Land (geprüft 24.12.2026) |
+| Kourt Kfz Service | https://www.instagram.com/kfzservice.kourt/ | Kfz-Werkstatt, keine Zielbranche (geprüft 24.12.2026) |
