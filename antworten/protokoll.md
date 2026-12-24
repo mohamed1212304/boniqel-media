@@ -82,6 +82,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-24 09:15 | Mail | – | EN | keine Antwort (Automail) | Verbrauchshinweis eines Software-Dienstleisters (Guthaben zur Hälfte genutzt), kein Interessent | 1a2a6db4a8dcbeb5
 2026-12-24 14:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 24.12. 13:30: noch keine Stempelkarte, arbeitet bereits daran; Entwurf dem Inhaber gemeldet | 6b2d10604c2eae3cc37849a4/18104032148396423/18194166241418017
 2026-12-24 14:25 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Freundliche Reaktion + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18177808837461337); Entwurf von 14:15, nach Freigabe im Chat gesendet | 6b2d10604c2eae3cc37849a4/18104032148396423/18194166241418017
+2026-12-24 15:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 24.12. 15:32: kennt die Namen aller Stammkunden; Entwurf dem Inhaber gemeldet | 6b2d2d2034a32a05693bb333/18082085987765198/17948792673368613
 
 ## Lernvorschläge
 
