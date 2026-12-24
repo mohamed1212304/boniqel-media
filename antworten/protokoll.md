@@ -85,6 +85,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-24 15:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 24.12. 15:32: kennt die Namen aller Stammkunden; Entwurf dem Inhaber gemeldet | 6b2d2d2034a32a05693bb333/18082085987765198/17948792673368613
 2026-12-24 16:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Freude über bekannte Stammkunden + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18129957913905952); Entwurf von 15:15, nach Freigabe im Chat gesendet | 6b2d2d2034a32a05693bb333/18082085987765198/17948792673368613
 2026-12-24 17:15 | Instagram-Erwähnung | – | DE | Entwurf | Folgeantwort eines Ladens unter fremdem Beitrag vom 24.12. 16:44: Dank, hat Stempel schon seit 4 Jahren (Papier oder anderer Anbieter unklar); Entwurf dem Inhaber gemeldet | 6b2d3de34a0230c9fc5dcac0/18117945281463183/17948792673368613
+2026-12-24 17:25 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Nur Dank auf „Stempel seit 4 Jahren“, ohne Werbung (Antwort 18201305524400418); Entwurf von 17:15, nach Freigabe im Chat gesendet | 6b2d3de34a0230c9fc5dcac0/18117945281463183/17948792673368613
 
 ## Lernvorschläge
 
