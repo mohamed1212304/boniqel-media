@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 24.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 25.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -109,6 +109,9 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Café Schulz | https://www.instagram.com/schulzbaeckerei/ | Schweiz (Stadt offen) | Bäckerei/Café | Bäckerei-Konditorei mit Café, Website .ch; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 24.12.2026 |
 | Bistro Cloud Oldenburg | https://www.instagram.com/bistro_cloud_oldenburg/ | Oldenburg (laut Name, Website .de) | Gastronomie | Geschäftskonto, Bistro, kaum Profiltext, gefunden 24.12.2026 |
 | Bäckerei MacherBrot | https://www.instagram.com/macher_brot/ | Wien (Österreich) | Bäckerei | Geschäftskonto, vegane Bäckerei, Linzer Str. 174/180, Di, Do, Fr 7–14 Uhr, gefunden 24.12.2026 |
+| H&F Bäckerei Marbach | https://www.instagram.com/hfbaeckerei_/ | Marbach (Bahnhof Marbach) | Bäckerei | Frühstück und Kaffee to go, Mo–Fr 05–18, Sa 06–15 Uhr, gefunden 25.12.2026 |
+| BANDIDO SALON EDENKOBEN | https://www.instagram.com/bandido_salon_edenkoben/ | Edenkoben (Rheinland-Pfalz) | Friseur/Barber | Geschäftskonto, Salon laut Name, Profiltext nur Friseur-Emojis, Ort laut Name, gefunden 25.12.2026 |
+| Bäckerei Scherb | https://www.instagram.com/baeckereischerb/ | Österreich (Stadt offen) | Bäckerei | Bäckerei seit 1820, Website scherb.at, Öffnungszeiten im Profil, gefunden 25.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -164,3 +167,6 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Noble Lashes Österreich | https://www.instagram.com/noblelashes.at/ | Shop für Wimpern-Zubehör und Schulungen, keine Zielbranche (geprüft 24.12.2026) |
 | Palm & More | https://www.instagram.com/palm_and_more/ | Türkei (Döşemealtı), anderes Land (geprüft 24.12.2026) |
 | Kourt Kfz Service | https://www.instagram.com/kfzservice.kourt/ | Kfz-Werkstatt, keine Zielbranche (geprüft 24.12.2026) |
+| Ruf's Dorfleben | https://www.instagram.com/rufs_dorfleben/ | Röhrmoos (Bayern), Geschäftskonto „Entrepreneur“ ohne erkennbare Zielbranche (geprüft 25.12.2026) |
+| XL Renovation GmbH | https://www.instagram.com/xl_renovation/ | Maler, Sanierung und Reinigung (Schweiz), keine Zielbranche (geprüft 25.12.2026) |
+| Publikatus | https://www.instagram.com/publikatus/ | Unfallschadensabwicklung und Kfz-Teilehandel, keine Zielbranche (geprüft 25.12.2026) |
