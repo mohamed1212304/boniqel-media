@@ -6,7 +6,7 @@ dazugekommenen Läufe „Warme Läden“ und „Partner-Kandidaten“ wieder zus
 
 | Geplante Aufgabe | Zeit (Europe/Berlin) | Führt aus |
 | --- | --- | --- |
-| BONIQEL Morgenlauf | täglich 07:41 (seit 18.12.2026, vorher 08:23) | Mo–Fr zuerst `warme-laeden.md`; jeden Tag `posteingang.md`, `gesamtbericht.md`; Mo–Fr zusätzlich `tagesliste.md`; donnerstags zusätzlich `geld-check.md` |
+| BONIQEL Morgenlauf | täglich 07:41 (seit 18.12.2026, vorher 08:23) | Mo–Fr zuerst `warme-laeden.md`; jeden Tag `posteingang.md`, `gesamtbericht.md`; Mo–Fr zusätzlich `tagesliste.md`; donnerstags zusätzlich `geld-check.md`; samstags zusätzlich `viral-scan.md` (seit 26.12.2026) |
 | BONIQEL Posteingang | stündlich von 9 bis 22 Uhr (seit 11.12.2026; Einrichtung der Zeiten durch den Inhaber) | `posteingang.md` (BONIQEL-Agent) |
 | BONIQEL Wochenlauf | sonntags 18:34 | `social-wochenplan.md`, danach `wachstums-check.md`; am ersten Sonntag im Monat zusätzlich `partner-kandidaten.md` |
 
