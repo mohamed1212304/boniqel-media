@@ -1,0 +1,37 @@
+{
+ "datum": "2026-12-30T18:30",
+ "caption": "Jeden Morgen um 8 da, und seit 14 Tagen nicht mehr. Merkst du das?\n\nMit BONIQEL siehst du die Gruppe „Seit 14 Tagen nicht da“. Mit „Kundenpost“ schickst du diesen Stammgästen eine kurze Nachricht auf den Sperrbildschirm, nur wenn sie zugestimmt haben, höchstens einmal pro Woche und zwischen 9 und 20 Uhr. Die digitale Stempelkarte liegt dabei im Apple Wallet, im Google Wallet oder im Browser, ohne App.\n\nTeste es 14 Tage kostenlos, Link im Profil.\n\n#café #kaffeebar #digitalestempelkarte #stammgäste #boniqel",
+ "tiktokTitle": "Jeden Morgen da. Seit 14 Tagen nicht.",
+ "pinTitle": "Jeden Morgen da. Seit 14 Tagen nicht: Stammgäste im Café",
+ "utm": "cafe-14-tage",
+ "einstiege": [
+  {
+   "text": "Jeden Morgen da. Seit 14 Tagen nicht. (gesprochen/Unterschrift: Jeden Morgen um 8 da …)",
+   "formel": "#13 Before And After",
+   "score": 50.6
+  },
+  {
+   "text": "14 Tage kein Cappuccino. Wo ist dein Stammgast?",
+   "formel": "#16 The Verbatim Question (Frage-Einstieg)",
+   "score": 50.6
+  },
+  {
+   "text": "\"Der kommt schon wieder.\" Seit 14 Tagen nicht.",
+   "formel": "#12 The Objection",
+   "score": 47.0
+  }
+ ],
+ "gewaehlt": 0,
+ "vorhersage7Tage": {
+  "tiktok": 150,
+  "pinterest": 1
+ },
+ "alt": [
+  "Überschrift: Jeden Morgen da. Seit 14 Tagen nicht.",
+  "Überschrift: Du merkst es erst, wenn sein Platz leer bleibt. Text: Seine Nummer hast du nicht. Seine Papierkarte liegt bei ihm zu Hause.",
+  "Überschrift: Er ist in der Gruppe. Text: Mit der digitalen Stempelkarte von BONIQEL im Wallet, ganz ohne App, gibt es die Gruppe „Seit 14 Tagen nicht da“. Empfängergruppen: Alle mit Einwilligung, Seit 14 Tagen nicht da (markiert), Seit 30 Tagen nicht da, Prämie bereit.",
+  "Markierung Beispiel. Überschrift: Eine kurze Nachricht auf seinen Sperrbildschirm. Beispiel-Mitteilung von Café Beispiel, Kundenpost: Lange nicht gesehen! Deine Karte hat schon 6 Stempel. Text: Nur wenn er zugestimmt hat, höchstens einmal pro Woche, zwischen 9 und 20 Uhr.",
+  "Überschrift: 14 Tage kostenlos testen. Text: Danach 9,99 € im Monat, monatlich kündbar. Keine Zahlungsdaten nötig. Registrierung auf boniqel.com, Händler-App für iPhone und Android."
+ ],
+ "pruefer": "1. Prüfung ABLEHNUNG (Fakt „siehst du, wer“ nicht belegt; Store-Badges als zweite Aufforderung), überarbeitet; 2. Prüfung FREIGABE am 27.12.2026 durch neue unabhängige Prüfer-KI"
+}

@@ -1,0 +1,37 @@
+{
+ "datum": "2027-01-01T18:30",
+ "caption": "9 Stempel gesammelt, und die Karte liegt im Auto. Kennst du das beim Barber?\n\nMit BONIQEL liegt deine digitale Stempelkarte im Apple Wallet, im Google Wallet oder im Browser. Ohne App. Dein Barber scannt den QR-Code, der Stempel ist sofort da. Zum Beispiel: 10. Haarschnitt gratis. Das Handy hast du sowieso dabei.\n\nSchick das deinem Barber.\n\n#barber #barbershop #digitalestempelkarte #stempelkarte #boniqel",
+ "tiktokTitle": "pov: 9 Stempel. Die Karte liegt im Auto.",
+ "pinTitle": "pov: 9 Stempel. Die Karte liegt im Auto. Digitale Stempelkarte beim Barber",
+ "utm": "barber-karte-auto",
+ "einstiege": [
+  {
+   "text": "pov: 9 von 10 Stempeln. Die Karte liegt im Auto.",
+   "formel": "pov-Einstieg (#21 Mid-Sentence Start, Swipe KW52)",
+   "score": 50.6
+  },
+  {
+   "text": "Deine Karte mit 9 Stempeln? Liegt in der anderen Jacke.",
+   "formel": "#16 Frage-Einstieg",
+   "score": 50.6
+  },
+  {
+   "text": "Du brauchst keine Papierkarte für deinen Barber.",
+   "formel": "#20 Permission",
+   "score": 42.2
+  }
+ ],
+ "gewaehlt": 0,
+ "vorhersage7Tage": {
+  "tiktok": 120,
+  "pinterest": 1
+ },
+ "alt": [
+  "Markierung pov. Überschrift: 9 Stempel. Die Karte liegt im Auto.",
+  "Überschrift: Und beim Bezahlen geht die Suche los. Text: Jacke, Portemonnaie, Handyhülle. Nichts.",
+  "Überschrift: Deine Karte im Handy. Text: Mit BONIQEL liegt die digitale Stempelkarte im Apple Wallet, im Google Wallet oder im Browser. Ohne App. Dein Barber scannt den QR-Code, der Stempel ist sofort da.",
+  "Markierung Beispiel. Beispielkarte Barbershop Beispiel mit 9 von 10 Stempeln, Beispiel: 10. Haarschnitt gratis. Text: Das Handy hast du sowieso dabei.",
+  "Überschrift: Schick das deinem Barber."
+ ],
+ "pruefer": "FREIGABE am 27.12.2026 durch unabhängige Prüfer-KI (1. Prüfung)"
+}

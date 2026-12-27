@@ -1,0 +1,38 @@
+{
+ "datum": "2026-12-28T18:30",
+ "caption": "Eine Maniküre kostet bei dir zum Beispiel 35 €. Aber was ist eine Stammkundin wert?\n\nBeispielrechnung: Sie kommt alle 3 Wochen, das sind rund 17 Termine im Jahr, also 595 €. Setz deine eigenen Preise ein.\n\nMit BONIQEL liegt ihre digitale Stempelkarte im Apple Wallet, im Google Wallet oder im Browser. Ganz ohne App. Ziel und Prämie bestimmst du selbst.\n\nTeste es 14 Tage kostenlos, Link im Profil.\n\n#nagelstudio #nageldesign #digitalestempelkarte #stammkunden #boniqel",
+ "tiktokTitle": "Beispiel: Eine Maniküre für 35 €. Eine Stammkundin?",
+ "pinTitle": "Beispiel: Eine Maniküre für 35 €. Was ist eine Stammkundin wert?",
+ "utm": "nagelstudio-rechnung",
+ "einstiege": [
+  {
+   "text": "Eine Maniküre: 35 €. Eine Stammkundin: 595 € im Jahr.",
+   "formel": "Rechen-Hook (#6 The Receipt, Swipe KW52)",
+   "score": 50.6
+  },
+  {
+   "text": "Nagelstudio-Inhaberinnen, diese Rechnung macht fast keine.",
+   "formel": "#14 The Callout",
+   "score": 42.2
+  },
+  {
+   "text": "Du verlierst keine Kundin wegen der Nägel. Sondern weil sie die Karte vergisst.",
+   "formel": "#7 Wrong Way, Right Way",
+   "score": 38.1
+  }
+ ],
+ "gewaehlt": 0,
+ "vorhersage7Tage": {
+  "tiktok": 220,
+  "pinterest": 2
+ },
+ "wochentest": "Rechen-Hook mit gekennzeichneter Beispielzahl (Hinweis aus Swipe KW52: 3 von 9 Ausreißern rechnen dem Laden einen Nutzen vor); Branche Beauty bleibt, nur die Einstiegsart ist neu. Vergleich mit TikTok-Karussells 57–260 Aufrufe (n=8, 08.–25.12.2026).",
+ "alt": [
+  "Markierung Beispielrechnung. Überschrift: Eine Maniküre: 35 €. Eine Stammkundin?",
+  "Markierung Beispielrechnung. Überschrift: Sie kommt alle 3 Wochen. Text: Ein ganzes Jahr lang. Rechne mal mit.",
+  "Markierung Beispielrechnung. Tabelle: Termine im Jahr rund 17, Preis je Termin 35 €, eine Stammkundin 595 € im Jahr. Text: Setz deine eigenen Preise ein. Und dann frag dich: Kommt sie wieder?",
+  "Überschrift: Die Karte deiner Stammkundin? Im Handy. Text: Mit BONIQEL liegt die digitale Stempelkarte im Apple Wallet, im Google Wallet oder im Browser. Ganz ohne App. Beispielkarte Nagelstudio Beispiel mit 4 von 6 Stempeln, Beispiel: 6. Termin mit Gratis-Pflege. Text: Ziel und Prämie bestimmst du selbst.",
+  "Überschrift: 14 Tage kostenlos testen. Text: Danach 9,99 € im Monat, monatlich kündbar. Keine Zahlungsdaten nötig. Registrierung auf boniqel.com, Händler-App für iPhone und Android."
+ ],
+ "pruefer": "1. Prüfung ABLEHNUNG (TikTok-Umbruch „35 / €“), überarbeitet; 2. Prüfung FREIGABE am 27.12.2026 durch neue unabhängige Prüfer-KI"
+}
