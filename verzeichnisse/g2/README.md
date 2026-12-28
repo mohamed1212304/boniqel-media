@@ -55,9 +55,10 @@ platform … manage operations“, Tagline „Business software solution for org
 - Bildschirmfotos: je fünf englische Bilder `../omr/en/en-01` bis `en-05` (Capterra höchstens 5, GetApp und Software
   Advice ebenfalls 5; vorher nur ein Logo-Bild). Gebaut mit `python3 -I ../omr/make_slides_en.py <ordner>` aus den
   `*-en`-Hilfe-Screenshots, gleiches Layout wie die OMR-Bilder. `en-06` (Gutscheine, QR-Plakat) ist noch frei.
-- Video: https://www.youtube.com/watch?v=yqSWyf5rOrQ (Zernio-Post 6b293c27be842a9655f80886), ohne Ton, 41,5 s,
-  `../omr/video/produktvideo-ohne-ton.mp4`. Bei Capterra, GetApp und Software Advice eingetragen. Nach dem 27.12.
-  durch die Fassung mit Sprecherin Clara ersetzen (Inhaber 21.12.2026) und den Link an allen drei Stellen tauschen.
+- Video seit 28.12.2026: https://www.youtube.com/watch?v=DRGhdsGevvg (Zernio-Post 6b3228924e768b0b806f6361), mit
+  Sprecherin Clara (KI-Stimme, auf YouTube gekennzeichnet), 36,5 s, `../omr/video/produktvideo-clara.mp4`, gebaut mit
+  `../omr/make_video_clara.py`. Vorher: https://www.youtube.com/watch?v=yqSWyf5rOrQ ohne Ton, seit 28.12.2026 „nicht
+  gelistet“ (nicht gelöscht). Link bei Capterra, GetApp und Software Advice tauschen: Stand siehe Protokoll unten.
 
 ## Funktionen, Zielgruppe, Preise
 

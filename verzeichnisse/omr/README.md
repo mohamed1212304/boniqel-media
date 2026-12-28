@@ -54,3 +54,7 @@ wird der Eintrag nicht veröffentlicht.
 
 Quellen der Aussagen: `.agents/product-marketing.md`, `src/lib/pricing.ts`, `src/lib/home-i18n.ts` (boniqel, main),
 `antworten/wissen.md` (Abschnitte 4, 5, 7), `ops/legal/legal-documents.v1.14.approved.json` (Datenschutz).
+
+## Produktvideo mit Stimme (28.12.2026)
+
+`make_video_clara.py` baut aus den sechs Bildern und der Clara-Aufnahme (`video/clara-take.mp3`, ein Take, eleven_v4) `video/produktvideo-clara.mp4` (16:9, 36,5 s, Bildwechsel auf den Satzanfängen, Endkarte 8,7 s, keine Kreise). Auf YouTube: https://www.youtube.com/watch?v=DRGhdsGevvg. Die stumme Fassung `produktvideo-ohne-ton.mp4` bleibt im Repo; ihr YouTube-Video ist „nicht gelistet“.
