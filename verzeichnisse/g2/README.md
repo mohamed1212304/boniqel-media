@@ -58,7 +58,8 @@ platform … manage operations“, Tagline „Business software solution for org
 - Video seit 28.12.2026: https://www.youtube.com/watch?v=DRGhdsGevvg (Zernio-Post 6b3228924e768b0b806f6361), mit
   Sprecherin Clara (KI-Stimme, auf YouTube gekennzeichnet), 36,5 s, `../omr/video/produktvideo-clara.mp4`, gebaut mit
   `../omr/make_video_clara.py`. Vorher: https://www.youtube.com/watch?v=yqSWyf5rOrQ ohne Ton, seit 28.12.2026 „nicht
-  gelistet“ (nicht gelöscht). Link bei Capterra, GetApp und Software Advice tauschen: Stand siehe Protokoll unten.
+  gelistet“ (nicht gelöscht). Am 28.12.2026 bei Capterra, GetApp und Software Advice auf den neuen Link getauscht
+  (my.g2.com → Listings → jeweils „Videos“, gespeichert und nach Neuladen geprüft).
 
 ## Funktionen, Zielgruppe, Preise
 
