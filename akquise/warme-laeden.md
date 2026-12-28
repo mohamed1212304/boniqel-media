@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 25.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 28.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -112,6 +112,12 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | H&F Bäckerei Marbach | https://www.instagram.com/hfbaeckerei_/ | Marbach (Bahnhof Marbach) | Bäckerei | Frühstück und Kaffee to go, Mo–Fr 05–18, Sa 06–15 Uhr, gefunden 25.12.2026 |
 | BANDIDO SALON EDENKOBEN | https://www.instagram.com/bandido_salon_edenkoben/ | Edenkoben (Rheinland-Pfalz) | Friseur/Barber | Geschäftskonto, Salon laut Name, Profiltext nur Friseur-Emojis, Ort laut Name, gefunden 25.12.2026 |
 | Bäckerei Scherb | https://www.instagram.com/baeckereischerb/ | Österreich (Stadt offen) | Bäckerei | Bäckerei seit 1820, Website scherb.at, Öffnungszeiten im Profil, gefunden 25.12.2026 |
+| Pizzeria Neue Welt | https://www.instagram.com/pizzaria_neuewelt/ | Altshausen (Baden-Württemberg) | Gastronomie | Ristorante-Pizzeria, Ebenweilerstraße 2, Website pizzeria-neuewelt.de, gefunden 28.12.2026 |
+| Bäckerei Trauth | https://www.instagram.com/baeckereitrauth/ | Hatzenbühl (Rheinland-Pfalz) | Bäckerei | Geschäftskonto, Familienbäckerei in der 4. Generation seit 1932, gefunden 28.12.2026 |
+| Bäckerei Möhring | https://www.instagram.com/meister_moehring/ | Havelland (Brandenburg) | Bäckerei/Konditorei | Geschäftskonto, Torten und Hochzeitstorten, Website meister-moehring.de, gefunden 28.12.2026 |
+| Kebap Haus Erlangen | https://www.instagram.com/kebap_haus_erlangen/ | Erlangen (Bayern) | Imbiss | Geschäftskonto, Nürnberger Str. 33, gefunden 28.12.2026 |
+| zaza.cutz | https://www.instagram.com/zaza.cutz.12/ | Hemer (NRW) | Barber | Haarschnitte, Hausbesuche nach Absprache, gefunden 28.12.2026 |
+| Iskele Grill Haus | https://www.instagram.com/iskelefisch/ | offen | Gastronomie | Geschäftskonto, Pizza, Pasta, Fleisch, Fisch, Mittagsmenü Di–Fr, Live-Musik Fr+Sa, gefunden 28.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -170,3 +176,5 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Ruf's Dorfleben | https://www.instagram.com/rufs_dorfleben/ | Röhrmoos (Bayern), Geschäftskonto „Entrepreneur“ ohne erkennbare Zielbranche (geprüft 25.12.2026) |
 | XL Renovation GmbH | https://www.instagram.com/xl_renovation/ | Maler, Sanierung und Reinigung (Schweiz), keine Zielbranche (geprüft 25.12.2026) |
 | Publikatus | https://www.instagram.com/publikatus/ | Unfallschadensabwicklung und Kfz-Teilehandel, keine Zielbranche (geprüft 25.12.2026) |
+| Adamovic Hydraulik | https://www.instagram.com/adamovic_hydraulik/ | Hydraulikzylinder, keine Zielbranche (geprüft 28.12.2026) |
+| El Greco Delicatessen VP | https://www.instagram.com/elgrecodelicatessenvp/ | Feinkost-Großhandel (Olivenöl, Oliven), keine Zielbranche (geprüft 28.12.2026) |
