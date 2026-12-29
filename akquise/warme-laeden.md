@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 28.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 29.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -118,6 +118,8 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Kebap Haus Erlangen | https://www.instagram.com/kebap_haus_erlangen/ | Erlangen (Bayern) | Imbiss | Geschäftskonto, Nürnberger Str. 33, gefunden 28.12.2026 |
 | zaza.cutz | https://www.instagram.com/zaza.cutz.12/ | Hemer (NRW) | Barber | Haarschnitte, Hausbesuche nach Absprache, gefunden 28.12.2026 |
 | Iskele Grill Haus | https://www.instagram.com/iskelefisch/ | offen | Gastronomie | Geschäftskonto, Pizza, Pasta, Fleisch, Fisch, Mittagsmenü Di–Fr, Live-Musik Fr+Sa, gefunden 28.12.2026 |
+| Eschenheimer Turm | https://www.instagram.com/eschenheimerturm/ | Frankfurt am Main (Hessen) | Gastronomie | Geschäftskonto „Restaurant“, im ältesten Hochhaus Frankfurts, Lavastein-Gerichte und Weine, So–Do 12–1, Fr–Sa 12–3 Uhr, gefunden 29.12.2026 |
+| GIOIA – Freude am Essen | https://www.instagram.com/gioiafrankfurt/ | Frankfurt am Main (Paradiesgasse 67) | Gastronomie | italienische und mediterrane Küche seit 2013, Reservierungen; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 29.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -178,3 +180,8 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Publikatus | https://www.instagram.com/publikatus/ | Unfallschadensabwicklung und Kfz-Teilehandel, keine Zielbranche (geprüft 25.12.2026) |
 | Adamovic Hydraulik | https://www.instagram.com/adamovic_hydraulik/ | Hydraulikzylinder, keine Zielbranche (geprüft 28.12.2026) |
 | El Greco Delicatessen VP | https://www.instagram.com/elgrecodelicatessenvp/ | Feinkost-Großhandel (Olivenöl, Oliven), keine Zielbranche (geprüft 28.12.2026) |
+| OM SPIRIT TATTOO | https://www.instagram.com/omspirittattoo/ | Tattoostudio (Aichach), keine Zielbranche (geprüft 29.12.2026) |
+| inknew.tattoo | https://www.instagram.com/inknew.tattoo/ | Tattoostudio in Brasilien, keine Zielbranche, anderes Land (geprüft 29.12.2026) |
+| Landgasthof Fischer | https://www.instagram.com/landgasthof_fischer/ | Hotel und Ferienhof (Freiberg), Geschäftskonto „Hotel & Lodging“, keine Zielbranche (geprüft 29.12.2026) |
+| fahrzeugtechnik_runge | https://www.instagram.com/fahrzeugtechnik_runge/ | Kfz-Betrieb (Bippen), keine Zielbranche (geprüft 29.12.2026) |
+| Sporthütte Kastelruth | https://www.instagram.com/sporthuette.kastelruth/ | Restaurant und Pizzeria in Südtirol (Italien), anderes Land (geprüft 29.12.2026) |
