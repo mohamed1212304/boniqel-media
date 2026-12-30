@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 29.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 30.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -120,6 +120,16 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Iskele Grill Haus | https://www.instagram.com/iskelefisch/ | offen | Gastronomie | Geschäftskonto, Pizza, Pasta, Fleisch, Fisch, Mittagsmenü Di–Fr, Live-Musik Fr+Sa, gefunden 28.12.2026 |
 | Eschenheimer Turm | https://www.instagram.com/eschenheimerturm/ | Frankfurt am Main (Hessen) | Gastronomie | Geschäftskonto „Restaurant“, im ältesten Hochhaus Frankfurts, Lavastein-Gerichte und Weine, So–Do 12–1, Fr–Sa 12–3 Uhr, gefunden 29.12.2026 |
 | GIOIA – Freude am Essen | https://www.instagram.com/gioiafrankfurt/ | Frankfurt am Main (Paradiesgasse 67) | Gastronomie | italienische und mediterrane Küche seit 2013, Reservierungen; kein Geschäftskonto, Profiltext zeigt den Laden, gefunden 29.12.2026 |
+| Cavallo Nero il Ristorante de Mediterraneo | https://www.instagram.com/cavalloneromeidling/ | Wien-Meidling (Österreich) | Gastronomie | Geschäftskonto „Restaurant“, mediterranes Ristorante, Website .co.at, gefunden 30.12.2026 |
+| Exquisite Beauty Dortmund | https://www.instagram.com/exquisite_beauty_academy_irina/ | Dortmund (City) | Kosmetik | Geschäftskonto, Fachkosmetik: Laser, Aquafacial, Microneedling, PMU, Buchung über Treatwell, gefunden 30.12.2026 |
+| Café Amadeus | https://www.instagram.com/cafe_amadeus_hd/ | Heiningen (Website amadeus-heiningen.de) | Café | Eiscafé: hausgemachtes italienisches Eis, Kuchen, Frühstück, Mo–So 9–17:30 Uhr, gefunden 30.12.2026 |
+| Orea Esthetics | https://www.instagram.com/orea.esthetics/ | Ostfildern (Baden-Württemberg) | Kosmetik | Geschäftskonto, Lash Lifting, Korean Lashlifting, Browlifting, Buchung per DM, gefunden 30.12.2026 |
+| Gentle & Careful | https://www.instagram.com/gentle_and_careful/ | Aachen (NRW) | Kosmetik/Beauty | Massagen, Körperarbeit, Gesichtsbehandlungen, Termine über Beautinda; kein Geschäftskonto, Profiltext zeigt das Studio, gefunden 30.12.2026 |
+| Himalaya Spicy | https://www.instagram.com/himalayaspicy/ | Karlsruhe (Sophienstr. 59A) | Gastronomie | Geschäftskonto „Restaurant“, indisch: Biryani, Tandoori, Curries, Tischreservierung, gefunden 30.12.2026 |
+| ORÉVA-Aesthetics | https://www.instagram.com/oreva_aesthetics_bremen/ | Weyhe (Niedersachsen) | Kosmetik | Geschäftskonto, Wimpernverlängerung, Lash & Brow Lift, Facials, Permanent Make-up, gefunden 30.12.2026 |
+| PEONIAIR | https://www.instagram.com/peoniair/ | Landstuhl (Rheinland-Pfalz, Bruchwiesenstraße 6) | Kosmetik | Geschäftskonto, Threading, Gesichtsbehandlungen, Hydrafacial, Head Spa, Laser-Haarentfernung, gefunden 30.12.2026 |
+| Kosmetikakademie und Institut Koblenz | https://www.instagram.com/kosmetikakademie.und.institut/ | Koblenz (Rheinland-Pfalz) | Kosmetik | Geschäftskonto, Kosmetikinstitut mit Fachfußpflege und Nageldesign, dazu Privatschule, seit 2010, gefunden 30.12.2026 |
+| KANTINO | https://www.instagram.com/kantino.elmshorn/ | Elmshorn (Schleswig-Holstein) | Gastronomie | Geschäftskonto „Restaurant“, Online-Bestellung über die Website, gefunden 30.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -185,3 +195,5 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Landgasthof Fischer | https://www.instagram.com/landgasthof_fischer/ | Hotel und Ferienhof (Freiberg), Geschäftskonto „Hotel & Lodging“, keine Zielbranche (geprüft 29.12.2026) |
 | fahrzeugtechnik_runge | https://www.instagram.com/fahrzeugtechnik_runge/ | Kfz-Betrieb (Bippen), keine Zielbranche (geprüft 29.12.2026) |
 | Sporthütte Kastelruth | https://www.instagram.com/sporthuette.kastelruth/ | Restaurant und Pizzeria in Südtirol (Italien), anderes Land (geprüft 29.12.2026) |
+| Konefke Café | https://www.instagram.com/konefkecafe/ | kein Geschäftskonto, kein Profiltext, Land nicht erkennbar (geprüft 30.12.2026) |
+| Santoriny_tattooink | https://www.instagram.com/santoriny_tattoo95/ | Tattoostudio in Brasilien, keine Zielbranche, anderes Land (geprüft 30.12.2026) |

@@ -14,20 +14,20 @@ Auftrag des Inhabers vom 15.12.2026: Diese Profile und Beiträge prüft der Lauf
 
 Beiträge, unter denen in den letzten Tagen kommentiert wurde (meist laufende Werbung). Der Lauf prüft sie jeden Werktag direkt, auch wenn sie älter sind. Auf dem Gratis-Tarif von Apify sind je Beitrag nur die neuesten Kommentare lesbar (etwa 12 bis 15), deshalb täglich.
 
-Stand: 29.12.2026. Nur Beiträge der Profile oben.
+Stand: 30.12.2026. Nur Beiträge der Profile oben.
 
 | Beitrag | Profil | Kommentare |
 | --- | --- | --- |
-| https://www.instagram.com/p/Dhcqfh6N-Lb/ | treueclub | 517 |
+| https://www.instagram.com/p/Dhcqfh6N-Lb/ | treueclub | 745 |
 | https://www.instagram.com/p/Dg5u6pgNh32/ | taggt_ | 402 |
-| https://www.instagram.com/p/Dg-4z9wz6KN/ | taggt_ | 334 |
+| https://www.instagram.com/p/Dg-4z9wz6KN/ | taggt_ | 340 |
 | https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 251 |
-| https://www.instagram.com/p/DhJUqVLtX6d/ | taggt_ | 165 |
-| https://www.instagram.com/p/DhAjx0hizrR/ | treueclub | 125 |
+| https://www.instagram.com/p/DhJUqVLtX6d/ | taggt_ | 169 |
+| https://www.instagram.com/p/DhAjx0hizrR/ | treueclub | 127 |
 | https://www.instagram.com/p/DhXfAzKCVjW/ | treueclub | 115 |
-| https://www.instagram.com/p/DgnfPA-NCnn/ | taggt_ | 102 |
+| https://www.instagram.com/p/DgnfPA-NCnn/ | taggt_ | 104 |
 | https://www.instagram.com/p/DgsyGKYzbvH/ | taggt_ | 76 |
-| https://www.instagram.com/p/DhQ4AOPTF5s/ | taggt_ | 51 |
+| https://www.instagram.com/p/DhQ4AOPTF5s/ | taggt_ | 52 |
 
 ## TikTok-Profile
 
