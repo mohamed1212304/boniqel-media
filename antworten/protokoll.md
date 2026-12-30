@@ -93,6 +93,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-29 20:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | DOPPELT: zweite Antwort auf dieselbe Erwähnung (schon 19:25 beantwortet, Antwort 18092311349327367), Zustimmung + Stempelkarte im Handy, 14 Tage (Antwort 18132848957304526); Inhaber gefragt, ob löschen | 6b33edff59c1e59fca1939d0/17910763833354927/18076626962496282
 2026-12-30 17:15 | Instagram-Erwähnung | – | EN | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 30.12. 17:06: nennt seine Leistung (Augenbrauen-Threading); Entwurf dem Inhaber gemeldet | 6b352bf4025df80316a7509b/18142438390651868/18151769062727970
 
+2026-12-30 17:25 | Instagram-Erwähnung | – | EN | frei (manuell, Inhaber-OK) | Dank + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18022993244970354); Entwurf von 17:15, nach Freigabe im Chat („Antworte“) gesendet | 6b352bf4025df80316a7509b/18142438390651868/18151769062727970
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
