@@ -91,6 +91,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-29 19:25 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18092311349327367); Entwurf von 19:15, nach Freigabe im Chat gesendet | 6b33edff59c1e59fca1939d0/17910763833354927/18076626962496282
 2026-12-29 20:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Glückwunsch zum Start + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18213910273327668); Entwurf von 07:45, nach Freigabe im Chat („Antworte alles“) gesendet | 6b32d92d62ee977a1f98dc13/17923002246261751/18120926498112185
 2026-12-29 20:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | DOPPELT: zweite Antwort auf dieselbe Erwähnung (schon 19:25 beantwortet, Antwort 18092311349327367), Zustimmung + Stempelkarte im Handy, 14 Tage (Antwort 18132848957304526); Inhaber gefragt, ob löschen | 6b33edff59c1e59fca1939d0/17910763833354927/18076626962496282
+2026-12-30 17:15 | Instagram-Erwähnung | – | EN | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 30.12. 17:06: nennt seine Leistung (Augenbrauen-Threading); Entwurf dem Inhaber gemeldet | 6b352bf4025df80316a7509b/18142438390651868/18151769062727970
 
 ## Lernvorschläge
 
