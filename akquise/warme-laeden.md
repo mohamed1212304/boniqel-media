@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 30.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 31.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -130,6 +130,9 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | PEONIAIR | https://www.instagram.com/peoniair/ | Landstuhl (Rheinland-Pfalz, Bruchwiesenstraße 6) | Kosmetik | Geschäftskonto, Threading, Gesichtsbehandlungen, Hydrafacial, Head Spa, Laser-Haarentfernung, gefunden 30.12.2026 |
 | Kosmetikakademie und Institut Koblenz | https://www.instagram.com/kosmetikakademie.und.institut/ | Koblenz (Rheinland-Pfalz) | Kosmetik | Geschäftskonto, Kosmetikinstitut mit Fachfußpflege und Nageldesign, dazu Privatschule, seit 2010, gefunden 30.12.2026 |
 | KANTINO | https://www.instagram.com/kantino.elmshorn/ | Elmshorn (Schleswig-Holstein) | Gastronomie | Geschäftskonto „Restaurant“, Online-Bestellung über die Website, gefunden 30.12.2026 |
+| Beautylounge by Nalin | https://www.instagram.com/beautylounge.bynalin/ | Bad Pyrmont | Kosmetik/Beauty | Lashes, Brows, Facials, PMU, Termine per DM und WhatsApp, gefunden 31.12.2026 |
+| Büsra Boz Med. Kosmetik & Beauty Store | https://www.instagram.com/busraboz.studio/ | Schrobenhausen | Kosmetik/Beauty | medizinische Kosmetik, Gesichtsbehandlungen, Lashes, Hautpflege, gefunden 31.12.2026 |
+| S.A. Aesthetic Kosmetikstudio | https://www.instagram.com/s.a._aesthetic/ | Wittlich | Kosmetik/Beauty | Gesichtsbehandlungen, Augenbrauen und Wimpern, Termine per WhatsApp, gefunden 31.12.2026 |
 
 ## Geprüft, nicht passend
 
@@ -197,3 +200,6 @@ Geschäftskonten, die nicht in die Liste gehören und nicht erneut geprüft werd
 | Sporthütte Kastelruth | https://www.instagram.com/sporthuette.kastelruth/ | Restaurant und Pizzeria in Südtirol (Italien), anderes Land (geprüft 29.12.2026) |
 | Konefke Café | https://www.instagram.com/konefkecafe/ | kein Geschäftskonto, kein Profiltext, Land nicht erkennbar (geprüft 30.12.2026) |
 | Santoriny_tattooink | https://www.instagram.com/santoriny_tattoo95/ | Tattoostudio in Brasilien, keine Zielbranche, anderes Land (geprüft 30.12.2026) |
+| Porner GmbH | https://www.instagram.com/por.nergmbh/ | Maler- und Bodenbetrieb, keine Zielbranche (geprüft 31.12.2026) |
+| Ramon Tattoo Ink | https://www.instagram.com/ramontattooink/ | Tattoostudio in Brasilien, keine Zielbranche, anderes Land (geprüft 31.12.2026) |
+| WillTattooink | https://www.instagram.com/willtattooinksantos/ | Barbearia und Tattoostudio in Brasilien, anderes Land (geprüft 31.12.2026) |
