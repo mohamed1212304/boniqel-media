@@ -97,6 +97,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-31 09:15 | Mail | – | DE | keine Antwort (Automail) | Hinweis einer Werbeplattform: Ausgabenschwelle erreicht, Unternehmensverifizierung für weitere Anzeigenschaltung nötig, kein Interessent | 1a2cafe43749fdac
 2026-12-31 09:15 | Mail | – | EN | keine Antwort (Automail) | Verbrauchshinweis eines Software-Dienstleisters (70 % Guthaben genutzt), kein Interessent | 1a2cae685ab2e56a
 2026-12-31 15:15 | Instagram-Erwähnung | – | – | keine Antwort (nur Emoji) | Antwort eines Ladens unter fremdem Beitrag vom 31.12. 14:52, nur Emoji, dem Inhaber gemeldet | 6b365e0f1fca460f10015bcb/17993959155105088/18142276891768523
+2026-12-31 15:25 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank auf Emoji + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 17936443254430604); nach Freigabe im Chat („Antworte“) gesendet | 6b365e0f1fca460f10015bcb/17993959155105088/18142276891768523
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
