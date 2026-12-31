@@ -94,6 +94,8 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-30 17:15 | Instagram-Erwähnung | – | EN | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 30.12. 17:06: nennt seine Leistung (Augenbrauen-Threading); Entwurf dem Inhaber gemeldet | 6b352bf4025df80316a7509b/18142438390651868/18151769062727970
 
 2026-12-30 17:25 | Instagram-Erwähnung | – | EN | frei (manuell, Inhaber-OK) | Dank + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18022993244970354); Entwurf von 17:15, nach Freigabe im Chat („Antworte“) gesendet | 6b352bf4025df80316a7509b/18142438390651868/18151769062727970
+2026-12-31 09:15 | Mail | – | DE | keine Antwort (Automail) | Hinweis einer Werbeplattform: Ausgabenschwelle erreicht, Unternehmensverifizierung für weitere Anzeigenschaltung nötig, kein Interessent | 1a2cafe43749fdac
+2026-12-31 09:15 | Mail | – | EN | keine Antwort (Automail) | Verbrauchshinweis eines Software-Dienstleisters (70 % Guthaben genutzt), kein Interessent | 1a2cae685ab2e56a
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
