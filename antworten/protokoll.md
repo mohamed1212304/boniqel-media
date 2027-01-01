@@ -101,6 +101,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2027-01-01 11:15 | Mail | – | DE | keine Antwort (Newsletter) | Werbemail eines Bewertungsportals, kein Interessent | 1a2d0b1b33c7df7e
 2027-01-01 12:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 01.01. 12:07: kurze Zustimmung mit Emoji, Bezug zur Frage unklar; Entwurf dem Inhaber gemeldet | 6b3788e32ed518b819b0815b/17976405831193085/17940463947088022
 2027-01-01 14:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank auf kurze Zustimmung + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 17919857829657437); Entwurf von 12:15, nach Freigabe im Chat („Antworte“) gesendet | 6b3788e32ed518b819b0815b/17976405831193085/17940463947088022
+2027-01-01 20:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Kosmetikstudios unter fremdem Beitrag vom 01.01. 19:36: Programm für zu Hause, sonst Treatments im Studio; Entwurf dem Inhaber gemeldet | 6b37f23925b9dffce8a7352b/18026801975730561/18329082913282559
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
