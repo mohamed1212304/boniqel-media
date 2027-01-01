@@ -14,19 +14,19 @@ Auftrag des Inhabers vom 15.12.2026: Diese Profile und Beiträge prüft der Lauf
 
 Beiträge, unter denen in den letzten Tagen kommentiert wurde (meist laufende Werbung). Der Lauf prüft sie jeden Werktag direkt, auch wenn sie älter sind. Auf dem Gratis-Tarif von Apify sind je Beitrag nur die neuesten Kommentare lesbar (etwa 12 bis 15), deshalb täglich.
 
-Stand: 31.12.2026. Nur Beiträge der Profile oben.
+Stand: 01.01.2027. Nur Beiträge der Profile oben.
 
 | Beitrag | Profil | Kommentare |
 | --- | --- | --- |
-| https://www.instagram.com/p/Dhcqfh6N-Lb/ | treueclub | 807 |
-| https://www.instagram.com/p/Dg5u6pgNh32/ | taggt_ | 405 |
-| https://www.instagram.com/p/Dg-4z9wz6KN/ | taggt_ | 342 |
-| https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 251 |
-| https://www.instagram.com/p/DhJUqVLtX6d/ | taggt_ | 169 |
+| https://www.instagram.com/p/Dhcqfh6N-Lb/ | treueclub | 828 |
+| https://www.instagram.com/p/Dg5u6pgNh32/ | taggt_ | 407 |
+| https://www.instagram.com/p/Dg-4z9wz6KN/ | taggt_ | 344 |
+| https://www.instagram.com/p/Dg8T26-zvcU/ | taggt_ | 253 |
+| https://www.instagram.com/p/DhJUqVLtX6d/ | taggt_ | 171 |
 | https://www.instagram.com/p/DhAjx0hizrR/ | treueclub | 127 |
-| https://www.instagram.com/p/DhXfAzKCVjW/ | treueclub | 118 |
-| https://www.instagram.com/p/DgnfPA-NCnn/ | taggt_ | 104 |
-| https://www.instagram.com/p/Dhh0HEstCPb/ | treueclub | 65 |
+| https://www.instagram.com/p/DhXfAzKCVjW/ | treueclub | 119 |
+| https://www.instagram.com/p/DgnfPA-NCnn/ | taggt_ | 106 |
+| https://www.instagram.com/p/Dhh0HEstCPb/ | treueclub | 75 |
 | https://www.instagram.com/p/DhQ4AOPTF5s/ | taggt_ | 54 |
 
 ## TikTok-Profile
@@ -44,11 +44,11 @@ Auftrag des Inhabers vom 16.12.2026: die meistgesehenen Videos der TikTok-Profil
 
 | Video | Profil | Aufrufe / Kommentare (16.12.2026) | Erfasst |
 | --- | --- | --- | --- |
-| https://www.tiktok.com/@stammvorteil/video/7716998308664839457 | stammvorteil | 204.700 / 34 (Friseurin) | |
-| https://www.tiktok.com/@stammvorteil/video/7713599884258987303 | stammvorteil | 71.000 / 102 (Barber) | |
-| https://www.tiktok.com/@stammvorteil/video/7718483221222051105 | stammvorteil | 49.200 / 125 (Wimpern) | |
-| https://www.tiktok.com/@stammvorteil/video/7716145137121889575 | stammvorteil | 31.300 / 135 (Lash-Studio) | |
-| https://www.tiktok.com/@stammvorteil/video/7712178986473868577 | stammvorteil | 21.500 / 27 (Nagelstudio) | |
+| https://www.tiktok.com/@stammvorteil/video/7716998308664839457 | stammvorteil | 204.700 / 34 (Friseurin) | 01.01.2027 |
+| https://www.tiktok.com/@stammvorteil/video/7713599884258987303 | stammvorteil | 71.000 / 102 (Barber) | 01.01.2027 |
+| https://www.tiktok.com/@stammvorteil/video/7718483221222051105 | stammvorteil | 49.200 / 125 (Wimpern) | 01.01.2027 |
+| https://www.tiktok.com/@stammvorteil/video/7716145137121889575 | stammvorteil | 31.300 / 135 (Lash-Studio) | 01.01.2027 |
+| https://www.tiktok.com/@stammvorteil/video/7712178986473868577 | stammvorteil | 21.500 / 27 (Nagelstudio) | 01.01.2027 |
 
 ## Geprüft, nicht täglich
 

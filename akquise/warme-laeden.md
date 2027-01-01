@@ -7,7 +7,7 @@ Regeln:
 - Im Kommentar an den Laden nie erwähnen, wo er gefunden wurde, und nie einen Wettbewerber nennen. Keine Direktnachrichten.
 - Gastronomie (Restaurant, Imbiss, Bistro) gehört seit 15.12.2026 dazu (Inhaber: „Ist okay auch Gastronomie“).
 
-Stand: 31.12.2026, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
+Stand: 01.01.2027, Abruf über Apify. Geprüfte Anbieter: stammvorteil, treueclub, taggt_ (alle drei mit vielen Kommentaren), dazu getstampd.de, stamppass.de, stempla.at, stamsapp (kaum Kommentare) und TAPPI (trytappi, britisch, unter dessen Werbung kein einziger Laden aus Deutschland, Österreich oder der Schweiz). Auf dem kostenlosen Apify-Tarif sind je Beitrag nur die neuesten 12 bis 15 Kommentare lesbar. Seit 15.12.2026 (Inhaber) Läden aus Deutschland, Österreich und der Schweiz eintragen (BONIQEL gibt es dort seit Release 123); Läden aus anderen Ländern weglassen.
 
 Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konzentrieren, möglichst viele Leads): 71 Beiträge der Wettbewerber aus den letzten 4 Monaten nachträglich geprüft, dazu 187 kommentierende Konten und 13 in Profilen genannte Geschäftskonten, 27 neue warme Läden. 8 davon über das Geschäftskonto, das eine kommentierende Privatperson in ihrem Profil nennt; die Person selbst steht nirgends. Reihenfolge der neuen Zeilen: zuletzt kommentiert zuerst.
 
@@ -133,6 +133,11 @@ Nachtrag 15.12.2026 nachmittags (Auftrag des Inhabers: auf die Wettbewerber konz
 | Beautylounge by Nalin | https://www.instagram.com/beautylounge.bynalin/ | Bad Pyrmont | Kosmetik/Beauty | Lashes, Brows, Facials, PMU, Termine per DM und WhatsApp, gefunden 31.12.2026 |
 | Büsra Boz Med. Kosmetik & Beauty Store | https://www.instagram.com/busraboz.studio/ | Schrobenhausen | Kosmetik/Beauty | medizinische Kosmetik, Gesichtsbehandlungen, Lashes, Hautpflege, gefunden 31.12.2026 |
 | S.A. Aesthetic Kosmetikstudio | https://www.instagram.com/s.a._aesthetic/ | Wittlich | Kosmetik/Beauty | Gesichtsbehandlungen, Augenbrauen und Wimpern, Termine per WhatsApp, gefunden 31.12.2026 |
+| WOW Hair Friseur Kolbermoor | https://www.instagram.com/wowhair.germany/ | Kolbermoor bei Rosenheim (Bayern) | Friseur | Geschäftskonto „Hair Salon“, Extensions, Balayage, Haarverdichtung, Permanent Make-up, Online-Termine, gefunden 01.01.2027 |
+| Marina Bülow Atelier | https://www.instagram.com/marinabuelow.atelier/ | Bremen-Schwachhausen | Kosmetik | Geschäftskonto, Kosmetik, Fußpflege und Massage in eigenem Atelier, gefunden 01.01.2027 |
+| White Pearl Kosmetik & Akademie | https://www.instagram.com/whitepearl_kosmetik/ | Süderbrarup (Schleswig-Holstein) | Kosmetik | Geschäftskonto, Haut, Wimpern und Augenbrauen, Kosmetikschulungen, Online-Termine, gefunden 01.01.2027 |
+| MAISON LEXÉ | https://www.instagram.com/maisonlexe/ | Uetersen (Schleswig-Holstein) | Kosmetik/Beauty | Make-up, Brow & Lash Lifting, Termine per DM, über TikTok, gefunden 01.01.2027 |
+| Kosmetikstudio faceconcept | https://www.instagram.com/faceconcept.de/ | Berlin-Mahlsdorf | Kosmetik | Kosmetikstudio mit Gesichtsakupressur, dazu Onlinekurs, gefunden 01.01.2027 |
 
 ## Geprüft, nicht passend
 
