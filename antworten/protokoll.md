@@ -100,6 +100,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2026-12-31 15:25 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank auf Emoji + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 17936443254430604); nach Freigabe im Chat („Antworte“) gesendet | 6b365e0f1fca460f10015bcb/17993959155105088/18142276891768523
 2027-01-01 11:15 | Mail | – | DE | keine Antwort (Newsletter) | Werbemail eines Bewertungsportals, kein Interessent | 1a2d0b1b33c7df7e
 2027-01-01 12:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Ladens unter fremdem Beitrag vom 01.01. 12:07: kurze Zustimmung mit Emoji, Bezug zur Frage unklar; Entwurf dem Inhaber gemeldet | 6b3788e32ed518b819b0815b/17976405831193085/17940463947088022
+2027-01-01 14:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank auf kurze Zustimmung + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 17919857829657437); Entwurf von 12:15, nach Freigabe im Chat („Antworte“) gesendet | 6b3788e32ed518b819b0815b/17976405831193085/17940463947088022
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
