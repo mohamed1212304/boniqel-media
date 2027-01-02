@@ -105,6 +105,7 @@ Dieses Repo ist öffentlich: keine Benutzernamen, Namen, Mail-Adressen, Telefonn
 2027-01-01 20:20 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank + Stempelkarte im Handy für Studio-Treatments, ohne App, 14 Tage (Antwort 18476629057184433); Entwurf von 20:15, nach Freigabe im Chat („Antworte“) gesendet | 6b37f23925b9dffce8a7352b/18026801975730561/18329082913282559
 2027-01-02 07:45 | Instagram-Erwähnung | – | DE | Entwurf | Antwort eines Salons unter fremdem Beitrag vom 01.01. 22:32: Farbe gibt es für alle, online über die eigene Website buchbar; Entwurf dem Inhaber gemeldet | 6b381b8b9ffb7faa46abb2ee/18142486513644439/18117819626232303
 2027-01-02 08:00 | Instagram-Erwähnung | – | DE | frei (manuell, Inhaber-OK) | Dank für Online-Buchung + Stempelkarte im Handy, ohne App, 14 Tage (Antwort 18160213342558393); Entwurf von 07:45, nach Freigabe im Chat („Antworte“) gesendet | 6b381b8b9ffb7faa46abb2ee/18142486513644439/18117819626232303
+2027-01-02 14:15 | Instagram-Erwähnung | – | DE | Entwurf | Antwort unter fremdem Beitrag vom 02.01. 13:38: kauft einmal pro Woche Brot dort und nirgendwo anders mehr (eher Stammkundin als Laden); Entwurf dem Inhaber gemeldet | 6b38efbbd32c956d21af2ba2/18121965479594118/18114940580528524
 ## Lernvorschläge
 
 Format: Datum | Kanal | Frage sinngemäß | Kern der Antwort des Inhabers oder „Antwort fehlt“ | ID. Offene Fragen für wissen.md (`aufgaben/posteingang.md`, Abschnitt 9); nach Aufnahme oder Ablehnung löschen.
